@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  line-height: 1.5;
+  color: #222;
+}
+.hero {
+  padding: 4rem 1rem;
+  text-align: center;
+  background: #fafafa;
+}
+.hero h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+#services {
+  padding: 2rem 1rem;
+}
+#services ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+#services li {
+  border: 1px solid #ddd;
+  padding: 1rem;
+  border-radius: 0.5rem;
+}
+.btn {
+  display: inline-block;
+  margin: 2rem auto;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  border: 1px solid #222;
+  border-radius: 0.25rem;
+  font-weight: bold;
+}
+footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.875rem;
+  background: #f4f4f4;
+}
