@@ -55,16 +55,21 @@ h1 {
   font-size: 1.125rem;
 }
 
+.digests {
+  margin-top: clamp(3rem, 8vw, 6rem);
+  max-width: 40rem;
+}
+
 .watch-link {
   display: grid;
   grid-template-columns: 0.75rem 1fr;
   gap: 0 1rem;
-  margin-top: clamp(3rem, 8vw, 6rem);
-  padding-top: 1.5rem;
+  padding: 1.5rem 0;
   border-top: 1px solid var(--rule);
-  max-width: 40rem;
   text-decoration: none;
 }
+
+.watch-link .pulse.cyber { background: var(--ink); }
 
 .watch-link .pulse {
   width: 0.6rem;

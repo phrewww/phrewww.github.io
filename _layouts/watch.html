@@ -11,11 +11,13 @@
   <link rel="stylesheet" href="/assets/watch.css">
 </head>
 <body>
+  {% if page.cyber_entry or page.section == "cyber" %}{% assign s_url = "/cyber/" %}{% assign s_name = "Cyber security brief" %}{% else %}{% assign s_url = "/watch/" %}{% assign s_name = "AI &amp; ML security watch" %}{% endif %}
+  {% if page.watch_entry or page.cyber_entry %}{% assign is_entry = true %}{% else %}{% assign is_entry = false %}{% endif %}
   <nav class="top">
-    <a href="/watch/">AI &amp; ML security watch</a>
-    {% if page.watch_entry %}<a class="back" href="/watch/">All days</a>{% else %}<a class="back" href="/">phrewww</a>{% endif %}
+    <a href="{{ s_url }}">{{ s_name }}</a>
+    {% if is_entry %}<a class="back" href="{{ s_url }}">All days</a>{% else %}<a class="back" href="/">phrewww</a>{% endif %}
   </nav>
-  <main{% if page.watch_entry %} class="digest"{% endif %}>
+  <main{% if is_entry %} class="digest"{% endif %}>
     {{ content }}
   </main>
   <footer>Compiled automatically each morning, Amsterdam time. Items paraphrase their linked sources. ◆ marks what a source states; ◇ marks interpretation. Check the source before acting.</footer>
