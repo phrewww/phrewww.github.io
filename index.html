@@ -1,44 +1,16 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BIML Consulting</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <!-- your hero, services, etc. -->
-
-<header class="hero">
-  <h1>If you know us, you already know.<br>
-      If you don’t… you won’t.</h1>
-  <p>Cybersecurity, redefined for those in the know.</p>
-<h2>We don’t believe a website can build trust. That comes from experience, from working together through good times and bad.
-So, if you're here out of curiosity—welcome, but this isn’t a pitch.<br/>
-If you already know us—hello again. You know how to reach us.</h2>
-</header>
-
-<section id="services">
-  <h2>What We Do</h2>
-  <ul>
-    <li><strong>Risk Assessment</strong><br>Uncover hidden exposures before they become headlines.</li>
-    <li><strong>Penetration Testing</strong><br>Real‑world attack simulations, tailored to your environment.</li>
-    <li><strong>Incident Response</strong><br>Rapid containment and forensic clarity, 24/7.</li>
-    <li><strong>Strategy & Governance</strong><br>Align security with business objectives and regulatory demands.</li>
-  </ul>
-</section>
-
-<section id="why">
-  <p>Trusted by financial institutions, government bodies, and Fortune 500 innovators.</p>
-</section>
-
-<section id="contact">
-  <a href="mailto:info@biml-consulting.nl" class="btn">Let’s Talk Privately</a>
-</section>
-
-
-<footer>
-  <small>© 2025 Your Company Name – All rights reserved.</small>
-</footer>
-  </body>
-</html>
+---
+layout: watch
+title: AI & ML security watch
+---
+<h1>AI &amp; ML security watch</h1>
+<p class="meta">A daily digest of new AI and machine learning security news, research and advisories, covering the previous 24 hours.</p>
+{% assign entries = site.pages | where: "watch_entry", true | sort: "date" | reverse %}
+{% if entries.size == 0 %}
+<p>No digests yet. The first one appears after the next morning run.</p>
+{% else %}
+<ul class="entries">
+{% for e in entries %}
+  <li><span class="date">{{ e.date }}</span><a href="{{ e.url }}">{{ e.headline | default: e.title }}</a></li>
+{% endfor %}
+</ul>
+{% endif %}
