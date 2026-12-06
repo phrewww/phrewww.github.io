@@ -1,0 +1,38 @@
+{%- comment -%}
+  Day list: every daily file of one series, newest first, grouped by month.
+  Usage: {% include day-list.html section=sec %}
+{%- endcomment -%}
+{%- assign dl_sec = include.section -%}
+{%- assign dl_entries = site.pages | where: dl_sec.key, true | sort: "day" | reverse -%}
+{%- if dl_entries.size == 0 %}
+<div class="empty">
+  <p class="empty-title">{{ dl_sec.empty }}</p>
+  <p class="empty-text">Until then, read {% for s in site.data.sections %}{% if s[1].url != dl_sec.url %}the <a href="{{ s[1].url }}">{{ s[1].name | escape }}</a>{% endif %}{% endfor %}.</p>
+</div>
+{%- else %}
+{%- assign dl_months = dl_entries | group_by_exp: "e", "e.day | slice: 0, 7" %}
+<div class="days">
+  {%- for m in dl_months %}
+  <section class="days-month" aria-labelledby="m-{{ m.name }}">
+    <h2 class="days-month-title" id="m-{{ m.name }}">{{ m.items.first.day | date: "%B %Y" }}</h2>
+    <ol class="days-list" reversed>
+      {%- for e in m.items %}
+      {%- include count-items.html page=e %}
+      <li class="day{% if forloop.first and forloop.parentloop.first %} day--latest{% endif %}{% if n_items == 0 %} day--quiet{% endif %}">
+        <a class="day-link" href="{{ e.url }}">
+          <span class="day-when">
+            <time class="day-date" datetime="{{ e.day }}">{{ e.day }}</time>
+            <span class="day-weekday">{{ e.day | date: "%A" }}</span>
+          </span>
+          <span class="day-what">
+            <span class="day-headline">{{ e.headline | default: e.title | escape }}</span>
+            <span class="day-count">{{ n_label }}</span>
+          </span>
+        </a>
+      </li>
+      {%- endfor %}
+    </ol>
+  </section>
+  {%- endfor %}
+</div>
+{%- endif %}

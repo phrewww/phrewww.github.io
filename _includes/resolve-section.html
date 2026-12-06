@@ -1,0 +1,19 @@
+{%- comment -%}
+  Works out which publication (series) the current page belongs to and what
+  kind of page it is. Sets: sec_key, sec, is_entry, page_kind.
+  Daily files say which series they belong to with `watch_entry: true` or
+  `cyber_entry: true`; section index pages say it with `section:`.
+{%- endcomment -%}
+{%- assign sec_key = '' -%}
+{%- if page.cyber_entry -%}{%- assign sec_key = 'cyber' -%}
+{%- elsif page.watch_entry -%}{%- assign sec_key = 'watch' -%}
+{%- elsif page.section -%}{%- assign sec_key = page.section -%}
+{%- endif -%}
+{%- assign sec = nil -%}
+{%- if sec_key != '' -%}{%- assign sec = site.data.sections[sec_key] -%}{%- endif -%}
+{%- if page.watch_entry or page.cyber_entry -%}{%- assign is_entry = true -%}{%- else -%}{%- assign is_entry = false -%}{%- endif -%}
+{%- if is_entry -%}{%- assign page_kind = 'entry' -%}
+{%- elsif page.layout == 'section' -%}{%- assign page_kind = 'section' -%}
+{%- elsif page.url == '/' or page.url == '/index.html' -%}{%- assign page_kind = 'home' -%}
+{%- else -%}{%- assign page_kind = 'other' -%}
+{%- endif -%}

@@ -1,0 +1,24 @@
+{%- comment -%}
+  Masthead. On publication pages it sits inside the series band; on section
+  index pages the band continues into the cover (publication name + summary).
+{%- endcomment -%}
+<header class="masthead{% if sec %} band{% if page_kind == 'section' %} band--cover{% endif %}{% endif %}">
+  <div class="frame masthead-row">
+    <a class="brand" href="/">{% include mark.html %}<span class="brand-name">phrewww</span></a>
+    <nav class="pubnav" aria-label="Publications">
+      <ul>
+        {%- for s in site.data.sections %}
+        <li><a href="{{ s[1].url }}"{% if s[0] == sec_key %} aria-current="{% if page_kind == 'section' %}page{% else %}true{% endif %}"{% endif %}>{{ s[1].name | escape }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+  </div>
+  {%- if page_kind == 'section' and sec %}
+  {%- assign cover_latest = site.pages | where: sec.key, true | sort: "day" | last %}
+  <div class="frame cover">
+    <h1 class="cover-title">{{ sec.name | escape }}</h1>
+    <p class="cover-summary">{{ sec.summary }}</p>
+    <p class="cover-note">Published each morning, Amsterdam time.{% if cover_latest %} Latest: <a href="{{ cover_latest.url }}"><time datetime="{{ cover_latest.day }}">{{ cover_latest.day | date: "%A %-d %B" }}</time></a>.{% endif %}</p>
+  </div>
+  {%- endif %}
+</header>

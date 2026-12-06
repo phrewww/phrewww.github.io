@@ -1,33 +1,128 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title }}</title>
-  {% if page.headline %}<meta name="description" content="{{ page.headline | escape }}">{% endif %}
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/watch.css">
-</head>
-<body>
-  {% if page.cyber_entry or page.section == "cyber" %}{% assign s_url = "/cyber/" %}{% assign s_name = "Cyber security brief" %}{% else %}{% assign s_url = "/watch/" %}{% assign s_name = "AI &amp; ML security watch" %}{% endif %}
-  {% if page.watch_entry or page.cyber_entry %}{% assign is_entry = true %}{% else %}{% assign is_entry = false %}{% endif %}
-  <nav class="top">
-    <a href="{{ s_url }}">{{ s_name }}</a>
-    {% if is_entry %}<a class="back" href="{{ s_url }}">All days</a>{% else %}<a class="back" href="/">phrewww</a>{% endif %}
+---
+layout: base
+---
+{%- comment -%}
+  `watch` is the layout every daily file names in its front matter, for both
+  series. Do not rename it. Daily files render as a digest; anything else
+  that uses this layout (older index pages) renders its content unchanged.
+
+  The digest is built from the rendered Markdown without changing it:
+    # YYYY-MM-DD          -> dateline (H1)
+    first paragraph       -> standfirst
+    ### Title (YYYY-MM-DD) -> item heading (output as h2, so the outline is
+                             h1 > h2), date moved to the rail
+    <p>◆ Evidence: ...    -> p.evidence with a rail tag
+    <p>◇ Analysis: ...    -> p.analysis with a rail tag
+  All of it is plain Liquid, so it works on GitHub Pages without plugins
+  and without JavaScript. See DESIGN.md, "Data contract".
+{%- endcomment -%}
+{%- include resolve-section.html -%}
+{%- unless is_entry -%}
+<div class="frame">
+{{ content }}
+</div>
+{%- else -%}
+{%- assign raw = content | strip -%}
+
+{%- comment -%} Dateline: the bare date in the H1. {%- endcomment -%}
+{%- assign dateline = page.day -%}
+{%- assign rest = raw -%}
+{%- if raw contains '</h1>' -%}
+  {%- assign h1_parts = raw | split: '</h1>' -%}
+  {%- assign h1_html = h1_parts.first | append: '</h1>' -%}
+  {%- assign h1_text = h1_parts.first | split: '>' | last | strip -%}
+  {%- if h1_text != '' -%}{%- assign dateline = h1_text -%}{%- endif -%}
+  {%- assign rest = raw | remove_first: h1_html | strip -%}
+{%- endif -%}
+
+{%- comment -%} Standfirst: the first paragraph, unless it is already an item. {%- endcomment -%}
+{%- assign standfirst = '' -%}
+{%- assign rest_open = rest | slice: 0, 3 -%}
+{%- if rest_open == '<p>' -%}
+  {%- assign sf_parts = rest | split: '</p>' -%}
+  {%- assign sf_inner = sf_parts.first | remove_first: '<p>' -%}
+  {%- assign sf_first_char = sf_inner | strip | slice: 0, 1 -%}
+  {%- unless sf_first_char == '◆' or sf_first_char == '◇' -%}
+    {%- assign standfirst = sf_inner -%}
+    {%- assign sf_html = sf_parts.first | append: '</p>' -%}
+    {%- assign rest = rest | remove_first: sf_html | strip -%}
+  {%- endunless -%}
+{%- endif -%}
+{%- if standfirst == '' and page.headline -%}{%- assign standfirst = page.headline | escape -%}{%- endif -%}
+
+{%- comment -%} Evidence and Analysis paragraphs. {%- endcomment -%}
+{%- capture ev_open -%}<p class="evidence"><span class="tag tag--evidence"><span class="tag-mark tag-mark--evidence" aria-hidden="true"></span>Evidence<span class="vh">: </span></span>{%- endcapture -%}
+{%- capture an_open -%}<p class="analysis"><span class="tag tag--analysis"><span class="tag-mark tag-mark--analysis" aria-hidden="true"></span>Analysis<span class="vh">: </span></span>{%- endcapture -%}
+{%- assign rest = rest
+    | replace: '<p>◆ Evidence: ', ev_open
+    | replace: '<p>◇ Analysis: ', an_open
+    | replace: '<p>◆', '<p class="evidence">◆'
+    | replace: '<p>◇', '<p class="analysis">◇' -%}
+
+{%- comment -%} Item headings: output as h2 (h1 is the dateline); move a trailing "(YYYY-MM-DD)" into a dated rail label. {%- endcomment -%}
+{%- capture body -%}
+{%- assign chunks = rest | split: '<h3' -%}
+{%- for chunk in chunks -%}
+  {%- if forloop.first -%}{{ chunk }}{%- continue -%}{%- endif -%}
+  {%- assign h_parts = chunk | split: '</h3>' -%}
+  {%- assign h_head = h_parts.first -%}
+  {%- assign h_tail = chunk | remove_first: h_head | remove_first: '</h3>' -%}
+  {%- assign bits = h_head | split: ' (' -%}
+  {%- assign last_bit = bits | last -%}
+  {%- assign last_end = last_bit | slice: -1, 1 -%}
+  {%- assign last_start = last_bit | slice: 0, 2 -%}
+  {%- if bits.size > 1 and last_bit.size == 11 and last_end == ')' and last_start == '20' -%}
+    {%- assign item_date = last_bit | remove: ')' -%}
+    {%- capture h_title -%}{%- for b in bits -%}{%- unless forloop.last -%}{%- unless forloop.first -%}{{ ' (' }}{%- endunless -%}{{ b }}{%- endunless -%}{%- endfor -%}{%- endcapture -%}
+<h2 class="item-title"{{ h_title }} <span class="item-date"><span class="vh">Reported </span><time datetime="{{ item_date }}">{{ item_date }}</time></span></h2>{{ h_tail }}
+  {%- else -%}
+<h2 class="item-title"{{ chunk | replace_first: '</h3>', '</h2>' }}
+  {%- endif -%}
+{%- endfor -%}
+{%- endcapture -%}
+
+{%- include count-items.html page=page -%}
+{%- assign all_days = site.pages | where: sec.key, true | sort: "day" -%}
+{%- assign here = -1 -%}
+{%- for e in all_days -%}{%- if e.url == page.url -%}{%- assign here = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+{%- assign earlier = nil -%}{%- assign later = nil -%}
+{%- if here > 0 -%}{%- assign i = here | minus: 1 -%}{%- assign earlier = all_days[i] -%}{%- endif -%}
+{%- assign i = here | plus: 1 -%}
+{%- if here >= 0 and i < all_days.size -%}{%- assign later = all_days[i] -%}{%- endif -%}
+
+<article class="frame digest{% if n_items == 0 %} digest--quiet{% endif %}" aria-labelledby="dateline">
+  <header class="digest-head">
+    <h1 class="dateline" id="dateline"><span class="vh">{{ sec.name | escape }}, </span><time datetime="{{ page.day }}">{{ dateline }}</time></h1>
+    <p class="digest-when">
+      <span class="digest-weekday">{{ page.day | date: "%A" }}</span>
+      <span class="digest-date">{{ page.day | date: "%-d %B %Y" }}</span>
+      <span class="digest-count">{{ n_label }}</span>
+    </p>
+    {%- if standfirst != '' %}
+    <p class="standfirst">{{ standfirst }}</p>
+    {%- endif %}
+  </header>
+  {%- if body != '' %}
+  <div class="digest-body">
+{{ body }}
+  </div>
+  {%- endif %}
+  <nav class="day-nav" aria-label="Other days">
+    {%- if earlier %}
+    <a class="day-nav-link day-nav-link--earlier" href="{{ earlier.url }}" rel="prev">
+      <span class="day-nav-label">Earlier day</span>
+      <time datetime="{{ earlier.day }}">{{ earlier.day }}</time>
+      <span class="day-nav-headline">{{ earlier.headline | escape }}</span>
+    </a>
+    {%- endif %}
+    {%- if later %}
+    <a class="day-nav-link day-nav-link--later" href="{{ later.url }}" rel="next">
+      <span class="day-nav-label">Later day</span>
+      <time datetime="{{ later.day }}">{{ later.day }}</time>
+      <span class="day-nav-headline">{{ later.headline | escape }}</span>
+    </a>
+    {%- endif %}
+    <a class="day-nav-all" href="{{ sec.url }}">All days<span class="vh"> of the {{ sec.name | escape }}</span></a>
   </nav>
-  <main{% if is_entry %} class="digest"{% endif %}>
-    {{ content }}
-  </main>
-  <footer>Compiled automatically each morning, Amsterdam time. Items paraphrase their linked sources. ◆ marks what a source states; ◇ marks interpretation. Check the source before acting.</footer>
-  <script>
-    // Tag Evidence / Analysis paragraphs so they can be styled apart.
-    document.querySelectorAll('main.digest p').forEach(function (p) {
-      var t = p.textContent.trim();
-      if (t.indexOf('◆') === 0) p.classList.add('evidence');
-      else if (t.indexOf('◇') === 0) p.classList.add('analysis');
-    });
-  </script>
-</body>
-</html>
+</article>
+{%- endunless -%}

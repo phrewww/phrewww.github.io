@@ -1,0 +1,10 @@
+{%- comment -%}
+  Counts the items in a daily file: one Evidence paragraph (◆) per item.
+  Works on raw Markdown and on rendered HTML alike. Sets n_items, n_label.
+  Usage: {% include count-items.html page=e %}
+{%- endcomment -%}
+{%- assign n_items = include.page.content | split: '◆' | size | minus: 1 | at_least: 0 -%}
+{%- if n_items == 0 -%}{%- assign n_label = 'Quiet day' -%}
+{%- elsif n_items == 1 -%}{%- assign n_label = '1 item' -%}
+{%- else -%}{%- capture n_label -%}{{ n_items }} items{%- endcapture -%}
+{%- endif -%}

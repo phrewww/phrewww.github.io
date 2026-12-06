@@ -1,0 +1,14 @@
+# One entry per daily publication. Keys must match the `section:` value of the
+# section index page and the `<key>_entry: true` flag in daily files.
+watch:
+  key: watch_entry
+  name: "AI & ML security watch"
+  url: /watch/
+  summary: "What changed in AI and machine learning security in the past 24 hours: vulnerabilities in models, agents and their tools, new research, vendor advisories and regulation."
+  empty: "No days published yet. The first watch appears after the next morning run."
+cyber:
+  key: cyber_entry
+  name: "Cyber security brief"
+  url: /cyber/
+  summary: "What changed across the wider field in the past 24 hours: exploited vulnerabilities, major incidents, threat activity, critical patches and regulation, read from Europe."
+  empty: "No days published yet. The first brief appears after the next morning run."
