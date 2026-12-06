@@ -101,12 +101,10 @@
 :root {
   /* ---- 1. Reference ---------------------------------------------------- */
   --fog-50:     #F4F5F7;   /* light page */
-  --fog-100:    #E8EBF0;   /* light raised (analysis ground) */
   --fog-300:    #C9D0DB;   /* light rule */
   --slate-600:  #535F75;   /* light muted text */
   --navy-900:   #131C31;   /* light ink, amber band ink */
   --navy-950:   #0E1527;   /* dark page */
-  --navy-850:   #172038;   /* dark raised */
   --navy-700:   #2D3A57;   /* dark rule */
   --mist-100:   #E6EAF2;   /* dark ink */
   --mist-400:   #A0ABBF;   /* dark muted */
@@ -137,8 +135,8 @@
   --text-lg:       1.375rem;                           /* 22 — item headings       */
   --text-xl:       clamp(1.5rem, 1.1rem + 1.4vw, 1.875rem);   /* standfirst         */
   --text-2xl:      clamp(1.875rem, 1.3rem + 2.2vw, 2.75rem);  /* front names        */
-  --text-display:  clamp(2.75rem, 1.2rem + 6.2vw, 6.25rem);   /* landing statement  */
-  --text-dateline: clamp(3.5rem, 0.5rem + 15vw, 10rem);         /* digest H1 (date)   */
+  --text-display:  clamp(2.25rem, 0.5rem + 6.9vw, 6.25rem);   /* landing statement  */
+  --text-dateline: clamp(3.25rem, 1rem + 9vw, 6rem);            /* digest H1 (date)   */
 
   --leading-tight: 1.05;
   --leading-snug:  1.3;
@@ -161,15 +159,15 @@
   --measure:   40rem;   /* reading column, ~70 characters of serif   */
   --rail:      11rem;   /* annotation rail left of the reading column */
   --rail-gap:  2.5rem;
-  --gutter:    clamp(1.25rem, 4vw, 3rem);
+  --gutter:    clamp(1rem, 4vw, 3rem);
 
-  /* Shape: one radius, used only for the analysis ground and the tag key.
-     Publication fronts use a cut corner instead (see components). */
-  --radius:    3px;
-  --cut:       1.5rem;
+  /* Shape: square corners throughout; the only radius is on focus rings. */
+  --radius:    0;
 
   --rule-thin:  1px;
   --rule-thick: 6px;
+  --rule-accent: 3px;   /* analysis rule */
+  --target:    2.75rem; /* 44px minimum hit area for standalone links */
   --focus-width: 3px;
 
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
@@ -178,10 +176,9 @@
   /* ---- 2. Semantic (light) ---------------------------------------------- */
   color-scheme: light dark;
   --surface:        var(--fog-50);
-  --surface-raised: var(--fog-100);
   --rule:           var(--fog-300);
-  --text:           var(--navy-900);   /* 15.6:1 on surface, 14.2:1 on raised */
-  --text-muted:     var(--slate-600);  /*  5.9:1 on surface,  5.4:1 on raised */
+  --text:           var(--navy-900);   /* 15.6:1 on surface */
+  --text-muted:     var(--slate-600);  /*  5.9:1 on surface */
 
   /* ---- 3. Series (default: neutral = ink) -------------------------------- */
   --accent:         var(--text);      /* accent text and focus: needs 4.5:1           */
@@ -195,16 +192,16 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --surface:        var(--navy-950);
-    --surface-raised: var(--navy-850);
     --rule:           var(--navy-700);
-    --text:           var(--mist-100);  /* 15.1:1 on surface, 13.4:1 on raised */
-    --text-muted:     var(--mist-400);  /*  7.9:1 on surface,  7.0:1 on raised */
+    --text:           var(--mist-100);  /* 15.1:1 on surface */
+    --text-muted:     var(--mist-400);  /*  7.9:1 on surface */
   }
 }
 
 /* Series. Bands keep the same colours in both schemes: they are the
    publication's identity, like the colour of a book series. */
 .series-watch {
+  --series-accent: var(--violet-600);
   --accent:     var(--violet-600);    /* 7.2:1 on light surface */
   --accent-display: var(--violet-600);
   --band-bg:    var(--violet-600);
@@ -212,13 +209,14 @@
   --band-muted: var(--violet-200);    /* 5.5:1 */
 }
 .series-cyber {
+  --series-accent: var(--amber-800);
   --accent:     var(--amber-800);     /* 5.9:1 on light surface */
-  --accent-display: var(--amber-700); /* 3.8:1 on light surface, 3.5:1 on raised */
+  --accent-display: var(--amber-700); /* 3.8:1 on light surface */
   --band-bg:    var(--amber-400);
   --band-fg:    var(--navy-900);      /* 8.4:1 */
   --band-muted: var(--amber-900);     /* 5.8:1 */
 }
 @media (prefers-color-scheme: dark) {
-  .series-watch { --accent: var(--violet-300); --accent-display: var(--violet-300); } /* 8.4:1 */
-  .series-cyber { --accent: var(--amber-300); --accent-display: var(--amber-300); }  /* 10.1:1 */
+  .series-watch { --series-accent: var(--violet-300); --accent: var(--violet-300); --accent-display: var(--violet-300); } /* 8.4:1 */
+  .series-cyber { --series-accent: var(--amber-300); --accent: var(--amber-300); --accent-display: var(--amber-300); }    /* 10.1:1 */
 }
