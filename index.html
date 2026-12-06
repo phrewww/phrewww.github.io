@@ -1,48 +1,20 @@
 ---
-layout: null
+layout: base
 ---
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>phrewww — notes on AI and machine learning security</title>
-  <meta name="description" content="Notes on AI and machine learning security, and a daily digest of what changed.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/site.css">
-</head>
-<body>
-  <header><a class="handle" href="/">phrewww</a></header>
+<div class="frame intro">
+  <h1 class="statement">Security for systems that reason and act.</h1>
+  <p class="intro-text">Agents, models and the tools they call open attack paths that older controls were not built for. Two short daily publications track what changed: one on AI and machine learning security, one on the wider cyber field. Each is written in the Netherlands and published every morning.</p>
+</div>
 
-  <main>
-    <h1>Security for systems that reason and act.</h1>
-    <p class="intro">Agents, models and the tools they call widen the attack surface in ways older controls were not built for. This is where I keep track of what changes, in AI security and across the wider field.</p>
+<section class="frame fronts" aria-label="Daily publications">
+  {% include pub-front.html id="watch" %}
+  {% include pub-front.html id="cyber" %}
+</section>
 
-    <div class="digests">
-      {% assign latest_ai = site.pages | where: "watch_entry", true | sort: "day" | last %}
-      <a class="watch-link" href="/watch/">
-        <span class="pulse" aria-hidden="true"></span>
-        <span>
-          <strong>AI &amp; ML security watch</strong>
-          <span class="desc">New vulnerabilities, research, advisories and regulation affecting AI systems. Published each morning.</span>
-          {% if latest_ai %}<span class="latest"><time datetime="{{ latest_ai.day }}">{{ latest_ai.day }}</time>{{ latest_ai.headline }}</span>{% endif %}
-        </span>
-      </a>
-
-      {% assign latest_cyber = site.pages | where: "cyber_entry", true | sort: "day" | last %}
-      <a class="watch-link" href="/cyber/">
-        <span class="pulse cyber" aria-hidden="true"></span>
-        <span>
-          <strong>Cyber security brief</strong>
-          <span class="desc">Exploited vulnerabilities, major incidents, threat activity and regulation across the wider field. Published each morning.</span>
-          {% if latest_cyber %}<span class="latest"><time datetime="{{ latest_cyber.day }}">{{ latest_cyber.day }}</time>{{ latest_cyber.headline }}</span>{% endif %}
-        </span>
-      </a>
-    </div>
-  </main>
-
-  <footer><a href="https://github.com/phrewww">GitHub</a></footer>
-</body>
-</html>
+<section class="frame method" aria-labelledby="method-title">
+  <h2 class="method-title" id="method-title">How each item is written</h2>
+  <div class="method-body">
+    {% include key.html %}
+    <p class="method-note">Items are compiled automatically from public sources and paraphrase them. The sources are linked at the end of each Evidence paragraph: check them before acting.</p>
+  </div>
+</section>
