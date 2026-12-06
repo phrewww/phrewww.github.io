@@ -1,0 +1,16 @@
+---
+layout: watch
+title: AI & ML security watch
+---
+<h1>AI &amp; ML security watch</h1>
+<p class="lede">What changed in AI and machine learning security over the previous 24 hours: vulnerabilities, research, vendor advisories and regulation. Published each morning.</p>
+{% assign entries = site.pages | where: "watch_entry", true | sort: "day" | reverse %}
+{% if entries.size == 0 %}
+<p class="empty">The first digest appears after the next morning run.</p>
+{% else %}
+<ul class="days">
+{% for e in entries %}
+  <li><a href="{{ e.url }}"><time datetime="{{ e.day }}">{{ e.day }}</time><span>{{ e.headline | default: e.title }}</span></a></li>
+{% endfor %}
+</ul>
+{% endif %}

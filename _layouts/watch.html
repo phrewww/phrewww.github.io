@@ -4,13 +4,28 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title }}</title>
-  <link rel="stylesheet" href="/assets/style.css">
+  {% if page.headline %}<meta name="description" content="{{ page.headline | escape }}">{% endif %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/watch.css">
 </head>
 <body>
-  <main>
-    {% unless page.url == "/" %}<nav><a href="/">← All digests</a></nav>{% endunless %}
+  <nav class="top">
+    <a href="/watch/">AI &amp; ML security watch</a>
+    {% if page.watch_entry %}<a class="back" href="/watch/">All days</a>{% else %}<a class="back" href="/">phrewww</a>{% endif %}
+  </nav>
+  <main{% if page.watch_entry %} class="digest"{% endif %}>
     {{ content }}
   </main>
-  <footer>Generated automatically each morning (Europe/Amsterdam). Summaries paraphrase their linked sources; check the source before acting.</footer>
+  <footer>Compiled automatically each morning, Amsterdam time. Items paraphrase their linked sources. ◆ marks what a source states; ◇ marks interpretation. Check the source before acting.</footer>
+  <script>
+    // Tag Evidence / Analysis paragraphs so they can be styled apart.
+    document.querySelectorAll('main.digest p').forEach(function (p) {
+      var t = p.textContent.trim();
+      if (t.indexOf('◆') === 0) p.classList.add('evidence');
+      else if (t.indexOf('◇') === 0) p.classList.add('analysis');
+    });
+  </script>
 </body>
 </html>
