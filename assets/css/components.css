@@ -203,9 +203,13 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
   color: var(--band-muted);
 }
 .front-latest {
-  margin-top: auto;
+  /* Dates and headlines line up across the two fronts; actions sit at the bottom. */
+  flex: 1;
+  display: flex;
+  flex-direction: column;
   padding-top: var(--space-6);
 }
+.front-latest .front-actions { margin-top: auto; padding-top: var(--space-4); }
 .front-date {
   display: flex;
   flex-wrap: wrap;
