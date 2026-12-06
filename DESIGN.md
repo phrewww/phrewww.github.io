@@ -1,7 +1,9 @@
 # phrewww design system
 
-phrewww.github.io publishes two daily security publications and a landing page
-that introduces them. This file is for two kinds of reader: **automated
+phrewww.github.io publishes two daily security briefings and a landing page
+that introduces them. Both briefings are compiled each morning (Amsterdam
+time) by an AI model from public sources and published without human review;
+the site says so plainly wherever it describes them. This file is for two kinds of reader: **automated
 writers** (the scheduled tasks that add a file every morning) and **people
 changing the design**. Read the data contract first.
 
@@ -71,6 +73,8 @@ On a quiet day the body is only the H1 and the headline paragraph.
    `◆` characters.
 10. Sources are Markdown links at the end of the Evidence paragraph.
 11. No raw HTML, no images, no extra front-matter keys are needed.
+12. The site says no person writes or reviews an issue. Keep generated text
+    consistent with that: no bylines and no claims of human review.
 
 ### 1.4 How the site reads the contract (for designers)
 
@@ -80,7 +84,7 @@ On a quiet day the body is only the H1 and the headline paragraph.
 | `layout: watch` | `_layouts/watch.html` (wraps `_layouts/base.html`) | Digest page for files with a flag; plain content for anything else |
 | `# YYYY-MM-DD` | `watch.html` splits the rendered HTML on the first `</h1>` | Dateline: the giant date, as the page's `h1` |
 | First paragraph | `watch.html` takes the first `<p>` after the H1 (unless it starts with ◆/◇) | Standfirst. Falls back to `headline` if missing |
-| `### Title (YYYY-MM-DD)` | `watch.html` splits on `<h3`, and moves a trailing `(20YY-MM-DD)` into a rail label | Item heading, rendered as `h2.item-title` so the outline is h1 > h2 |
+| `### Title (YYYY-MM-DD)` | `watch.html` splits on `<h3`, reads kramdown's `id`, and moves a trailing `(20YY-MM-DD)` into a rail label | Item heading, rendered as `h2.item-title` (outline h1 > h2) with "Reported 5 Dec 2026" in the rail, and an entry in the "In this issue" list linking to `#<id>` |
 | `<p>◆ Evidence: ` | Liquid `replace` | `p.evidence` with a rail tag |
 | `<p>◇ Analysis: ` | Liquid `replace` | `p.analysis` with a rail tag |
 | Any other `<p>◆…` / `<p>◇…` | Liquid `replace` (fallback) | Same classes, original text kept |
@@ -113,11 +117,18 @@ reading.
 
 The content model comes from intelligence tradecraft: what a source states is
 kept apart from what it might mean. **Evidence** (filled diamond ◆) is set in
-the reading serif on the page. **Analysis** (hollow diamond ◇) switches to the
-sans on a raised ground, the analyst's voice. Each carries a label in the
-left-hand **rail**, along with the item date, so the reader can scan the
-margin and the column separately. The distinction never depends on colour
-alone: glyph, label, typeface and ground all differ.
+the reading serif. **Analysis** (hollow diamond ◇) is the model's
+interpretation: set in the sans at the same reading size, with a 3px rule in
+the series accent, so it reads as primary content, not an aside. Each carries
+a label in the left-hand **rail**, along with "Reported <date>", so the reader
+can scan the margin and the column separately. The distinction never depends
+on colour alone: glyph, label, typeface and rule all differ.
+
+**Honest copy.** No person writes or reviews the briefings. The landing page,
+the key and the footer say that they are compiled by an AI model from public
+sources, that Analysis is machine-generated interpretation, and that readers
+should check the sources before acting. The owner appears only as the handle
+`phrewww` and a GitHub link.
 
 What it deliberately avoids: terminal green on black, hacker monospace, SaaS
 cards with soft shadows, blog-theme chrome, uppercase eyebrow labels.
@@ -136,12 +147,10 @@ Reference palette:
 | Token | Hex | Use |
 |---|---|---|
 | `--fog-50` | `#F4F5F7` | Light page |
-| `--fog-100` | `#E8EBF0` | Light raised (analysis ground) |
 | `--fog-300` | `#C9D0DB` | Light rules |
 | `--slate-600` | `#535F75` | Light muted text |
 | `--navy-900` | `#131C31` | Light ink; text on amber |
 | `--navy-950` | `#0E1527` | Dark page |
-| `--navy-850` | `#172038` | Dark raised |
 | `--navy-700` | `#2D3A57` | Dark rules |
 | `--mist-100` | `#E6EAF2` | Dark ink |
 | `--mist-400` | `#A0ABBF` | Dark muted text |
@@ -154,35 +163,33 @@ Reference palette:
 | `--amber-700` | `#B36B00` | Cyber display accent (light): large text and marks |
 | `--amber-300` | `#F3B65A` | Cyber accent (dark) |
 
-Semantic tokens: `--surface`, `--surface-raised`, `--rule`, `--text`,
-`--text-muted`. Series tokens (set by `.series-watch` / `.series-cyber`):
-`--accent` (text, 4.5:1), `--accent-display` (large text and marks, 3:1),
-`--band-bg`, `--band-fg`, `--band-muted`.
+Semantic tokens: `--surface`, `--rule`, `--text`, `--text-muted`. Series
+tokens (set by `.series-watch` / `.series-cyber`): `--series-accent`,
+`--accent` (text, 4.5:1), `--accent-display` (large text, rules and marks,
+3:1), `--band-bg`, `--band-fg`, `--band-muted`.
 
 **Light and dark.** The site follows `prefers-color-scheme`. Semantic tokens
-swap; the bands keep their colours in both schemes, because they are the
-identity.
+swap. In light mode the series colour fills the masthead strip, the section
+cover and the landing fronts. In dark mode full-saturation colour stays in
+the masthead strip only; covers and fronts sit on the dark surface under a
+6px rule in the (lighter) series accent.
 
 ### 3.2 Contrast (WCAG 2.2, measured)
 
 | Pair | Light | Dark | Needs |
 |---|---|---|---|
 | Text on surface | 15.6 | 15.1 | 4.5 |
-| Text on raised | 14.2 | 13.4 | 4.5 |
 | Muted on surface | 5.9 | 7.9 | 4.5 |
-| Muted on raised | 5.4 | 7.0 | 4.5 |
 | Watch accent on surface | 7.2 | 8.4 | 4.5 |
-| Watch accent on raised | 6.6 | 7.5 | 4.5 |
 | Cyber accent text on surface | 5.9 | 10.1 | 4.5 |
-| Cyber accent text on raised | 5.4 | 9.0 | 4.5 |
 | Cyber display accent on surface | 3.8 | 10.1 | 3.0 (large/marks) |
-| Cyber display accent on raised | 3.5 | 9.0 | 3.0 (large/marks) |
 | White on violet band | 7.8 | 7.8 | 4.5 |
 | Violet-200 on violet band | 5.5 | 5.5 | 4.5 |
 | Navy on amber band | 8.4 | 8.4 | 4.5 |
 | Amber-900 on amber band | 5.8 | 5.8 | 4.5 |
 
 Rules (`--rule`) are decorative separators, not UI boundaries, and are exempt.
+The analysis rule uses `--accent-display` (3:1 or better in both schemes).
 
 ### 3.3 Type
 
@@ -191,8 +198,11 @@ Rules (`--rule`) are decorative separators, not UI boundaries, and are exempt.
 | **Archivo** (variable, width 62–125 %, weight 100–900) | Structure: mastheads, names, dates, headings, labels, analysis text | `archivo-latin-wdth-normal.woff2` (90 KB) |
 | **Newsreader** 400, 400 italic, 600 | Reading: standfirsts, evidence, headlines, summaries | 3 × ~23 KB |
 
-Self-hosted in `assets/fonts/` with their OFL licences (161 KB total, latin
-subset). No third-party requests.
+Self-hosted in `assets/fonts/` with their OFL licences. The latin subset
+(161 KB) is preloaded. A latin-ext subset of each file (131 KB in total) is
+declared with its own `unicode-range`, so browsers fetch it only when a page
+contains extended-Latin characters (Turkish ş ğ İ, Polish ł ś ć, Czech č and
+the like). No third-party requests.
 
 Width tokens: `--wdth-condensed` 68 %, `--wdth-semi` 84 %, `--wdth-normal`
 100 %. The dateline uses the axis minimum, 62 %.
@@ -207,7 +217,7 @@ Width tokens: `--wdth-condensed` 68 %, `--wdth-semi` 84 %, `--wdth-normal`
 | `--text-xl` | 24–30px fluid | Standfirst, latest headline |
 | `--text-2xl` | 30–44px fluid | Front names |
 | `--text-display` | 44–100px fluid | Landing statement, cover title |
-| `--text-dateline` | 56–160px fluid | Digest dateline |
+| `--text-dateline` | 52–96px fluid | Digest dateline (capped at 6rem) |
 
 Sentence case throughout. No all-caps labels. Numerals in dates are tabular.
 
@@ -215,12 +225,18 @@ Sentence case throughout. No all-caps labels. Numerals in dates are tabular.
 
 - Spacing: 4px base, `--space-1` (4) to `--space-9` (96).
 - `--frame` 66rem outer frame; `--measure` 40rem reading column (~70
-  characters); `--rail` 11rem annotation rail (9rem below 64rem wide, folds
-  into the column below 52rem); `--rail-gap` 2.5rem; `--gutter` 20–48px.
-- `--radius` 3px, used only on the analysis ground. Publication fronts use a
-  cut top-right corner (`--cut`, 24px), like the tab of a dossier folder.
-- `--rule-thin` 1px (separators), `--rule-thick` 6px (end of a digest).
-- `--focus-width` 3px.
+  characters); analysis capped at 36rem; `--rail` 11rem annotation rail
+  (9rem below 64rem wide, folds into the column below 52rem); `--rail-gap`
+  2.5rem; `--gutter` 16–48px.
+- Below 52rem the reading size drops to 18px (`--text-read: 1.125rem`).
+- `--radius` 0: square corners throughout.
+- `--rule-thin` 1px (separators), `--rule-accent` 3px (analysis),
+  `--rule-thick` 6px (end of a digest; dark-mode covers and fronts).
+- `--focus-width` 3px. `--target` 44px: minimum hit area for every
+  standalone link (brand, nav, actions, contents, footer links, day
+  navigation). Inline links inside paragraphs are exempt (WCAG 2.5.8).
+- Hyphenation: `manual` on item titles, standfirsts, contents and analysis;
+  `auto` only on evidence paragraphs below 52rem.
 
 ### 3.5 Motion
 
@@ -238,14 +254,16 @@ animation. `prefers-reduced-motion: reduce` removes transitions.
 | **Band** | `.band` | Full-width series colour. Sets `--accent` to the band text colour so links and focus rings stay visible. |
 | **Cover** | masthead, section pages only | Publication name at display size, summary, "Latest" link. |
 | **Statement** | `index.html` | Landing headline and intro. |
-| **Publication front** | `_includes/pub-front.html` | One per series on the landing page: name (to the index), summary, latest date, latest headline (to the day), item count, "All days". Empty state when no files exist yet. |
+| **Publication front** | `_includes/pub-front.html` | One per series on the landing page: name (to the index), summary (hidden below 52rem so the latest headline reaches the first screen), latest date with weekday and item count, latest headline (to the day), and two actions: "Read 6 December" and "All days". Empty state when no files exist yet. |
+| **Action** | `.action`, `.action--primary` | Standalone underlined text link with a 44px hit area. |
 | **Key** | `_includes/key.html` | Explains Evidence and Analysis. Landing page. |
 | **Day list** | `_includes/day-list.html` | Newest first, grouped by month. Rail: date and weekday. Column: headline and item count. The newest day is set larger. Empty state when the series has no files. |
-| **Digest** | `_layouts/watch.html` | Dateline (h1), weekday, date and count (rail), standfirst, items, day navigation. |
-| **Item** | `h2.item-title` + `p.evidence` + `p.analysis` | Rule across rail and column; item date in the rail. |
+| **Digest** | `_layouts/watch.html` | Dateline (h1), weekday, date and count (rail), standfirst, contents, items, day navigation. |
+| **Contents ("In this issue")** | `nav.toc` in `_layouts/watch.html` | Numbered list of item titles linking to kramdown's heading ids. Not rendered on quiet days. |
+| **Item** | `h2.item-title` + `p.evidence` + `p.analysis` | Rule across rail and column; "Reported <date>" in the rail. |
 | **Evidence / analysis tag** | `.tag`, `.tag-mark` | Hung in the rail on wide screens; above the paragraph on narrow ones. The visible label is followed by a visually hidden colon for screen readers. |
 | **Day navigation** | `_layouts/watch.html` | Earlier day, later day, all days. Thick series rule above. |
-| **Footer** | `_includes/footer.html` | Colophon on publication pages; mark, GitHub, TLP:CLEAR, privacy note everywhere. |
+| **Footer** | `_includes/footer.html` | Colophon on publication pages (AI-compiled, not reviewed, check sources); mark, GitHub and privacy note everywhere. |
 | **Empty state** | `.empty`, `.front-empty` | Says when the first issue will appear. On an index page it also links to the other publication. |
 
 ### Page templates
@@ -269,8 +287,9 @@ a series colour pair in `tokens.css`, an index page and a flag.
 - Landmarks: header, nav, main, footer; skip link to `main`.
 - Visible 3px focus ring in the current accent on every link, inverted inside
   bands.
-- Evidence and analysis differ by glyph, label, typeface and ground, never by
-  colour alone; forced-colours mode keeps the marks and the analysis border.
+- Standalone links have hit areas of at least 44px.
+- Evidence and analysis differ by glyph, label, typeface and rule, never by
+  colour alone; forced-colours mode keeps the marks and the analysis rule.
 - Reflows without horizontal scrolling at 320px and under WCAG text-spacing
   overrides.
 - Checked with axe-core (WCAG 2.2 AA and best-practice rules) in light and
