@@ -1,0 +1,11 @@
+# Keep this file minimal. GitHub Pages supplies its own defaults
+# (kramdown with GFM input, auto heading ids). Daily digest files in
+# watch/ and cyber/ depend on those defaults; see DESIGN.md.
+title: phrewww
+description: Security for systems that reason and act, and the wider field around them.
+
+# Documentation is for people and automated writers, not for the site.
+# GitHub Pages would otherwise render front-matter-less Markdown as pages.
+exclude:
+  - DESIGN.md
+  - README.md
