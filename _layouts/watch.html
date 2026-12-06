@@ -10,7 +10,8 @@ layout: base
     # YYYY-MM-DD          -> dateline (H1)
     first paragraph       -> standfirst
     ### Title (YYYY-MM-DD) -> item heading (output as h2, so the outline is
-                             h1 > h2), date moved to the rail
+                             h1 > h2), "Reported <date>" in the rail, and
+                             an entry in the "In this issue" contents
     <p>◆ Evidence: ...    -> p.evidence with a rail tag
     <p>◇ Analysis: ...    -> p.analysis with a rail tag
   All of it is plain Liquid, so it works on GitHub Pages without plugins
@@ -60,6 +61,7 @@ layout: base
     | replace: '<p>◇', '<p class="analysis">◇' -%}
 
 {%- comment -%} Item headings: output as h2 (h1 is the dateline); move a trailing "(YYYY-MM-DD)" into a dated rail label. {%- endcomment -%}
+{%- assign toc = '' -%}
 {%- capture body -%}
 {%- assign chunks = rest | split: '<h3' -%}
 {%- for chunk in chunks -%}
@@ -67,6 +69,9 @@ layout: base
   {%- assign h_parts = chunk | split: '</h3>' -%}
   {%- assign h_head = h_parts.first -%}
   {%- assign h_tail = chunk | remove_first: h_head | remove_first: '</h3>' -%}
+  {%- assign h_attrs = h_head | split: '>' | first -%}
+  {%- assign h_id = '' -%}
+  {%- if h_attrs contains 'id="' -%}{%- assign h_id = h_attrs | split: 'id="' | last | split: '"' | first -%}{%- endif -%}
   {%- assign bits = h_head | split: ' (' -%}
   {%- assign last_bit = bits | last -%}
   {%- assign last_end = last_bit | slice: -1, 1 -%}
@@ -74,9 +79,17 @@ layout: base
   {%- if bits.size > 1 and last_bit.size == 11 and last_end == ')' and last_start == '20' -%}
     {%- assign item_date = last_bit | remove: ')' -%}
     {%- capture h_title -%}{%- for b in bits -%}{%- unless forloop.last -%}{%- unless forloop.first -%}{{ ' (' }}{%- endunless -%}{{ b }}{%- endunless -%}{%- endfor -%}{%- endcapture -%}
-<h2 class="item-title"{{ h_title }} <span class="item-date"><span class="vh">Reported </span><time datetime="{{ item_date }}">{{ item_date }}</time></span></h2>{{ h_tail }}
+<h2 class="item-title"{{ h_title }} <span class="item-date">Reported <time datetime="{{ item_date }}">{{ item_date | date: "%-d %b %Y" }}</time></span></h2>{{ h_tail }}
   {%- else -%}
+    {%- assign h_title = h_head -%}
 <h2 class="item-title"{{ chunk | replace_first: '</h3>', '</h2>' }}
+  {%- endif -%}
+  {%- comment -%} Contents entry: the title text, linked to kramdown's heading id. {%- endcomment -%}
+  {%- assign toc_text = h_title | remove_first: h_attrs | remove_first: '>' | strip_html | strip -%}
+  {%- if h_id != '' -%}
+    {%- capture toc -%}{{ toc }}<li><a href="#{{ h_id }}">{{ toc_text }}</a></li>{%- endcapture -%}
+  {%- else -%}
+    {%- capture toc -%}{{ toc }}<li>{{ toc_text }}</li>{%- endcapture -%}
   {%- endif -%}
 {%- endfor -%}
 {%- endcapture -%}
@@ -100,6 +113,12 @@ layout: base
     </p>
     {%- if standfirst != '' %}
     <p class="standfirst">{{ standfirst }}</p>
+    {%- endif %}
+    {%- if toc != '' %}
+    <nav class="toc" aria-labelledby="toc-title">
+      <h2 class="toc-title" id="toc-title">In this issue</h2>
+      <ol class="toc-list">{{ toc }}</ol>
+    </nav>
     {%- endif %}
   </header>
   {%- if body != '' %}

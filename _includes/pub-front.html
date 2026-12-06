@@ -4,15 +4,18 @@
 {%- endcomment -%}
 {%- assign f = site.data.sections[include.id] -%}
 {%- assign f_latest = site.pages | where: f.key, true | sort: "day" | last -%}
-<article class="front series-{{ include.id }}" aria-labelledby="front-{{ include.id }}">
+<article class="front band series-{{ include.id }}" aria-labelledby="front-{{ include.id }}">
   <h2 class="front-name" id="front-{{ include.id }}"><a href="{{ f.url }}">{{ f.name | escape }}</a></h2>
   <p class="front-summary">{{ f.summary }}</p>
   {%- if f_latest %}
   {%- include count-items.html page=f_latest %}
   <div class="front-latest">
-    <p class="front-date"><time datetime="{{ f_latest.day }}">{{ f_latest.day }}</time> <span class="front-weekday">{{ f_latest.day | date: "%A" }}</span></p>
+    <p class="front-date"><time datetime="{{ f_latest.day }}">{{ f_latest.day }}</time> <span class="front-weekday">{{ f_latest.day | date: "%A" }}, {{ n_label | downcase }}</span></p>
     <p class="front-headline"><a href="{{ f_latest.url }}">{{ f_latest.headline | default: f_latest.title | escape }}</a></p>
-    <p class="front-meta"><span>{{ n_label }}</span> <a href="{{ f.url }}">All days<span class="vh"> of the {{ f.name | escape }}</span></a></p>
+    <p class="front-actions">
+      <a class="action action--primary" href="{{ f_latest.url }}">Read {{ f_latest.day | date: "%-d %B" }}<span class="vh"> in the {{ f.name | escape }}</span></a>
+      <a class="action" href="{{ f.url }}">All days<span class="vh"> of the {{ f.name | escape }}</span></a>
+    </p>
   </div>
   {%- else %}
   <div class="front-latest">
