@@ -99,6 +99,23 @@ Things that would break the contract on the design side: renaming the
 relying on Markdown changes, or adding client-side code that the daily
 pages need to be readable.
 
+### Audit logs (added 7 December 2026)
+
+Each run also writes an audit log to `_audit/<section>/YYYY-MM-DD.md`
+(for example `_audit/watch/2026-12-07.md`) in the same commit as the day file,
+and adds `audit: true` to the day file's front matter. Jekyll never builds
+folders that start with `_`, so the logs are not site pages and cannot break
+the build; they are read on GitHub. When `audit: true` is present,
+`_layouts/watch.html` shows a quiet "audit log" link under the last item,
+pointing to the log's GitHub URL. The flag is optional: day files without it
+render exactly as before.
+
+The log is public. It records the search window, the searches run, each
+published item's date check (the date found and where on the primary source),
+every dropped candidate with its reason, sources that could not be fetched,
+and, when the day file is being replaced by a later run, what changed from the
+previous version and why.
+
 ---
 
 ## 2. Design rationale

@@ -453,6 +453,16 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
   color: var(--accent);
 }
 
+/* Audit link: quiet provenance note under the last item. */
+.audit-link {
+  max-width: calc(var(--rail) + var(--rail-gap) + var(--measure));
+  padding-left: calc(var(--rail) + var(--rail-gap));
+  margin-top: var(--space-7);
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+.audit-link a { display: inline-block; padding-block: 0.6rem; color: var(--text); }
+
 .digest-body {
   max-width: calc(var(--rail) + var(--rail-gap) + var(--measure));
   padding-left: calc(var(--rail) + var(--rail-gap));

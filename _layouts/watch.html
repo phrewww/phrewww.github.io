@@ -126,6 +126,9 @@ layout: base
 {{ body }}
   </div>
   {%- endif %}
+  {%- if page.audit %}
+  <p class="audit-link">How this issue was compiled — searches, date checks and dropped candidates: <a href="https://github.com/phrewww/phrewww.github.io/blob/main/_audit/{{ page.path }}">audit log</a>.</p>
+  {%- endif %}
   <nav class="day-nav" aria-label="Other days">
     {%- if earlier %}
     <a class="day-nav-link day-nav-link--earlier" href="{{ earlier.url }}" rel="prev">
