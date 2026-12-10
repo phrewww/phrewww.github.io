@@ -116,10 +116,39 @@ pressure:
 
 The writer only judges these four values. `_includes/pressure-calc.html`
 computes the level from them with the weights, bands and decay in
-`_data/pressure.yml`; the gauge on each landing front and the method page at
-`/pressure/` show the result, the item that sets it and every input. Unknown
-values count as 0. The Dutch/EU and sector weighting used for ranking does
-not enter the pressure index.
+`_data/pressure.yml`; the gauge on each landing front and section cover and
+the method page at `/pressure/` show the result, the item that drives it and
+every input. Unknown values count as 0. The Dutch/EU and sector weighting
+used for ranking does not enter the pressure index.
+
+**Order matters.** The n-th `pressure:` entry describes the n-th `###`
+heading. The site links the main driver to that heading's id on the day page
+(`_includes/item-anchor.html`), and calls it "today's lead story" when it is
+the first item of the latest issue. A list in a different order still scores
+correctly but links to the wrong item.
+
+Levels (names and summaries live in `_data/pressure.yml`; the summaries
+describe the pressure, not individual items):
+
+| Level | Name | Pressure from | Summary |
+|---|---|---|---|
+| 1 | Calm | 0 | No verified issue this week needs more than routine patching. Calm is not the absence of threat. |
+| 2 | Breeze | 0.18 | Some issues to schedule; nothing recent needs urgent action. |
+| 3 | Strong wind | 0.35 | Serious issues in common systems. Check your exposure this week. |
+| 4 | Gale | 0.55 | Exploitation of widely used systems. If you run them, check exposure within days. |
+| 5 | Storm | 0.80 | Exploitation of widely used systems with no full fix. If you run them, check exposure today. |
+
+Level 3 was called "Headwind" until 10 December 2026; it was renamed because
+headwind names a direction, not a strength.
+
+What `pressure-calc.html` exposes besides the level: the driver's position
+in its day's list (`p_driver_idx`), the direction (`p_dir`: rising, easing or
+steady, with the span of the most recent different level), and per scored
+day a row with day score, pressure, level, driver and a UTC day number.
+When the one-step-per-day limit holds the level up, the named driver stays
+the item that last set the level; this changes the name only, never the
+level or the pressure. Pages round scores to two decimals for display only
+(`_includes/fmt2.html`).
 
 ### Audit logs (added 7 December 2026)
 
@@ -226,8 +255,13 @@ the masthead strip only; covers and fronts sit on the dark surface under a
 | Violet-200 on violet band | 5.5 | 5.5 | 4.5 |
 | Navy on amber band | 8.4 | 8.4 | 4.5 |
 | Amber-900 on amber band | 5.8 | 5.8 | 4.5 |
+| Gauge: filled segment, day bar, latest tick (full ink) on violet / amber / dark | 7.8 / 8.4 | 15.1 | 3.0 (graphics) |
+| Gauge: empty segment outline (70% ink) on violet / amber / dark | 4.6 / 4.5 | 7.8 | 3.0 (graphics) |
+| Step chart line and dot (series accent), watch / cyber | 7.2 / 5.9 | 8.4 / 10.1 | 3.0 (graphics) |
 
 Rules (`--rule`) are decorative separators, not UI boundaries, and are exempt.
+So are the gauge's 18% ghost track and its 35% top rule. No meaningful mark
+uses reduced opacity: the earlier 50% history bars measured 2.8:1 on amber.
 The analysis rule uses `--accent-display` (3:1 or better in both schemes).
 
 ### 3.3 Type
@@ -291,11 +325,14 @@ animation. `prefers-reduced-motion: reduce` removes transitions.
 | **Masthead** | `_includes/masthead.html` | Mark + `phrewww` + publication nav. Neutral on the landing page; inside the series band elsewhere. `aria-current` on the active publication. |
 | **Mark** | `_includes/mark.html`, `assets/favicon.svg` | A filled and a hollow diamond, interlocked: evidence and analysis. On the landing page the two diamonds take the two series colours. |
 | **Band** | `.band` | Full-width series colour. Sets `--accent` to the band text colour so links and focus rings stay visible. |
-| **Cover** | masthead, section pages only | Publication name at display size, summary, "Latest" link. |
+| **Cover** | masthead, section pages only | Publication name at display size, summary, "Latest" link, and the publication's pressure gauge (a second column from 52rem). |
 | **Statement** | `index.html` | Landing headline and intro. |
-| **Publication front** | `_includes/pub-front.html` | One per series on the landing page: name (to the index), summary (hidden below 52rem so the latest headline reaches the first screen), latest date with weekday and item count, latest headline (to the day), and two actions: "Read 6 December" and "All days". Empty state when no files exist yet. |
+| **Publication front** | `_includes/pub-front.html` | One per series on the landing page: name (to the index), summary (hidden below 52rem so the latest headline reaches the first screen), the pressure gauge, latest date with weekday and item count, latest headline (to the day), and two actions: "Read 6 December" and "All days". Empty state when no files exist yet. |
 | **Action** | `.action`, `.action--primary` | Standalone underlined text link with a 44px hit area. |
 | **Key** | `_includes/key.html` | Explains Evidence and Analysis. Landing page. |
+| **Provenance line** | `index.html`, `.provenance` | One muted line under the key: compiled by Claude (Anthropic) from public sources, a link to the method page (which also points to the audit logs) and the build date. One line on wide screens. |
+| **Pressure gauge** | `_includes/pressure-gauge.html` | On each landing front (h3) and each section cover (`place="cover"`, h2). A plain `div`, not a region. Heading "Pressure on defenders" and scope line; a meter of five equal segments (1.75rem × 0.5rem, 3px gap) filled up to the level, outlines at 70% ink, "Calm" and "Storm" under the ends; level name (`--text-lg`, 700) and "Level N of 5"; the level summary (covers, and fronts at 52rem and wider); "Main driver:" linked to the item's heading, with "(8 Dec, fading)" when older than the latest issue or "today's lead story" when it is the first item of the latest issue; one direction line; a strip of the last 14 calendar days (8px columns, 2px gap, 6px per level, ghost track at 18%, a 2px tick under the latest day, empty slot for a day without a scored issue) with a micro-caption; a 44px link to `/pressure/` and "Calibration v1, provisional". One date format on the card: `8 Dec`. On the landing page the fronts' subgrid spans the gauge's six rows so both cards line up. |
+| **Pressure method page** | `pressure/index.html`, `.pm-*` | Lede; scale table (level with meter glyph, name, pressure from, meaning); the formula in plain language; a worked example computed from live data; weights; per publication a step chart (inline SVG by Liquid, last 28 calendar days at most, HTML labels, 2px line in `--series-accent`, 10px dot on the latest day, `role="img"` with a summary) above the day table and per-day input tables in `<details>`. Every table has a caption and sits in a focusable, labelled `.pm-scroll` wrapper; numbers are right-aligned with two decimals. Below 32rem the scale, day and item tables become stacked cards (`.pm-stack`; explicit table roles keep the semantics). |
 | **Day list** | `_includes/day-list.html` | Newest first, grouped by month. Rail: date and weekday. Column: headline and item count. The newest day is set larger. Empty state when the series has no files. |
 | **Digest** | `_layouts/watch.html` | Dateline (h1), weekday, date and count (rail), standfirst, contents, items, day navigation. |
 | **Contents ("In this issue")** | `nav.toc` in `_layouts/watch.html` | Numbered list of item titles linking to kramdown's heading ids. Not rendered on quiet days. |
@@ -314,7 +351,8 @@ animation. `prefers-reduced-motion: reduce` removes transitions.
 | Daily files | `layout: watch` + flag | watch → base |
 
 Publication names, URLs, summaries and empty-state copy live in
-`_data/sections.yml`. Adding a third publication means adding an entry there,
+`_data/sections.yml`. `_config.yml` sets `timezone: Europe/Amsterdam`, so
+printed dates such as the build date are Amsterdam's. Adding a third publication means adding an entry there,
 a series colour pair in `tokens.css`, an index page and a flag.
 
 ---
@@ -333,6 +371,13 @@ a series colour pair in `tokens.css`, an index page and a flag.
   overrides.
 - Checked with axe-core (WCAG 2.2 AA and best-practice rules) in light and
   dark at 1440px and 320px: no violations.
+- Pressure gauge: the meter and the strip are hidden from assistive
+  technology where text says the same ("Breeze, Level 2 of 5"); each strip
+  day has hidden text ("6 Dec: Strong wind, level 3", "8 Dec: no issue").
+  Forced-colours mode keeps the segments, bars and chart line.
+- Method page: tables keep `display: table` with captions; wide ones scroll
+  inside a focusable region named by the caption; step charts have a text
+  summary and the table below as their alternative.
 
 ## 6. Privacy
 
