@@ -2,76 +2,250 @@
 layout: watch
 title: "Pressure index — how it is calculated"
 ---
+{%- comment -%}
+  The method page. Everything here is computed by Liquid from
+  _data/pressure.yml and the `pressure:` blocks in the day files, through
+  _includes/pressure-calc.html. Numbers are rounded to two decimals for
+  display only (_includes/fmt2.html).
+{%- endcomment -%}
 {%- assign pc = site.data.pressure -%}
+{%- assign pc_fade = pc.decay[1] | times: -100 | plus: 100 | round -%}
 <article class="pm">
 <h1 class="pm-title">Pressure index</h1>
 <p class="pm-lede">Each publication carries a pressure level from 1 to 5. It answers one question: how much verified, actionable exposure did the past week produce for defenders? It is not a measure of your own risk. A Storm about Exchange servers says nothing to an organisation that runs none.</p>
 
 <h2>The scale</h2>
-<table class="pm-table">
-  <thead><tr><th scope="col">Level</th><th scope="col">Name</th><th scope="col">What it means</th></tr></thead>
-  <tbody>
+<div class="pm-scroll pm-stack" role="region" tabindex="0" aria-labelledby="cap-scale">
+<table class="pm-table pm-table--scale" role="table">
+  <caption id="cap-scale">The five levels and the pressure each starts from</caption>
+  <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Level</th><th scope="col" role="columnheader">Name</th><th scope="col" role="columnheader" class="pm-num">Pressure from</th><th scope="col" role="columnheader">What it means</th></tr></thead>
+  <tbody role="rowgroup">
   {%- for l in pc.levels %}
-    <tr><td>{{ l.level }}</td><td>{{ l.name }}</td><td>{{ l.summary }}</td></tr>
+  {%- assign l_min = 0 -%}{%- for b in pc.bands -%}{%- if b.level == l.level -%}{%- assign l_min = b.min -%}{%- endif -%}{%- endfor -%}
+  {%- include fmt2.html v=l_min %}
+    <tr role="row">
+      <td role="cell" class="pm-level" data-label="Level"><span class="pm-glyph" aria-hidden="true">{% for s in (1..5) %}<span{% if s <= l.level %} class="is-on"{% endif %}></span>{% endfor %}</span>{{ l.level }}</td>
+      <th scope="row" role="rowheader" class="pm-name" data-label="Name">{{ l.name }}</th>
+      <td role="cell" class="pm-num" data-label="Pressure from">{{ f2 }}</td>
+      <td role="cell" data-label="What it means">{{ l.summary }}</td>
+    </tr>
   {%- endfor %}
   </tbody>
 </table>
+</div>
 
 <h2>How the level is calculated</h2>
 <p>The daily run judges four things about every item it publishes and records them in the day file. A fixed formula, the same for every item and every day, does the arithmetic. The model never sets the level itself.</p>
 <ol class="pm-steps">
-  <li><strong>Item score</strong> = maturity × exposure × remedy × severity, between 0 and 1.</li>
-  <li><strong>Day score</strong> = the highest item score + the second ÷ {{ pc.day_divisors[1] }} + the third ÷ {{ pc.day_divisors[2] }}, at most 1. Further items add nothing, so a busy news day cannot raise the level on volume alone.</li>
-  <li><strong>Pressure</strong> = the highest day score of the past seven days, each multiplied by 0.8 for every day of age. A severe day keeps counting for a week while it fades.</li>
-  <li><strong>Level</strong> = the band the pressure falls in. The level can drop by at most one step per calendar day, so one quiet day does not reset it.</li>
+  <li><strong>Item score:</strong> maturity × exposure × remedy × severity, each a weight between 0 and 1.</li>
+  <li><strong>Day score:</strong> the top item's score, plus a third of the second item's, plus a ninth of the third item's (capped at 1). Further items add nothing, so a busy news day cannot raise the level on volume alone.</li>
+  <li><strong>Pressure:</strong> each day's score loses {{ pc_fade }}% of its weight for every day that passes; pressure is the highest of the last {% if pc.decay.size == 7 %}seven{% else %}{{ pc.decay.size }}{% endif %} days after this fading.</li>
+  <li><strong>Level:</strong> the band the pressure falls in (see the scale). The level can drop by at most one step per calendar day, so one quiet day does not reset it. When the level is held up by this limit, the main driver is the item that last set it.</li>
 </ol>
+<p>Scores are shown to two decimals; the inputs are judgements, so treat differences under 0.05 as noise.</p>
 <p>Only the ranking of items in each issue gives extra weight to the Netherlands, the EU and regulated sectors. The pressure level does not, so it means the same for every reader.</p>
 
+{%- comment -%} Worked example, from live data: the first publication whose driver has started to fade, else the first one. {%- endcomment -%}
+{%- assign ex_id = "" -%}
+{%- for sec in site.data.sections -%}
+  {%- assign sid = sec[0] -%}{%- include pressure-calc.html id=sid -%}
+  {%- if p_level and ex_id == "" and p_driver_day != p_asof -%}{%- assign ex_id = sid -%}{%- endif -%}
+{%- endfor -%}
+{%- if ex_id == "" -%}{%- for sec in site.data.sections -%}{%- if ex_id == "" -%}{%- assign ex_id = sec[0] -%}{%- endif -%}{%- endfor -%}{%- endif -%}
+{%- include pressure-calc.html id=ex_id -%}
+{%- if p_level -%}
+{%- assign ex_sec = site.data.sections[ex_id] -%}
+{%- assign ex_page = site.pages | where: "url", p_driver_url | first -%}
+{%- assign ex_it = ex_page.pressure[p_driver_idx] -%}
+{%- include pressure-item.html item=ex_it -%}{%- assign ex_score = pi -%}
+{%- comment -%} The day's second and third item scores, as pressure-calc.html ranks them. {%- endcomment -%}
+{%- assign b1 = 0.0 -%}{%- assign b2 = 0.0 -%}{%- assign b3 = 0.0 -%}
+{%- for it in ex_page.pressure -%}{%- include pressure-item.html item=it -%}
+  {%- if pi > b1 -%}{%- assign b3 = b2 -%}{%- assign b2 = b1 -%}{%- assign b1 = pi -%}{%- elsif pi > b2 -%}{%- assign b3 = b2 -%}{%- assign b2 = pi -%}{%- elsif pi > b3 -%}{%- assign b3 = pi -%}{%- endif -%}
+{%- endfor -%}
+{%- assign ex_rows = p_rows | split: "~" -%}
+{%- for r in ex_rows -%}{%- assign c = r | split: "^" -%}{%- if c[0] == p_driver_day -%}{%- assign ex_ds = c[1] | times: 1.0 -%}{%- assign ex_dn = c[8] | plus: 0 -%}{%- endif -%}{%- endfor -%}
+{%- assign ex_age = p_asof_dn | minus: ex_dn -%}
+{%- assign ex_factor = pc.decay[ex_age] -%}
+{%- assign ex_band = 1 -%}{%- for b in pc.bands -%}{%- if p_value >= b.min -%}{%- assign ex_band = b.level -%}{%- break -%}{%- endif -%}{%- endfor -%}
+{%- assign ex_lo = 0 -%}{%- assign ex_hi = "" -%}
+{%- for b in pc.bands -%}{%- assign up = ex_band | plus: 1 -%}{%- if b.level == ex_band -%}{%- assign ex_lo = b.min -%}{%- elsif b.level == up -%}{%- assign ex_hi = b.min -%}{%- endif -%}{%- endfor -%}
+{%- assign ex_bi = ex_band | minus: 1 -%}
+{%- include item-anchor.html url=p_driver_url idx=p_driver_idx -%}
+<h3>A worked example</h3>
+<p class="pm-example">
+  {%- assign wv = pc.weights.maturity[ex_it.maturity] %}{% include fmt2.html v=wv %}{% assign w1 = f2 %}
+  {%- assign wv = pc.weights.exposure[ex_it.exposure] %}{% include fmt2.html v=wv %}{% assign w2 = f2 %}
+  {%- assign wv = pc.weights.remedy[ex_it.remedy] %}{% include fmt2.html v=wv %}{% assign w3 = f2 %}
+  {%- assign wv = pc.weights.severity[ex_it.severity] %}{% include fmt2.html v=wv %}{% assign w4 = f2 %}
+  {%- include fmt2.html v=ex_score %}{% assign s1 = f2 %}
+  On {{ p_driver_day | date: "%-d %b" }} the {{ ex_sec.name }} scored <a href="{{ ia_href }}">{{ p_driver | escape }}</a> as {{ ex_it.maturity }} ({{ w1 }}) × {{ ex_it.exposure }} ({{ w2 }}) × {{ ex_it.remedy }} ({{ w3 }}) × {{ ex_it.severity }} ({{ w4 }}) = {{ s1 }}.
+  {%- include fmt2.html v=ex_ds %}{% assign sd = f2 %}
+  {%- if b2 > 0 %}
+  {%- include fmt2.html v=b2 %}{% assign s2 = f2 %}
+  {%- assign wv = b2 | divided_by: pc.day_divisors[1] %}{% include fmt2.html v=wv %}{% assign s2d = f2 %}
+  It was the day's top item. Adding a third of the second item's score ({{ s2 }} ÷ 3 = {{ s2d }}){% if b3 > 0 %}{% include fmt2.html v=b3 %}{% assign s3 = f2 %}{% assign wv = b3 | divided_by: pc.day_divisors[2] %}{% include fmt2.html v=wv %} and a ninth of the third's ({{ s3 }} ÷ 9 = {{ f2 }}){% endif %} gives a day score of {{ sd }}.
+  {%- else %}
+  It was the day's only scored item, so the day score is {{ sd }}.
+  {%- endif %}
+  {%- include fmt2.html v=p_value %}{% assign sp = f2 %}
+  {%- if ex_age == 0 %}
+  It is from the latest issue, so it has not faded yet, and no other day of the past week scores higher: the pressure is {{ sp }}.
+  {%- else %}
+  {%- assign wv = pc.decay[1] %}{% include fmt2.html v=wv %}{% assign sf = f2 %}
+  {%- include fmt2.html v=ex_factor %}{% assign sfx = f2 %}
+  By {{ p_asof | date: "%-d %b" }}, {{ ex_age }} day{% if ex_age != 1 %}s{% endif %} later, it counts {{ sd }}{% for n in (1..ex_age) %} × {{ sf }}{% endfor %} = {{ sp }}{% if ex_age > 1 %} (the fading factor is {{ sfx }}){% endif %}. No other day of the past week scores higher after fading, so the pressure is {{ sp }}.
+  {%- endif %}
+  {%- include fmt2.html v=ex_lo %}{% assign blo = f2 %}
+  {%- if ex_hi != "" %}{% include fmt2.html v=ex_hi %}{% capture brange %}{{ blo }} to {{ f2 }}{% endcapture %}{% else %}{% capture brange %}{{ blo }} and above{% endcapture %}{% endif %}
+  That is in the {{ pc.levels[ex_bi].name }} band ({{ brange }}){% if ex_band == p_level %}: level {{ p_level }}.{% else %}, but the one-step limit holds the level at {{ p_name }}, level {{ p_level }}.{% endif %}
+</p>
+{%- endif %}
+
 <h3>Weights</h3>
+<div class="pm-scroll" role="region" tabindex="0" aria-labelledby="cap-weights">
 <table class="pm-table pm-table--weights">
+  <caption id="cap-weights">The weight of each judgement</caption>
   <thead><tr><th scope="col">Input</th><th scope="col">Values</th></tr></thead>
   <tbody>
-    <tr><th scope="row">Maturity</th><td>exploited in the wild {{ pc.weights.maturity.exploited }} · vendor-confirmed, no known exploitation {{ pc.weights.maturity.confirmed }} · claimed, not confirmed {{ pc.weights.maturity.claimed }} · research or proof of concept {{ pc.weights.maturity.research }} · policy or defensive release {{ pc.weights.maturity.policy }}</td></tr>
-    <tr><th scope="row">Exposure</th><td>widely deployed or internet-facing {{ pc.weights.exposure.wide }} · common in a sector {{ pc.weights.exposure.common }} · niche {{ pc.weights.exposure.niche }}</td></tr>
-    <tr><th scope="row">Remedy</th><td>no fix or mitigation {{ pc.weights.remedy.none }} · mitigation only {{ pc.weights.remedy.mitigation }} · patch available {{ pc.weights.remedy.patch }} · fixed by vendor or contained {{ pc.weights.remedy.done }}</td></tr>
-    <tr><th scope="row">Severity</th><td>critical {{ pc.weights.severity.critical }} · high {{ pc.weights.severity.high }} · medium {{ pc.weights.severity.medium }} · low {{ pc.weights.severity.low }}</td></tr>
+    {%- capture labels_maturity %}exploited:exploited in the wild|confirmed:vendor-confirmed, no known exploitation|claimed:claimed, not confirmed|research:research or proof of concept|policy:policy or defensive release{% endcapture %}
+    {%- capture labels_exposure %}wide:widely deployed or internet-facing|common:common in a sector|niche:niche{% endcapture %}
+    {%- capture labels_remedy %}none:no fix or mitigation|mitigation:mitigation only|patch:patch available|done:fixed by vendor or contained{% endcapture %}
+    {%- capture labels_severity %}critical:critical|high:high|medium:medium|low:low{% endcapture %}
+    {%- assign inputs = "maturity,exposure,remedy,severity" | split: "," %}
+    {%- for inp in inputs %}
+    {%- case inp %}{% when "maturity" %}{% assign lbls = labels_maturity %}{% when "exposure" %}{% assign lbls = labels_exposure %}{% when "remedy" %}{% assign lbls = labels_remedy %}{% else %}{% assign lbls = labels_severity %}{% endcase %}
+    <tr><th scope="row">{{ inp | capitalize }}</th><td><ul class="pm-weights">
+      {%- assign pairs = lbls | split: "|" %}{% for pr in pairs %}{% assign kv = pr | split: ":" %}{% assign wk = kv[0] %}{% assign wg = pc.weights[inp] %}{% assign wv = wg[wk] %}{% include fmt2.html v=wv %}
+      <li><span>{{ kv[1] }}</span> <span class="pm-w">{{ f2 }}</span></li>
+      {%- endfor %}
+    </ul></td></tr>
+    {%- endfor %}
   </tbody>
 </table>
+</div>
 
-<h3>Bands</h3>
-<p>{% for b in pc.bands %}{% assign bl = b.level | minus: 1 %}{{ pc.levels[bl].name }} (level {{ b.level }}) from {{ b.min }}{% unless forloop.last %} · {% endunless %}{% endfor %}.</p>
-
-<p class="pm-note">Version {{ pc.version }}, introduced {{ pc.since | date: "%-d %B %Y" }}. The weights and bands are a first proposal and will be recalibrated once a few weeks of scored days exist. Days published before 10 December 2026 were scored afterwards from their text; later days are scored by the run that wrote them. Every input is in the day file's front matter in the <a href="https://github.com/phrewww/phrewww.github.io">site repository</a>.</p>
+<p class="pm-note">Version {{ pc.version }}, introduced {{ pc.since | date: "%-d %B %Y" }}: a first calibration, provisional. The weights and bands will be recalibrated once a few weeks of scored days exist. Days published before 10 December 2026 were scored afterwards from their text; later days are scored by the run that wrote them. Every input is in the day file's front matter in the <a href="https://github.com/phrewww/phrewww.github.io">site repository</a>, and each day page links its audit log: the searches run, the date checks and the candidates that were dropped.</p>
 
 {%- for sec in site.data.sections %}
 {%- assign sid = sec[0] -%}{%- assign sdef = sec[1] -%}
 {%- include pressure-calc.html id=sid -%}
 {%- if p_level %}
+{%- include pressure-direction.html -%}
+{%- include item-anchor.html url=p_driver_url idx=p_driver_idx -%}
+{%- include fmt2.html v=p_value -%}
+{%- assign s_latest = site.pages | where: sdef.key, true | sort: "day" | last -%}
 <section class="pm-series series-{{ sid }}" aria-labelledby="ms-{{ sid }}">
 <h2 id="ms-{{ sid }}">{{ sdef.name }}: {{ p_name }}, level {{ p_level }}</h2>
-<p>Pressure {{ p_value }} as of {{ p_asof | date: "%-d %B %Y" }}, set by <a href="{{ p_driver_url }}">{{ p_driver | escape }}</a> ({{ p_driver_day | date: "%-d %B" }}).</p>
-<table class="pm-table pm-table--days">
-  <thead><tr><th scope="col">Day</th><th scope="col">Day score</th><th scope="col">Pressure</th><th scope="col">Level</th><th scope="col">Set by</th></tr></thead>
-  <tbody>
-  {%- assign rows = p_rows | split: "~" | reverse %}
-  {%- for r in rows %}{%- assign c = r | split: "^" %}{%- assign cl = c[3] | minus: 1 %}
-    <tr><td><a href="{{ sdef.url }}{{ c[0] }}.html">{{ c[0] }}</a></td><td>{{ c[1] }}</td><td>{{ c[2] }}</td><td>{{ c[3] }} · {{ site.data.pressure.levels[cl].name }}</td><td>{{ c[5] }} <span class="pm-muted">({{ c[4] | date: "%-d %b" }})</span></td></tr>
+<p>Pressure {{ f2 }} on {{ p_asof | date: "%-d %b %Y" }}. Main driver: <a href="{{ ia_href }}">{{ p_driver | escape }}</a> <span class="nw">({{ p_driver_day | date: "%-d %b" }}{% if p_driver_day < s_latest.day %}, fading{% endif %})</span>. {{ p_dir_text }}.</p>
+
+{%- comment -%} Step chart: level by calendar day, at most the last 28 days. {%- endcomment -%}
+{%- assign rows = p_rows | split: "~" -%}
+{%- assign c_first_row = rows | first | split: "^" -%}
+{%- assign c_from = c_first_row[8] | plus: 0 -%}
+{%- assign c_to = p_asof_dn -%}
+{%- assign c_min = c_to | minus: 27 -%}
+{%- if c_from < c_min -%}{%- assign c_from = c_min -%}{%- endif -%}
+{%- assign c_n = c_to | minus: c_from | plus: 1 -%}
+{%- assign c_last = c_n | minus: 1 -%}
+{%- assign c_path = "" -%}{%- assign c_prev = 0 -%}{%- assign c_lvls = "" -%}{%- assign c_tips = "" -%}
+{%- for k in (0..c_last) -%}
+  {%- assign dnk = c_from | plus: k -%}{%- assign lk = 0 -%}{%- assign tip = "" -%}
+  {%- for r in rows -%}{%- assign c = r | split: "^" -%}{%- assign cdn = c[8] | plus: 0 -%}
+    {%- if cdn == dnk -%}{%- assign lk = c[3] | plus: 0 -%}{%- assign wv = c[2] -%}{%- include fmt2.html v=wv -%}{%- assign lki = lk | minus: 1 -%}
+      {%- capture tip -%}{{ c[0] | date: "%-d %b" }}: {{ pc.levels[lki].name }}, level {{ lk }}, pressure {{ f2 }}{%- endcapture -%}{%- break -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- assign yk = 5 | minus: lk | plus: 0.5 -%}{%- assign xk2 = k | plus: 1 -%}
+  {%- if lk > 0 -%}
+    {%- if c_prev > 0 -%}{%- capture c_path -%}{{ c_path }} V{{ yk }} H{{ xk2 }}{%- endcapture -%}
+    {%- else -%}{%- capture c_path -%}{{ c_path }} M{{ k }} {{ yk }} H{{ xk2 }}{%- endcapture -%}{%- endif -%}
+  {%- endif -%}
+  {%- assign c_prev = lk -%}
+  {%- capture c_lvls -%}{{ c_lvls }}{% unless forloop.first %},{% endunless %}{{ lk }}{%- endcapture -%}
+  {%- capture c_tips -%}{{ c_tips }}{% unless forloop.first %}~{% endunless %}{% if tip == "" %}{{ dnk | times: 86400 | plus: 43200 | date: "%-d %b" }}: no scored issue{% else %}{{ tip }}{% endif %}{%- endcapture -%}
+{%- endfor -%}
+{%- assign c_L = c_lvls | split: "," -%}{%- assign c_T = c_tips | split: "~" -%}
+{%- assign c_from_ts = c_from | times: 86400 | plus: 43200 -%}{%- assign c_to_ts = c_to | times: 86400 | plus: 43200 -%}
+{%- assign c_m1 = c_from_ts | date: "%b" -%}{%- assign c_m2 = c_to_ts | date: "%b" -%}
+{%- if c_m1 == c_m2 -%}{%- capture c_range -%}{{ c_from_ts | date: "%-d" }}–{{ c_to_ts | date: "%-d %b" }}{%- endcapture -%}
+{%- else -%}{%- capture c_range -%}{{ c_from_ts | date: "%-d %b" }} – {{ c_to_ts | date: "%-d %b" }}{%- endcapture -%}{%- endif -%}
+{%- comment -%} Text alternative: the runs of equal level, in order. {%- endcomment -%}
+{%- assign c_alt = "" -%}{%- assign run_lv = -1 -%}{%- assign run_a = 0 -%}
+{%- for k in (0..c_n) -%}
+  {%- if k < c_n -%}{%- assign lk = c_L[k] | plus: 0 -%}{%- else -%}{%- assign lk = -2 -%}{%- endif -%}
+  {%- if lk != run_lv -%}
+    {%- if run_lv > 0 -%}
+      {%- assign run_b = k | minus: 1 -%}{%- assign ta = c_from | plus: run_a | times: 86400 | plus: 43200 -%}{%- assign tb = c_from | plus: run_b | times: 86400 | plus: 43200 -%}{%- assign rli = run_lv | minus: 1 -%}
+      {%- capture c_alt -%}{{ c_alt }}{% if c_alt != "" %}; {% endif %}{{ pc.levels[rli].name }} {% if run_a == run_b %}on {{ ta | date: "%-d %b" }}{% else %}from {{ ta | date: "%-d %b" }} to {{ tb | date: "%-d %b" }}{% endif %}{%- endcapture -%}
+    {%- elsif run_lv == 0 -%}
+      {%- capture c_alt -%}{{ c_alt }}{% if c_alt != "" %}; {% endif %}no scored issue{%- endcapture -%}
+    {%- endif -%}
+    {%- assign run_lv = lk -%}{%- assign run_a = k -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign c_dot_l = c_L[c_last] | plus: 0 %}
+<figure class="pm-chart" aria-labelledby="chart-{{ sid }}">
+  <figcaption class="pm-chart-title" id="chart-{{ sid }}">Level by day, {{ c_range }}</figcaption>
+  <div class="pm-chart-grid" style="--days: {{ c_n }}">
+    <ol class="pm-chart-y" aria-hidden="true">
+      {%- for l in pc.levels reversed %}<li>{{ l.name }}</li>{% endfor -%}
+    </ol>
+    <div class="pm-chart-plot">
+      <svg viewBox="0 0 {{ c_n }} 5" preserveAspectRatio="none" role="img" aria-label="Level by day, {{ c_range }}: {{ c_alt }}. The table below lists every day.">
+        {%- for l in pc.levels %}<line class="pm-chart-gridline" x1="0" x2="{{ c_n }}" y1="{{ l.level | minus: 0.5 }}" y2="{{ l.level | minus: 0.5 }}"/>{% endfor %}
+        <path class="pm-chart-step" d="{{ c_path | strip }}"/>
+        {%- for t in c_T %}<rect class="pm-chart-hit" x="{{ forloop.index0 }}" y="0" width="1" height="5"><title>{{ t }}</title></rect>{% endfor %}
+      </svg>
+      {%- if c_dot_l > 0 %}
+      <span class="pm-chart-dot" aria-hidden="true" style="--x: {{ c_last }}; --y: {{ 5 | minus: c_dot_l }}"></span>
+      {%- endif %}
+    </div>
+    <ol class="pm-chart-x{% if c_n > 10 %} pm-chart-x--ends{% endif %}" aria-hidden="true">
+      {%- for k in (0..c_last) %}{% assign tk = c_from | plus: k | times: 86400 | plus: 43200 %}<li>{% if forloop.first or forloop.last %}{{ tk | date: "%-d %b" }}{% else %}{{ tk | date: "%-d" }}{% endif %}</li>{% endfor -%}
+    </ol>
+  </div>
+</figure>
+
+<div class="pm-scroll pm-stack" role="region" tabindex="0" aria-labelledby="cap-days-{{ sid }}">
+<table class="pm-table pm-table--days" role="table">
+  <caption id="cap-days-{{ sid }}">{{ sdef.name }}: level and pressure by day, newest first</caption>
+  <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Day</th><th scope="col" role="columnheader">Level</th><th scope="col" role="columnheader" class="pm-num">Pressure</th><th scope="col" role="columnheader" class="pm-num">Day score</th><th scope="col" role="columnheader">Main driver</th></tr></thead>
+  <tbody role="rowgroup">
+  {%- assign rrows = rows | reverse %}
+  {%- for r in rrows %}{%- assign c = r | split: "^" %}{%- assign cl = c[3] | minus: 1 %}{%- assign ci = c[7] | plus: 0 %}
+  {%- assign cu = c[6] %}{% include item-anchor.html url=cu idx=ci %}
+    <tr role="row">
+      <td role="cell" class="pm-day-cell" data-label="Day"><a href="{{ sdef.url }}{{ c[0] }}.html">{{ c[0] }}</a></td>
+      <td role="cell" class="pm-level-cell" data-label="Level">{{ c[3] }} · {{ pc.levels[cl].name }}</td>
+      {%- assign wv = c[2] %}{% include fmt2.html v=wv %}
+      <td role="cell" class="pm-num" data-label="Pressure">{{ f2 }}</td>
+      {%- assign wv = c[1] %}{% include fmt2.html v=wv %}
+      <td role="cell" class="pm-num" data-label="Day score">{{ f2 }}</td>
+      <td role="cell" data-label="Main driver"><a href="{{ ia_href }}">{{ c[5] }}</a>{% if c[4] != c[0] %} <span class="pm-muted nw">({{ c[4] | date: "%-d %b" }})</span>{% endif %}</td>
+    </tr>
   {%- endfor %}
   </tbody>
 </table>
+</div>
+
 {%- assign entries = site.pages | where: sdef.key, true | where_exp: "e", "e.pressure" | sort: "day" | reverse %}
 {%- for e in entries %}
+{%- assign e_slug = e.day | prepend: "-" | prepend: sid %}
 <details class="pm-day">
-  <summary>Inputs for {{ e.day | date: "%-d %B %Y" }} ({{ e.pressure.size }} item{% if e.pressure.size != 1 %}s{% endif %})</summary>
-  {%- if e.pressure.size == 0 %}<p>Quiet day: no items, day score 0.</p>{%- else %}
-  <table class="pm-table pm-table--items">
-    <thead><tr><th scope="col">Item</th><th scope="col">Maturity</th><th scope="col">Exposure</th><th scope="col">Remedy</th><th scope="col">Severity</th><th scope="col">Score</th></tr></thead>
-    <tbody>
-    {%- for it in e.pressure %}{%- include pressure-item.html item=it %}
-      <tr><td>{{ it.item | escape }}</td><td>{{ it.maturity }}</td><td>{{ it.exposure }}</td><td>{{ it.remedy }}</td><td>{{ it.severity }}</td><td>{{ pi | round: 3 }}</td></tr>
+  <summary>Show inputs for {{ e.day | date: "%-d %b" }} ({% if e.pressure.size == 0 %}quiet day{% else %}{{ e.pressure.size }} item{% if e.pressure.size != 1 %}s{% endif %}{% endif %})</summary>
+  {%- if e.pressure.size == 0 %}<p>Quiet day: no items, day score 0.00.</p>{%- else %}
+  <div class="pm-scroll pm-stack" role="region" tabindex="0" aria-labelledby="cap-items-{{ e_slug }}">
+  <table class="pm-table pm-table--items" role="table">
+    <caption id="cap-items-{{ e_slug }}">{{ sdef.name }}: inputs for {{ e.day | date: "%-d %B %Y" }}</caption>
+    <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Item</th><th scope="col" role="columnheader">Maturity</th><th scope="col" role="columnheader">Exposure</th><th scope="col" role="columnheader">Remedy</th><th scope="col" role="columnheader">Severity</th><th scope="col" role="columnheader" class="pm-num">Score</th></tr></thead>
+    <tbody role="rowgroup">
+    {%- for it in e.pressure %}{%- include pressure-item.html item=it %}{%- include fmt2.html v=pi %}
+      <tr role="row"><td role="cell" class="pm-item-cell" data-label="Item">{{ it.item | escape }}</td><td role="cell" data-label="Maturity">{{ it.maturity }}</td><td role="cell" data-label="Exposure">{{ it.exposure }}</td><td role="cell" data-label="Remedy">{{ it.remedy }}</td><td role="cell" data-label="Severity">{{ it.severity }}</td><td role="cell" class="pm-num" data-label="Score">{{ f2 }}</td></tr>
     {%- endfor %}
     </tbody>
   </table>
+  </div>
   {%- endif %}
 </details>
 {%- endfor %}
