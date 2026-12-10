@@ -792,7 +792,7 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
   .fronts { grid-template-columns: minmax(0, 1fr); }
   .front-summary { display: none; }       /* each index cover carries it */
   .front .gauge-summary { display: none; } /* so is the level summary */
-  .front-latest { padding-top: var(--space-4); }
+  .front-latest { padding-top: var(--space-5); }
   .front-date { margin-bottom: var(--space-3); }
   .method { grid-template-columns: minmax(0, 1fr); }
   .key { grid-template-columns: minmax(0, 1fr); }
