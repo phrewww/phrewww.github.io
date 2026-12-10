@@ -1,0 +1,74 @@
+{%- comment -%}
+  Computes the pressure index for one publication from the `pressure:` blocks
+  of its daily files. Usage: {% include pressure-calc.html id="watch" %}
+
+  Sets:
+    p_level, p_name, p_summary  current level (1 to 5) and its wording
+    p_value                     current pressure (0 to 1)
+    p_asof                      day of the latest scored issue (YYYY-MM-DD)
+    p_driver, p_driver_url, p_driver_day   the item that sets the pressure
+    p_rows                      one row per scored day, oldest first, as
+                                "day^dayscore^pressure^level^driverday^drivertitle^url",
+                                rows separated by "~"
+  Pages without a `pressure:` key are not scored. A quiet day has `pressure: []`.
+  The method is described in _data/pressure.yml and on /pressure/.
+{%- endcomment -%}
+{%- assign pc = site.data.pressure -%}
+{%- assign pc_key = site.data.sections[include.id].key -%}
+{%- assign pc_entries = site.pages | where: pc_key, true | where_exp: "e", "e.pressure" | sort: "day" -%}
+{%- assign p_level = nil -%}{%- assign p_rows = "" -%}
+
+{%- comment -%} Pass 1: one score per day. {%- endcomment -%}
+{%- assign pc_days = "" -%}{%- assign pc_scores = "" -%}{%- assign pc_tops = "" -%}
+{%- for e in pc_entries -%}
+  {%- assign b1 = 0.0 -%}{%- assign b2 = 0.0 -%}{%- assign b3 = 0.0 -%}{%- assign bt = "" -%}
+  {%- for it in e.pressure -%}
+    {%- include pressure-item.html item=it -%}
+    {%- if pi > b1 -%}{%- assign b3 = b2 -%}{%- assign b2 = b1 -%}{%- assign b1 = pi -%}{%- assign bt = it.item -%}
+    {%- elsif pi > b2 -%}{%- assign b3 = b2 -%}{%- assign b2 = pi -%}
+    {%- elsif pi > b3 -%}{%- assign b3 = pi -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- assign d2 = b2 | divided_by: pc.day_divisors[1] -%}{%- assign d3 = b3 | divided_by: pc.day_divisors[2] -%}
+  {%- assign ds = b1 | plus: d2 | plus: d3 | at_most: 1.0 -%}
+  {%- assign dn = e.day | date: "%s" | divided_by: 86400 -%}
+  {%- capture pc_days -%}{{ pc_days }}{% unless forloop.first %}~{% endunless %}{{ dn }}{%- endcapture -%}
+  {%- capture pc_scores -%}{{ pc_scores }}{% unless forloop.first %}~{% endunless %}{{ ds }}{%- endcapture -%}
+  {%- capture pc_tops -%}{{ pc_tops }}{% unless forloop.first %}~{% endunless %}{{ bt | replace: "~", "-" | replace: "^", "-" }}{%- endcapture -%}
+{%- endfor -%}
+
+{%- if pc_entries.size > 0 -%}
+{%- assign pc_D = pc_days | split: "~" -%}{%- assign pc_S = pc_scores | split: "~" -%}{%- assign pc_T = pc_tops | split: "~" -%}
+{%- assign pc_last = pc_entries.size | minus: 1 -%}
+{%- assign prev_level = 0 -%}{%- assign prev_dn = 0 -%}
+
+{%- comment -%} Pass 2: decayed maximum over seven days, banded, with a one-step-per-day limit on falling. {%- endcomment -%}
+{%- for i in (0..pc_last) -%}
+  {%- assign di = pc_D[i] | plus: 0 -%}
+  {%- assign pv = 0.0 -%}{%- assign arg = i -%}
+  {%- for j in (0..i) -%}
+    {%- assign dj = pc_D[j] | plus: 0 -%}
+    {%- assign age = di | minus: dj -%}
+    {%- if age <= 6 -%}
+      {%- assign v = pc_S[j] | times: pc.decay[age] -%}
+      {%- if v > pv -%}{%- assign pv = v -%}{%- assign arg = j -%}{%- endif -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- assign lv = 1 -%}
+  {%- for b in pc.bands -%}{%- if pv >= b.min -%}{%- assign lv = b.level -%}{%- break -%}{%- endif -%}{%- endfor -%}
+  {%- if prev_level > 0 -%}
+    {%- assign gap = di | minus: prev_dn -%}
+    {%- assign floor = prev_level | minus: gap -%}
+    {%- if lv < floor -%}{%- assign lv = floor -%}{%- endif -%}
+  {%- endif -%}
+  {%- assign prev_level = lv -%}{%- assign prev_dn = di -%}
+  {%- assign ei = pc_entries[i] -%}{%- assign ea = pc_entries[arg] -%}
+  {%- capture p_rows -%}{{ p_rows }}{% unless forloop.first %}~{% endunless %}{{ ei.day }}^{{ pc_S[i] | times: 1.0 | round: 3 }}^{{ pv | round: 3 }}^{{ lv }}^{{ ea.day }}^{{ pc_T[arg] }}^{{ ea.url }}{%- endcapture -%}
+  {%- if forloop.last -%}
+    {%- assign p_level = lv -%}{%- assign p_value = pv | round: 2 -%}{%- assign p_asof = ei.day -%}
+    {%- assign p_driver = pc_T[arg] -%}{%- assign p_driver_url = ea.url -%}{%- assign p_driver_day = ea.day -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign p_li = p_level | minus: 1 -%}
+{%- assign p_name = pc.levels[p_li].name -%}{%- assign p_summary = pc.levels[p_li].summary -%}
+{%- endif -%}

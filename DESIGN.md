@@ -99,6 +99,28 @@ Things that would break the contract on the design side: renaming the
 relying on Markdown changes, or adding client-side code that the daily
 pages need to be readable.
 
+### Pressure index (added 10 December 2026)
+
+Each daily file carries a `pressure:` list in its front matter, one entry per
+item in the same order as the `###` headings (an empty list, `pressure: []`, on
+a quiet day). A file without the key is not scored.
+
+```yaml
+pressure:
+  - item: "Short label, under about 60 characters"
+    maturity: exploited | confirmed | claimed | research | policy
+    exposure: wide | common | niche
+    remedy: none | mitigation | patch | done
+    severity: critical | high | medium | low
+```
+
+The writer only judges these four values. `_includes/pressure-calc.html`
+computes the level from them with the weights, bands and decay in
+`_data/pressure.yml`; the gauge on each landing front and the method page at
+`/pressure/` show the result, the item that sets it and every input. Unknown
+values count as 0. The Dutch/EU and sector weighting used for ranking does
+not enter the pressure index.
+
 ### Audit logs (added 7 December 2026)
 
 Each run also writes an audit log to `_audit/<section>/YYYY-MM-DD.md`

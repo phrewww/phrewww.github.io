@@ -1,0 +1,10 @@
+{%- comment -%}
+  Scores one item from a daily file's `pressure:` block.
+  Usage: {% include pressure-item.html item=it %}   Sets: pi (0 to 1).
+  Unknown or missing values count as 0, so a typo lowers the score, never raises it.
+{%- endcomment -%}
+{%- assign pw = site.data.pressure.weights -%}
+{%- assign pi = pw.maturity[include.item.maturity] | default: 0 | times: 1.0 -%}
+{%- assign pf = pw.exposure[include.item.exposure] | default: 0 -%}{%- assign pi = pi | times: pf -%}
+{%- assign pf = pw.remedy[include.item.remedy] | default: 0 -%}{%- assign pi = pi | times: pf -%}
+{%- assign pf = pw.severity[include.item.severity] | default: 0 -%}{%- assign pi = pi | times: pf -%}

@@ -1,0 +1,34 @@
+{%- comment -%}
+  The pressure gauge on a publication front. Usage: {% include pressure-gauge.html id="watch" %}
+  Five bars of rising height (level 1 to 5); the bars up to the current level are filled.
+  Below: what the level means, which item sets it, and the last 14 scored days.
+{%- endcomment -%}
+{%- include pressure-calc.html id=include.id -%}
+{%- if p_level -%}
+<section class="gauge" aria-labelledby="gauge-{{ include.id }}">
+  <h3 class="gauge-title" id="gauge-{{ include.id }}">Pressure</h3>
+  <div class="gauge-reading">
+    <ol class="gauge-scale" aria-hidden="true">
+      {%- for lvl in site.data.pressure.levels %}
+      <li class="gauge-bar{% if lvl.level <= p_level %} is-on{% endif %}{% if lvl.level == p_level %} is-now{% endif %}" style="--h: {{ lvl.level }}"></li>
+      {%- endfor %}
+    </ol>
+    <p class="gauge-level"><span class="gauge-name">{{ p_name }}</span> <span class="gauge-num">{{ p_level }} of 5</span></p>
+  </div>
+  <p class="gauge-summary">{{ p_summary }}</p>
+  {%- if p_driver != "" %}
+  <p class="gauge-driver">Set by <a href="{{ p_driver_url }}">{{ p_driver | escape }}</a> <span class="gauge-day">({{ p_driver_day | date: "%-d %b" }})</span></p>
+  {%- endif %}
+  {%- assign g_rows = p_rows | split: "~" -%}
+  {%- assign g_n = g_rows.size -%}
+  {%- assign g_from = g_n | minus: 14 | at_least: 0 -%}
+  <div class="gauge-trend">
+    <ol class="gauge-history" aria-label="Level on the last {{ g_n | at_most: 14 }} scored days">
+      {%- for r in g_rows offset: g_from %}{%- assign c = r | split: "^" %}
+      <li style="--h: {{ c[3] }}"><span class="vh">{{ c[0] | date: "%-d %b" }}: level {{ c[3] }}</span></li>
+      {%- endfor %}
+    </ol>
+    <a class="gauge-method" href="/pressure/">How this is calculated</a>
+  </div>
+</section>
+{%- endif -%}

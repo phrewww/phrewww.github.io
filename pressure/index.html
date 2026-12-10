@@ -1,0 +1,81 @@
+---
+layout: watch
+title: "Pressure index — how it is calculated"
+---
+{%- assign pc = site.data.pressure -%}
+<article class="pm">
+<h1 class="pm-title">Pressure index</h1>
+<p class="pm-lede">Each publication carries a pressure level from 1 to 5. It answers one question: how much verified, actionable exposure did the past week produce for defenders? It is not a measure of your own risk. A Storm about Exchange servers says nothing to an organisation that runs none.</p>
+
+<h2>The scale</h2>
+<table class="pm-table">
+  <thead><tr><th scope="col">Level</th><th scope="col">Name</th><th scope="col">What it means</th></tr></thead>
+  <tbody>
+  {%- for l in pc.levels %}
+    <tr><td>{{ l.level }}</td><td>{{ l.name }}</td><td>{{ l.summary }}</td></tr>
+  {%- endfor %}
+  </tbody>
+</table>
+
+<h2>How the level is calculated</h2>
+<p>The daily run judges four things about every item it publishes and records them in the day file. A fixed formula, the same for every item and every day, does the arithmetic. The model never sets the level itself.</p>
+<ol class="pm-steps">
+  <li><strong>Item score</strong> = maturity × exposure × remedy × severity, between 0 and 1.</li>
+  <li><strong>Day score</strong> = the highest item score + the second ÷ {{ pc.day_divisors[1] }} + the third ÷ {{ pc.day_divisors[2] }}, at most 1. Further items add nothing, so a busy news day cannot raise the level on volume alone.</li>
+  <li><strong>Pressure</strong> = the highest day score of the past seven days, each multiplied by 0.8 for every day of age. A severe day keeps counting for a week while it fades.</li>
+  <li><strong>Level</strong> = the band the pressure falls in. The level can drop by at most one step per calendar day, so one quiet day does not reset it.</li>
+</ol>
+<p>Only the ranking of items in each issue gives extra weight to the Netherlands, the EU and regulated sectors. The pressure level does not, so it means the same for every reader.</p>
+
+<h3>Weights</h3>
+<table class="pm-table pm-table--weights">
+  <thead><tr><th scope="col">Input</th><th scope="col">Values</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Maturity</th><td>exploited in the wild {{ pc.weights.maturity.exploited }} · vendor-confirmed, no known exploitation {{ pc.weights.maturity.confirmed }} · claimed, not confirmed {{ pc.weights.maturity.claimed }} · research or proof of concept {{ pc.weights.maturity.research }} · policy or defensive release {{ pc.weights.maturity.policy }}</td></tr>
+    <tr><th scope="row">Exposure</th><td>widely deployed or internet-facing {{ pc.weights.exposure.wide }} · common in a sector {{ pc.weights.exposure.common }} · niche {{ pc.weights.exposure.niche }}</td></tr>
+    <tr><th scope="row">Remedy</th><td>no fix or mitigation {{ pc.weights.remedy.none }} · mitigation only {{ pc.weights.remedy.mitigation }} · patch available {{ pc.weights.remedy.patch }} · fixed by vendor or contained {{ pc.weights.remedy.done }}</td></tr>
+    <tr><th scope="row">Severity</th><td>critical {{ pc.weights.severity.critical }} · high {{ pc.weights.severity.high }} · medium {{ pc.weights.severity.medium }} · low {{ pc.weights.severity.low }}</td></tr>
+  </tbody>
+</table>
+
+<h3>Bands</h3>
+<p>{% for b in pc.bands %}{% assign bl = b.level | minus: 1 %}{{ pc.levels[bl].name }} (level {{ b.level }}) from {{ b.min }}{% unless forloop.last %} · {% endunless %}{% endfor %}.</p>
+
+<p class="pm-note">Version {{ pc.version }}, introduced {{ pc.since | date: "%-d %B %Y" }}. The weights and bands are a first proposal and will be recalibrated once a few weeks of scored days exist. Days published before 10 December 2026 were scored afterwards from their text; later days are scored by the run that wrote them. Every input is in the day file's front matter in the <a href="https://github.com/phrewww/phrewww.github.io">site repository</a>.</p>
+
+{%- for sec in site.data.sections %}
+{%- assign sid = sec[0] -%}{%- assign sdef = sec[1] -%}
+{%- include pressure-calc.html id=sid -%}
+{%- if p_level %}
+<section class="pm-series series-{{ sid }}" aria-labelledby="ms-{{ sid }}">
+<h2 id="ms-{{ sid }}">{{ sdef.name }}: {{ p_name }}, level {{ p_level }}</h2>
+<p>Pressure {{ p_value }} as of {{ p_asof | date: "%-d %B %Y" }}, set by <a href="{{ p_driver_url }}">{{ p_driver | escape }}</a> ({{ p_driver_day | date: "%-d %B" }}).</p>
+<table class="pm-table pm-table--days">
+  <thead><tr><th scope="col">Day</th><th scope="col">Day score</th><th scope="col">Pressure</th><th scope="col">Level</th><th scope="col">Set by</th></tr></thead>
+  <tbody>
+  {%- assign rows = p_rows | split: "~" | reverse %}
+  {%- for r in rows %}{%- assign c = r | split: "^" %}{%- assign cl = c[3] | minus: 1 %}
+    <tr><td><a href="{{ sdef.url }}{{ c[0] }}.html">{{ c[0] }}</a></td><td>{{ c[1] }}</td><td>{{ c[2] }}</td><td>{{ c[3] }} · {{ site.data.pressure.levels[cl].name }}</td><td>{{ c[5] }} <span class="pm-muted">({{ c[4] | date: "%-d %b" }})</span></td></tr>
+  {%- endfor %}
+  </tbody>
+</table>
+{%- assign entries = site.pages | where: sdef.key, true | where_exp: "e", "e.pressure" | sort: "day" | reverse %}
+{%- for e in entries %}
+<details class="pm-day">
+  <summary>Inputs for {{ e.day | date: "%-d %B %Y" }} ({{ e.pressure.size }} item{% if e.pressure.size != 1 %}s{% endif %})</summary>
+  {%- if e.pressure.size == 0 %}<p>Quiet day: no items, day score 0.</p>{%- else %}
+  <table class="pm-table pm-table--items">
+    <thead><tr><th scope="col">Item</th><th scope="col">Maturity</th><th scope="col">Exposure</th><th scope="col">Remedy</th><th scope="col">Severity</th><th scope="col">Score</th></tr></thead>
+    <tbody>
+    {%- for it in e.pressure %}{%- include pressure-item.html item=it %}
+      <tr><td>{{ it.item | escape }}</td><td>{{ it.maturity }}</td><td>{{ it.exposure }}</td><td>{{ it.remedy }}</td><td>{{ it.severity }}</td><td>{{ pi | round: 3 }}</td></tr>
+    {%- endfor %}
+    </tbody>
+  </table>
+  {%- endif %}
+</details>
+{%- endfor %}
+</section>
+{%- endif %}
+{%- endfor %}
+</article>

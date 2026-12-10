@@ -252,6 +252,54 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
 }
 .action:hover { text-decoration-thickness: 2px; }
 .action--primary { font-weight: 700; text-decoration-thickness: 2px; }
+/* ---- Pressure gauge (on a publication front) --------------------------------
+   Five bars of rising height; bars up to the current level are filled.
+   Uses currentColor, so it follows the front's band colours and dark mode. */
+.gauge {
+  margin-top: var(--space-6);
+  padding-top: var(--space-4);
+  border-top: 1px solid color-mix(in srgb, currentColor 35%, transparent);
+}
+.gauge-title {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--band-muted);
+  margin-bottom: var(--space-3);
+}
+.gauge-reading { display: flex; align-items: flex-end; gap: var(--space-4); }
+.gauge-scale, .gauge-history { display: flex; align-items: flex-end; list-style: none; margin: 0; padding: 0; }
+.gauge-scale { gap: 5px; height: 2.75rem; }
+.gauge-bar {
+  width: 0.8rem;
+  height: calc(var(--h) * 20%);
+  border: 1.5px solid color-mix(in srgb, currentColor 55%, transparent);
+}
+.gauge-bar.is-on { background: currentColor; border-color: currentColor; }
+.gauge-level { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--space-3); line-height: 1; }
+.gauge-name {
+  font-size: clamp(1.75rem, 1.2rem + 1.6vw, 2.25rem);
+  font-weight: 760;
+  font-stretch: var(--wdth-condensed);
+  letter-spacing: -0.01em;
+}
+.gauge-num { font-size: var(--text-sm); color: var(--band-muted); }
+.gauge-summary { max-width: 30rem; margin-top: var(--space-3); }
+.gauge-driver { max-width: 30rem; margin-top: var(--space-2); font-size: var(--text-sm); }
+.gauge-driver a { text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
+.gauge-day { color: var(--band-muted); }
+.gauge-trend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-5);
+  margin-top: var(--space-3);
+}
+.gauge-history { gap: 3px; height: 1.25rem; }
+.gauge-history li { width: 6px; height: calc(var(--h) * 20%); background: currentColor; opacity: 0.5; }
+.gauge-history li:last-child { opacity: 1; }
+.gauge-method { display: inline-flex; align-items: center; min-height: var(--target); font-size: var(--text-sm); font-weight: 600; }
+
 .front-empty {
   max-width: 26rem;
   font-family: var(--font-serif);
@@ -758,3 +806,37 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
   .analysis { border-left-color: #000; margin-left: 0 !important; }
   a { text-decoration-color: #000; }
 }
+
+
+/* ---- Pressure method page ------------------------------------------------- */
+.pm { max-width: 46rem; padding-block: var(--space-7) var(--space-8); }
+.pm h2 { margin-top: var(--space-7); font-size: var(--text-xl); font-weight: 740; font-stretch: var(--wdth-semi); line-height: 1.15; }
+.pm h3 { margin-top: var(--space-5); font-size: var(--text-lg); font-weight: 700; }
+.pm p, .pm ol { margin-top: var(--space-3); max-width: var(--measure); }
+.pm-title { font-size: var(--text-display); font-weight: 760; font-stretch: var(--wdth-condensed); line-height: 0.95; }
+.pm-lede { font-family: var(--font-serif); font-size: var(--text-lg); line-height: 1.45; margin-top: var(--space-4); }
+.pm-steps { padding-left: 1.25rem; }
+.pm-steps li { margin-top: var(--space-2); }
+.pm-note, .pm-muted { color: var(--text-muted); font-size: var(--text-sm); }
+.pm-series h2 { border-top: var(--rule-accent) solid var(--series-accent); padding-top: var(--space-4); }
+.pm-table {
+  display: block;
+  overflow-x: auto;
+  margin-top: var(--space-4);
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+}
+.pm-table th, .pm-table td { padding: 0.45rem 0.9rem 0.45rem 0; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
+.pm-table thead th { font-weight: 700; border-bottom-width: 2px; }
+.pm-day { margin-top: var(--space-3); }
+.pm-day summary { cursor: pointer; min-height: var(--target); display: flex; align-items: center; font-weight: 600; }
+
+/* Fronts side by side: align name, summary, gauge and latest issue across both. */
+@supports (grid-template-rows: subgrid) {
+  @media (min-width: 52.0625rem) {
+    .fronts { grid-template-rows: repeat(4, auto); }
+    .front { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; }
+  }
+}
+.pm-table--days td:first-child { white-space: nowrap; }

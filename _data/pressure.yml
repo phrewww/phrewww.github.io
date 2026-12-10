@@ -1,0 +1,72 @@
+# Pressure index: how much verified, actionable exposure the last seven days
+# produced for defenders. One index per publication. Everything the site
+# computes comes from this file and the `pressure:` block in each daily file;
+# see /pressure/ (method page) and DESIGN.md, "Pressure index".
+#
+# Version 1, 10 December 2026. Weights and bands are a first proposal and will
+# be recalibrated once a few weeks of scored days exist.
+
+version: 1
+since: "2026-12-10"
+
+# Level 1 is the quietest, 5 the most severe. Names follow a wind scale.
+levels:
+  - level: 1
+    name: Calm
+    summary: "Nothing verified this week calls for more than routine patching."
+  - level: 2
+    name: Breeze
+    summary: "Weaknesses worth scheduling; little or no confirmed exploitation."
+  - level: 3
+    name: Headwind
+    summary: "Confirmed exploitation or serious flaws in commonly used systems. Check your exposure this week."
+  - level: 4
+    name: Gale
+    summary: "Widely used systems are being exploited. Act within days."
+  - level: 5
+    name: Storm
+    summary: "Widely used systems are exploited with no complete fix. Act today."
+
+# Item score = maturity × exposure × remedy × severity (0 to 1).
+weights:
+  maturity:          # how established the threat is
+    exploited: 1.0   # exploited in the wild, confirmed by vendor, CERT or credible incident report
+    confirmed: 0.5   # vendor-confirmed weakness, no known exploitation
+    claimed: 0.25    # claimed by attackers or anonymous sources, not confirmed
+    research: 0.15   # research or proof of concept
+    policy: 0.15     # policy, regulation, standards or defensive releases
+  exposure:          # how many organisations could be affected
+    wide: 1.0        # widely deployed or internet-facing at scale
+    common: 0.6      # common in a sector or class of organisation
+    niche: 0.3       # one organisation, one ecosystem or few deployments
+  remedy:            # how much is left for defenders to do
+    none: 1.0        # no fix and no effective mitigation yet
+    mitigation: 0.8  # workaround or mitigation only
+    patch: 0.6       # fix available, defenders must apply it
+    done: 0.3        # fixed vendor-side, contained, or no customer action needed
+  severity:          # impact if it reaches you
+    critical: 1.0
+    high: 0.7
+    medium: 0.4
+    low: 0.2
+
+# Day score = highest item + second ÷ 3 + third ÷ 9 (at most 1).
+# Volume cannot raise the level: the fourth item and beyond add nothing.
+day_divisors: [1, 3, 9]
+
+# Pressure = the highest day score of the past seven days, each multiplied by
+# 0.8 per day of age. A severe day keeps counting for a week while fading.
+decay: [1.0, 0.8, 0.64, 0.512, 0.4096, 0.32768, 0.262144]
+
+# Pressure → level. The level can drop by at most one step per calendar day.
+bands:
+  - level: 5
+    min: 0.8
+  - level: 4
+    min: 0.55
+  - level: 3
+    min: 0.35
+  - level: 2
+    min: 0.18
+  - level: 1
+    min: 0

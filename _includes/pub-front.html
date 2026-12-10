@@ -7,6 +7,7 @@
 <article class="front band series-{{ include.id }}" aria-labelledby="front-{{ include.id }}">
   <h2 class="front-name" id="front-{{ include.id }}"><a href="{{ f.url }}">{{ f.name | escape }}</a></h2>
   <p class="front-summary">{{ f.summary }}</p>
+  {%- include pressure-gauge.html id=include.id %}
   {%- if f_latest %}
   {%- include count-items.html page=f_latest %}
   <div class="front-latest">
