@@ -401,6 +401,16 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
   color: var(--text-muted);
 }
 
+/* Provenance: who compiles the site, where the method is, when it was built.
+   One line on wide screens. */
+.provenance {
+  grid-column: 1 / -1;
+  padding-top: var(--space-2);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+.provenance a { display: inline-block; padding-block: 0.3rem; color: var(--text); }
+
 /* ---- Evidence / analysis marks (shared) ---------------------------------- */
 .tag-mark {
   display: inline-block;

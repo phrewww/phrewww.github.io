@@ -3,6 +3,9 @@
 # watch/ and cyber/ depend on those defaults; see DESIGN.md.
 title: phrewww
 description: Security for systems that reason and act, and the wider field around them.
+# Dates the site prints (such as "Built 10 December 2026" on the landing
+# page) are in Amsterdam time, like the morning runs.
+timezone: Europe/Amsterdam
 
 # Documentation is for people and automated writers, not for the site.
 # GitHub Pages would otherwise render front-matter-less Markdown as pages.
