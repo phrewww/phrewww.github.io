@@ -6,12 +6,26 @@
     p_level, p_name, p_summary  current level (1 to 5) and its wording
     p_value                     current pressure (0 to 1)
     p_asof                      day of the latest scored issue (YYYY-MM-DD)
+    p_asof_dn                   the same day as a day number (UTC days since 1970)
     p_driver, p_driver_url, p_driver_day   the item that sets the pressure
+    p_driver_idx                its position (0 = first) in that day's
+                                `pressure:` list, which follows the order of
+                                the day's ### headings
+    p_dir                       "rising", "easing" or "steady": the latest
+                                level compared with the previous scored day
+    p_dir_since                 first day of the current run of this level
+    p_dir_prev_level            the most recent different level (0 if none)
+    p_dir_prev_first, p_dir_prev_last   the days that level covered
     p_rows                      one row per scored day, oldest first, as
-                                "day^dayscore^pressure^level^driverday^drivertitle^url",
-                                rows separated by "~"
+                                "day^dayscore^pressure^level^driverday^drivertitle^url^driveridx^daynumber",
+                                rows separated by "~". Scores are rounded to
+                                6 decimals here; pages round them for display.
   Pages without a `pressure:` key are not scored. A quiet day has `pressure: []`.
   The method is described in _data/pressure.yml and on /pressure/.
+
+  When the one-step-per-day limit holds the level up, the driver stays the
+  item that last set the level (the previous day's driver). This changes
+  only which item is named, never the level or the pressure.
 {%- endcomment -%}
 {%- assign pc = site.data.pressure -%}
 {%- assign pc_key = site.data.sections[include.id].key -%}
@@ -19,12 +33,12 @@
 {%- assign p_level = nil -%}{%- assign p_rows = "" -%}
 
 {%- comment -%} Pass 1: one score per day. {%- endcomment -%}
-{%- assign pc_days = "" -%}{%- assign pc_scores = "" -%}{%- assign pc_tops = "" -%}
+{%- assign pc_days = "" -%}{%- assign pc_scores = "" -%}{%- assign pc_tops = "" -%}{%- assign pc_topis = "" -%}
 {%- for e in pc_entries -%}
-  {%- assign b1 = 0.0 -%}{%- assign b2 = 0.0 -%}{%- assign b3 = 0.0 -%}{%- assign bt = "" -%}
+  {%- assign b1 = 0.0 -%}{%- assign b2 = 0.0 -%}{%- assign b3 = 0.0 -%}{%- assign bt = "" -%}{%- assign bti = 0 -%}
   {%- for it in e.pressure -%}
     {%- include pressure-item.html item=it -%}
-    {%- if pi > b1 -%}{%- assign b3 = b2 -%}{%- assign b2 = b1 -%}{%- assign b1 = pi -%}{%- assign bt = it.item -%}
+    {%- if pi > b1 -%}{%- assign b3 = b2 -%}{%- assign b2 = b1 -%}{%- assign b1 = pi -%}{%- assign bt = it.item -%}{%- assign bti = forloop.index0 -%}
     {%- elsif pi > b2 -%}{%- assign b3 = b2 -%}{%- assign b2 = pi -%}
     {%- elsif pi > b3 -%}{%- assign b3 = pi -%}
     {%- endif -%}
@@ -35,12 +49,14 @@
   {%- capture pc_days -%}{{ pc_days }}{% unless forloop.first %}~{% endunless %}{{ dn }}{%- endcapture -%}
   {%- capture pc_scores -%}{{ pc_scores }}{% unless forloop.first %}~{% endunless %}{{ ds }}{%- endcapture -%}
   {%- capture pc_tops -%}{{ pc_tops }}{% unless forloop.first %}~{% endunless %}{{ bt | replace: "~", "-" | replace: "^", "-" }}{%- endcapture -%}
+  {%- capture pc_topis -%}{{ pc_topis }}{% unless forloop.first %}~{% endunless %}{{ bti }}{%- endcapture -%}
 {%- endfor -%}
 
 {%- if pc_entries.size > 0 -%}
-{%- assign pc_D = pc_days | split: "~" -%}{%- assign pc_S = pc_scores | split: "~" -%}{%- assign pc_T = pc_tops | split: "~" -%}
+{%- assign pc_D = pc_days | split: "~" -%}{%- assign pc_S = pc_scores | split: "~" -%}{%- assign pc_T = pc_tops | split: "~" -%}{%- assign pc_I = pc_topis | split: "~" -%}
 {%- assign pc_last = pc_entries.size | minus: 1 -%}
-{%- assign prev_level = 0 -%}{%- assign prev_dn = 0 -%}
+{%- assign prev_level = 0 -%}{%- assign prev_dn = 0 -%}{%- assign prev_arg = 0 -%}
+{%- assign pc_levels = "" -%}
 
 {%- comment -%} Pass 2: decayed maximum over seven days, banded, with a one-step-per-day limit on falling. {%- endcomment -%}
 {%- for i in (0..pc_last) -%}
@@ -59,16 +75,41 @@
   {%- if prev_level > 0 -%}
     {%- assign gap = di | minus: prev_dn -%}
     {%- assign floor = prev_level | minus: gap -%}
-    {%- if lv < floor -%}{%- assign lv = floor -%}{%- endif -%}
+    {%- if lv < floor -%}{%- assign lv = floor -%}{%- assign arg = prev_arg -%}{%- endif -%}
   {%- endif -%}
-  {%- assign prev_level = lv -%}{%- assign prev_dn = di -%}
+  {%- assign prev_level = lv -%}{%- assign prev_dn = di -%}{%- assign prev_arg = arg -%}
   {%- assign ei = pc_entries[i] -%}{%- assign ea = pc_entries[arg] -%}
-  {%- capture p_rows -%}{{ p_rows }}{% unless forloop.first %}~{% endunless %}{{ ei.day }}^{{ pc_S[i] | times: 1.0 | round: 3 }}^{{ pv | round: 3 }}^{{ lv }}^{{ ea.day }}^{{ pc_T[arg] }}^{{ ea.url }}{%- endcapture -%}
+  {%- assign ei_dn = ei.day | append: "T12:00:00Z" | date: "%s" | divided_by: 86400 -%}
+  {%- capture pc_levels -%}{{ pc_levels }}{% unless forloop.first %}~{% endunless %}{{ lv }}{%- endcapture -%}
+  {%- capture p_rows -%}{{ p_rows }}{% unless forloop.first %}~{% endunless %}{{ ei.day }}^{{ pc_S[i] | times: 1.0 | round: 6 }}^{{ pv | round: 6 }}^{{ lv }}^{{ ea.day }}^{{ pc_T[arg] }}^{{ ea.url }}^{{ pc_I[arg] }}^{{ ei_dn }}{%- endcapture -%}
   {%- if forloop.last -%}
-    {%- assign p_level = lv -%}{%- assign p_value = pv | round: 2 -%}{%- assign p_asof = ei.day -%}
+    {%- assign p_level = lv -%}{%- assign p_value = pv | round: 2 -%}{%- assign p_asof = ei.day -%}{%- assign p_asof_dn = ei_dn -%}
     {%- assign p_driver = pc_T[arg] -%}{%- assign p_driver_url = ea.url -%}{%- assign p_driver_day = ea.day -%}
+    {%- assign p_driver_idx = pc_I[arg] | plus: 0 -%}
   {%- endif -%}
 {%- endfor -%}
 {%- assign p_li = p_level | minus: 1 -%}
 {%- assign p_name = pc.levels[p_li].name -%}{%- assign p_summary = pc.levels[p_li].summary -%}
+
+{%- comment -%} Direction: compare with the previous scored day and name the span of the most recent different level. {%- endcomment -%}
+{%- assign pc_L = pc_levels | split: "~" -%}
+{%- assign p_dir = "steady" -%}{%- assign p_dir_prev_level = 0 -%}{%- assign p_dir_prev_first = "" -%}{%- assign p_dir_prev_last = "" -%}
+{%- assign pc_run = pc_last -%}
+{%- for k in (0..pc_last) reversed -%}
+  {%- assign lk = pc_L[k] | plus: 0 -%}
+  {%- if lk == p_level -%}{%- assign pc_run = k -%}{%- else -%}{%- break -%}{%- endif -%}
+{%- endfor -%}
+{%- assign p_dir_since = pc_entries[pc_run].day -%}
+{%- if pc_run > 0 -%}
+  {%- assign pk = pc_run | minus: 1 -%}
+  {%- assign p_dir_prev_level = pc_L[pk] | plus: 0 -%}
+  {%- assign p_dir_prev_last = pc_entries[pk].day -%}{%- assign p_dir_prev_first = p_dir_prev_last -%}
+  {%- for k in (0..pk) reversed -%}
+    {%- assign lk = pc_L[k] | plus: 0 -%}
+    {%- if lk == p_dir_prev_level -%}{%- assign p_dir_prev_first = pc_entries[k].day -%}{%- else -%}{%- break -%}{%- endif -%}
+  {%- endfor -%}
+  {%- if pc_run == pc_last -%}
+    {%- if p_dir_prev_level > p_level -%}{%- assign p_dir = "easing" -%}{%- else -%}{%- assign p_dir = "rising" -%}{%- endif -%}
+  {%- endif -%}
+{%- endif -%}
 {%- endif -%}
