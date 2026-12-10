@@ -102,8 +102,8 @@ pages need to be readable.
 ### Pressure index (added 10 December 2026)
 
 Each daily file carries a `pressure:` list in its front matter, one entry per
-item in the same order as the `###` headings (an empty list, `pressure: []`, on
-a quiet day). A file without the key is not scored.
+scored item (an empty list, `pressure: []`, on a quiet day). A file without
+the key is not scored.
 
 ```yaml
 pressure:
@@ -112,20 +112,83 @@ pressure:
     exposure: wide | common | niche
     remedy: none | mitigation | patch | done
     severity: critical | high | medium | low
+    target: ai | conventional      # AI & ML security watch only (required there)
+    at: 2                          # optional: number of the ### heading it belongs to
+    carried: true                  # optional: open item re-listed from an earlier day
+    ref: "YYYY-MM-DD"              # with carried: the day page whose heading `at` describes it
 ```
 
-The writer only judges these four values. `_includes/pressure-calc.html`
+The writer only judges these values. `_includes/pressure-calc.html`
 computes the level from them with the weights, bands and decay in
 `_data/pressure.yml`; the gauge on each landing front and section cover and
 the method page at `/pressure/` show the result, the item that drives it and
 every input. Unknown values count as 0. The Dutch/EU and sector weighting
 used for ranking does not enter the pressure index.
 
-**Order matters.** The n-th `pressure:` entry describes the n-th `###`
-heading. The site links the main driver to that heading's id on the day page
-(`_includes/item-anchor.html`), and calls it "today's lead story" when it is
-the first item of the latest issue. A list in a different order still scores
-correctly but links to the wrong item.
+**Headings and links.** By default the n-th entry belongs to the n-th `###`
+heading. When one heading yields two items (rule 1 below) or an item is
+carried, give `at` on every entry from that point on. The site links the main
+driver to that heading's id (`_includes/item-anchor.html`), on the `ref` day
+page for a carried item, and calls it "today's lead story" when it is the
+first heading of the latest issue. A wrong `at` still scores correctly but
+links to the wrong item.
+
+#### Scoring rubric (calibration v2, 10 December 2026)
+
+Judge what defenders face on the day of the issue, from the verified sources.
+
+- **Maturity.** `exploited`: exploitation in the wild confirmed by the vendor,
+  a CERT or CISA KEV, or a credible incident report naming victims or counts.
+  `confirmed`: vendor-confirmed weakness, no known exploitation. `claimed`:
+  attacker or anonymous claim. `research`: research, proof of concept.
+  `policy`: regulation, guidance, defensive releases.
+- **Exposure.** `wide`: broadly deployed across sectors and usually
+  internet-facing or processing untrusted input: Exchange, IIS/ASP.NET, mail
+  gateways, VPNs, firewalls and other edge devices, browsers, Windows and
+  Active Directory, widely used open-source libraries, major cloud control
+  planes. `common`: widely used but mostly internal or within one segment:
+  CI/CD servers (TeamCity), backup consoles (Veeam), SAP, ITSM tools,
+  internet-reachable OT controllers of one vendor, popular MCP servers or AI
+  frameworks. `niche`: one organisation, a small product or a narrow sector.
+  A breach of one company is `niche` unless it exposes many customers'
+  systems or credentials.
+- **Remedy.** `none`: no fix and no effective mitigation. `mitigation`:
+  workaround only. `patch`: a fix exists that defenders must install.
+  `done`: fixed vendor-side or contained, clean-up such as rotating secrets
+  at most.
+- **Severity.** Impact if it reaches you, not the CVSS number alone.
+
+Rules:
+
+1. **One item per flaw.** Split a story that covers several flaws or incidents
+   (a Patch Tuesday round-up, two products in one advisory). Never let a fixed
+   flaw and an unfixed one share an item.
+2. **Open items stay at full weight.** An item that is `exploited`, `wide` or
+   `common`, with remedy `none` or `mitigation`, is re-listed in every later
+   issue's `pressure:` block with `carried: true` and `ref`/`at` pointing at
+   the latest write-up, until a fix is released, for at most 30 days after it
+   was first reported. The run checks its status each day and says so in the
+   audit log. Single-victim incidents are not carried.
+3. **Patch race.** When mass exploitation (hundreds of systems, or
+   indiscriminate scanning and exploitation) starts before a fix or within
+   48 hours of it, score remedy `mitigation`, not `patch`, for seven days
+   after the fix's release; such an item is then carried under rule 2 for
+   those seven days.
+4. **AI watch scope.** Every AI watch item has `target`. `ai`: a threat to AI
+   systems that organisations run or build on: models, agents, MCP servers,
+   AI frameworks and platforms, model and data supply chain, agent
+   identity and integrations. `conventional`: an AI-enabled attack on, or
+   AI-assisted research into, conventional systems. Conventional items stay
+   in the text but weigh 0.
+5. **Self-check before writing.** An item whose text says unpatched, no fix
+   or zero-day cannot have remedy `patch` or `done`; text that says
+   exploited, attacked or in the wild needs maturity `exploited`; every open
+   item from the last 7 days is either carried or explained as fixed in the
+   audit log.
+
+Corrections to inputs already scored are listed in `corrections:` in
+`_data/pressure.yml` and shown on `/pressure/`; the inputs in the day file are
+changed, never the day's text.
 
 Levels (names and summaries live in `_data/pressure.yml`; the summaries
 describe the pressure, not individual items):
@@ -141,8 +204,8 @@ describe the pressure, not individual items):
 Level 3 was called "Headwind" until 10 December 2026; it was renamed because
 headwind names a direction, not a strength.
 
-What `pressure-calc.html` exposes besides the level: the driver's position
-in its day's list (`p_driver_idx`), the direction (`p_dir`: rising, easing or
+What `pressure-calc.html` exposes besides the level: the driver's heading
+position (`p_driver_idx`, from `at` or its place in the list, 0 = first), the direction (`p_dir`: rising, easing or
 steady, with the span of the most recent different level), and per scored
 day a row with day score, pressure, level, driver and a UTC day number.
 When the one-step-per-day limit holds the level up, the named driver stays

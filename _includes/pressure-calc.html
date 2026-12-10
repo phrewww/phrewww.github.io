@@ -33,12 +33,12 @@
 {%- assign p_level = nil -%}{%- assign p_rows = "" -%}
 
 {%- comment -%} Pass 1: one score per day. {%- endcomment -%}
-{%- assign pc_days = "" -%}{%- assign pc_scores = "" -%}{%- assign pc_tops = "" -%}{%- assign pc_topis = "" -%}
+{%- assign pc_days = "" -%}{%- assign pc_scores = "" -%}{%- assign pc_tops = "" -%}{%- assign pc_topis = "" -%}{%- assign pc_refs = "" -%}
 {%- for e in pc_entries -%}
-  {%- assign b1 = 0.0 -%}{%- assign b2 = 0.0 -%}{%- assign b3 = 0.0 -%}{%- assign bt = "" -%}{%- assign bti = 0 -%}
+  {%- assign b1 = 0.0 -%}{%- assign b2 = 0.0 -%}{%- assign b3 = 0.0 -%}{%- assign bt = "" -%}{%- assign bti = 0 -%}{%- assign btr = "" -%}
   {%- for it in e.pressure -%}
     {%- include pressure-item.html item=it -%}
-    {%- if pi > b1 -%}{%- assign b3 = b2 -%}{%- assign b2 = b1 -%}{%- assign b1 = pi -%}{%- assign bt = it.item -%}{%- assign bti = forloop.index0 -%}
+    {%- if pi > b1 -%}{%- assign b3 = b2 -%}{%- assign b2 = b1 -%}{%- assign b1 = pi -%}{%- assign bt = it.item -%}{%- assign bti = it.at | default: forloop.index | minus: 1 -%}{%- assign btr = it.ref | default: "" -%}
     {%- elsif pi > b2 -%}{%- assign b3 = b2 -%}{%- assign b2 = pi -%}
     {%- elsif pi > b3 -%}{%- assign b3 = pi -%}
     {%- endif -%}
@@ -50,10 +50,11 @@
   {%- capture pc_scores -%}{{ pc_scores }}{% unless forloop.first %}~{% endunless %}{{ ds }}{%- endcapture -%}
   {%- capture pc_tops -%}{{ pc_tops }}{% unless forloop.first %}~{% endunless %}{{ bt | replace: "~", "-" | replace: "^", "-" }}{%- endcapture -%}
   {%- capture pc_topis -%}{{ pc_topis }}{% unless forloop.first %}~{% endunless %}{{ bti }}{%- endcapture -%}
+  {%- capture pc_refs -%}{{ pc_refs }}{% unless forloop.first %}~{% endunless %}{{ btr | default: "-" }}{%- endcapture -%}
 {%- endfor -%}
 
 {%- if pc_entries.size > 0 -%}
-{%- assign pc_D = pc_days | split: "~" -%}{%- assign pc_S = pc_scores | split: "~" -%}{%- assign pc_T = pc_tops | split: "~" -%}{%- assign pc_I = pc_topis | split: "~" -%}
+{%- assign pc_D = pc_days | split: "~" -%}{%- assign pc_S = pc_scores | split: "~" -%}{%- assign pc_T = pc_tops | split: "~" -%}{%- assign pc_I = pc_topis | split: "~" -%}{%- assign pc_R = pc_refs | split: "~" -%}
 {%- assign pc_last = pc_entries.size | minus: 1 -%}
 {%- assign prev_level = 0 -%}{%- assign prev_dn = 0 -%}{%- assign prev_arg = 0 -%}
 {%- assign pc_levels = "" -%}
@@ -79,12 +80,14 @@
   {%- endif -%}
   {%- assign prev_level = lv -%}{%- assign prev_dn = di -%}{%- assign prev_arg = arg -%}
   {%- assign ei = pc_entries[i] -%}{%- assign ea = pc_entries[arg] -%}
+  {%- assign ea_url = ea.url -%}
+  {%- if pc_R[arg] != "-" -%}{%- assign ea_ref = pc_entries | where: "day", pc_R[arg] | first -%}{%- if ea_ref -%}{%- assign ea_url = ea_ref.url -%}{%- endif -%}{%- endif -%}
   {%- assign ei_dn = ei.day | append: "T12:00:00Z" | date: "%s" | divided_by: 86400 -%}
   {%- capture pc_levels -%}{{ pc_levels }}{% unless forloop.first %}~{% endunless %}{{ lv }}{%- endcapture -%}
-  {%- capture p_rows -%}{{ p_rows }}{% unless forloop.first %}~{% endunless %}{{ ei.day }}^{{ pc_S[i] | times: 1.0 | round: 6 }}^{{ pv | round: 6 }}^{{ lv }}^{{ ea.day }}^{{ pc_T[arg] }}^{{ ea.url }}^{{ pc_I[arg] }}^{{ ei_dn }}{%- endcapture -%}
+  {%- capture p_rows -%}{{ p_rows }}{% unless forloop.first %}~{% endunless %}{{ ei.day }}^{{ pc_S[i] | times: 1.0 | round: 6 }}^{{ pv | round: 6 }}^{{ lv }}^{{ ea.day }}^{{ pc_T[arg] }}^{{ ea_url }}^{{ pc_I[arg] }}^{{ ei_dn }}{%- endcapture -%}
   {%- if forloop.last -%}
     {%- assign p_level = lv -%}{%- assign p_value = pv | round: 2 -%}{%- assign p_asof = ei.day -%}{%- assign p_asof_dn = ei_dn -%}
-    {%- assign p_driver = pc_T[arg] -%}{%- assign p_driver_url = ea.url -%}{%- assign p_driver_day = ea.day -%}
+    {%- assign p_driver = pc_T[arg] -%}{%- assign p_driver_url = ea_url -%}{%- assign p_driver_day = ea.day -%}
     {%- assign p_driver_idx = pc_I[arg] | plus: 0 -%}
   {%- endif -%}
 {%- endfor -%}

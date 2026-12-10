@@ -3,10 +3,13 @@
 # computes comes from this file and the `pressure:` block in each daily file;
 # see /pressure/ (method page) and DESIGN.md, "Pressure index".
 #
-# Version 1, 10 December 2026. Weights and bands are a first proposal and will
-# be recalibrated once a few weeks of scored days exist.
+# Version 1, 10 December 2026: first proposal.
+# Version 2, 10 December 2026: scoring rubric, carried open items, the patch-race
+# rule, AI watch scope, and corrected inputs for 6 to 10 December (see
+# `corrections` below). Weights and bands are unchanged and will be
+# recalibrated once a few weeks of scored days exist.
 
-version: 1
+version: 2
 since: "2026-12-10"
 
 # Level 1 is the quietest, 5 the most severe. Names follow a wind scale.
@@ -49,6 +52,48 @@ weights:
     high: 0.7
     medium: 0.4
     low: 0.2
+  target:            # AI & ML security watch only; absent counts as 1
+    ai: 1.0          # threat to AI systems: models, agents, MCP servers, AI frameworks, platforms, model supply chain
+    conventional: 0.0  # AI-enabled attack on conventional systems: reported, not counted
+
+# Optional item fields:
+#   at: n         the item's heading is the n-th ### on its day page (default: its
+#                 position in the list). Needed when one heading yields two items.
+#   carried: true an open item re-listed from an earlier day (see rules).
+#   ref: "YYYY-MM-DD"  for a carried item, the day page whose n-th heading (`at`)
+#                 describes it.
+
+# Rules the daily runs apply when scoring (full rubric in DESIGN.md).
+rules:
+  - name: One item per flaw
+    text: "A story that covers several flaws or incidents is scored as one item per flaw, so a fixed issue cannot hide an unfixed one."
+  - name: Open items stay at full weight
+    text: "An item that is exploited, affects common or widely used systems, and has no fix (remedy none or mitigation) is re-listed every day at full weight until a fix is released, for at most 30 days. Only then does it start to fade."
+  - name: Patch race
+    text: "When mass exploitation starts before a fix or within 48 hours of it, the remedy counts as mitigation, not patch, for seven days after the fix is released: most organisations cannot patch faster than attackers here."
+  - name: AI watch scope
+    text: "The AI & ML security watch counts threats to AI systems. AI-enabled attacks on conventional systems stay in the text but do not set its level."
+
+# Changes to already scored inputs. Each is shown on /pressure/.
+corrections:
+  - date: "2026-12-10"
+    version: 2
+    text: "Cyber, 9 December: the Patch Tuesday item bundled the exploited, unpatched Exchange zero-day with patched flaws and was scored as confirmed with a patch. Split in two; the Exchange item is now exploited, mitigation only."
+  - date: "2026-12-10"
+    version: 2
+    text: "Cyber, 10 December: the Exchange zero-day was still unfixed but no longer listed. Carried forward at full weight."
+  - date: "2026-12-10"
+    version: 2
+    text: "Cyber, 10 December: NemesIIS remedy from patch to mitigation (patch race); Cisco Secure Email Gateway exposure from common to wide; TURNTAG exposure from niche to common."
+  - date: "2026-12-10"
+    version: 2
+    text: "Cyber, 6 December: Azure API Management and PingIDM split; Azure was fixed by Microsoft (remedy done, rotate secrets), PingIDM is a niche product with a patch."
+  - date: "2026-12-10"
+    version: 2
+    text: "Cyber, 9 December: HashiCorp exposure from wide to common and remedy from done to mitigation (version pins and paused upgrades still advised)."
+  - date: "2026-12-10"
+    version: 2
+    text: "AI watch, 6 to 10 December: every item tagged by target. The FBI ARTEX warning, the cryptography research reports, the NSA claim and the Apereo CAS breaches are AI-enabled attacks or research on conventional systems and no longer count."
 
 # Day score = highest item + second ÷ 3 + third ÷ 9 (at most 1).
 # Volume cannot raise the level: the fourth item and beyond add nothing.

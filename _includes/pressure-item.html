@@ -8,3 +8,4 @@
 {%- assign pf = pw.exposure[include.item.exposure] | default: 0 -%}{%- assign pi = pi | times: pf -%}
 {%- assign pf = pw.remedy[include.item.remedy] | default: 0 -%}{%- assign pi = pi | times: pf -%}
 {%- assign pf = pw.severity[include.item.severity] | default: 0 -%}{%- assign pi = pi | times: pf -%}
+{%- if include.item.target -%}{%- assign pf = pw.target[include.item.target] | default: 0 -%}{%- assign pi = pi | times: pf -%}{%- endif -%}

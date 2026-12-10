@@ -43,6 +43,13 @@ title: "Pressure index — how it is calculated"
   <li><strong>Level:</strong> the band the pressure falls in (see the scale). The level can drop by at most one step per calendar day, so one quiet day does not reset it. When the level is held up by this limit, the main driver is the item that last set it.</li>
 </ol>
 <p>Scores are shown to two decimals; the inputs are judgements, so treat differences under 0.05 as noise.</p>
+
+<h3>Scoring rules</h3>
+<dl class="pm-rules">
+{%- for r in pc.rules %}
+  <dt>{{ r.name }}</dt><dd>{{ r.text }}</dd>
+{%- endfor %}
+</dl>
 <p>Only the ranking of items in each issue gives extra weight to the Netherlands, the EU and regulated sectors. The pressure level does not, so it means the same for every reader.</p>
 
 {%- comment -%} Worked example, from live data: the first publication whose driver has started to fade, else the first one. {%- endcomment -%}
@@ -55,8 +62,8 @@ title: "Pressure index — how it is calculated"
 {%- include pressure-calc.html id=ex_id -%}
 {%- if p_level -%}
 {%- assign ex_sec = site.data.sections[ex_id] -%}
-{%- assign ex_page = site.pages | where: "url", p_driver_url | first -%}
-{%- assign ex_it = ex_page.pressure[p_driver_idx] -%}
+{%- assign ex_page = site.pages | where: ex_sec.key, true | where: "day", p_driver_day | first -%}
+{%- assign ex_it = ex_page.pressure | where: "item", p_driver | first -%}
 {%- include pressure-item.html item=ex_it -%}{%- assign ex_score = pi -%}
 {%- comment -%} The day's second and third item scores, as pressure-calc.html ranks them. {%- endcomment -%}
 {%- assign b1 = 0.0 -%}{%- assign b2 = 0.0 -%}{%- assign b3 = 0.0 -%}
@@ -64,10 +71,10 @@ title: "Pressure index — how it is calculated"
   {%- if pi > b1 -%}{%- assign b3 = b2 -%}{%- assign b2 = b1 -%}{%- assign b1 = pi -%}{%- elsif pi > b2 -%}{%- assign b3 = b2 -%}{%- assign b2 = pi -%}{%- elsif pi > b3 -%}{%- assign b3 = pi -%}{%- endif -%}
 {%- endfor -%}
 {%- assign ex_rows = p_rows | split: "~" -%}
-{%- for r in ex_rows -%}{%- assign c = r | split: "^" -%}{%- if c[0] == p_driver_day -%}{%- assign ex_ds = c[1] | times: 1.0 -%}{%- assign ex_dn = c[8] | plus: 0 -%}{%- endif -%}{%- endfor -%}
+{%- for r in ex_rows -%}{%- assign c = r | split: "^" -%}{%- if c[0] == p_driver_day -%}{%- assign ex_ds = c[1] | times: 1.0 -%}{%- assign ex_dn = c[8] | plus: 0 -%}{%- endif -%}{%- if c[0] == p_asof -%}{%- assign ex_pv = c[2] | times: 1.0 -%}{%- endif -%}{%- endfor -%}
 {%- assign ex_age = p_asof_dn | minus: ex_dn -%}
 {%- assign ex_factor = pc.decay[ex_age] -%}
-{%- assign ex_band = 1 -%}{%- for b in pc.bands -%}{%- if p_value >= b.min -%}{%- assign ex_band = b.level -%}{%- break -%}{%- endif -%}{%- endfor -%}
+{%- assign ex_band = 1 -%}{%- for b in pc.bands -%}{%- if ex_pv >= b.min -%}{%- assign ex_band = b.level -%}{%- break -%}{%- endif -%}{%- endfor -%}
 {%- assign ex_lo = 0 -%}{%- assign ex_hi = "" -%}
 {%- for b in pc.bands -%}{%- assign up = ex_band | plus: 1 -%}{%- if b.level == ex_band -%}{%- assign ex_lo = b.min -%}{%- elsif b.level == up -%}{%- assign ex_hi = b.min -%}{%- endif -%}{%- endfor -%}
 {%- assign ex_bi = ex_band | minus: 1 -%}
@@ -88,7 +95,7 @@ title: "Pressure index — how it is calculated"
   {%- else %}
   It was the day's only scored item, so the day score is {{ sd }}.
   {%- endif %}
-  {%- include fmt2.html v=p_value %}{% assign sp = f2 %}
+  {%- include fmt2.html v=p_value %}{% assign sp = f2 %}{% assign ex_pv3 = ex_pv | round: 3 %}{% if sp != "" %}{% assign ex_near = ex_pv3 | times: 100 | round: 0 | divided_by: 100.0 %}{% endif %}
   {%- if ex_age == 0 %}
   It is from the latest issue, so it has not faded yet, and no other day of the past week scores higher: the pressure is {{ sp }}.
   {%- else %}
@@ -98,7 +105,7 @@ title: "Pressure index — how it is calculated"
   {%- endif %}
   {%- include fmt2.html v=ex_lo %}{% assign blo = f2 %}
   {%- if ex_hi != "" %}{% include fmt2.html v=ex_hi %}{% capture brange %}{{ blo }} to {{ f2 }}{% endcapture %}{% else %}{% capture brange %}{{ blo }} and above{% endcapture %}{% endif %}
-  That is in the {{ pc.levels[ex_bi].name }} band ({{ brange }}){% if ex_band == p_level %}: level {{ p_level }}.{% else %}, but the one-step limit holds the level at {{ p_name }}, level {{ p_level }}.{% endif %}
+  That is in the {{ pc.levels[ex_bi].name }} band ({{ brange }}){% for b in pc.bands %}{% if b.min > ex_pv and b.min <= p_value %}; unrounded it is {{ ex_pv3 }}, just under {{ b.min }}{% endif %}{% endfor %}{% if ex_band == p_level %}: level {{ p_level }}.{% else %}, but the one-step limit holds the level at {{ p_name }}, level {{ p_level }}.{% endif %}
 </p>
 {%- endif %}
 
@@ -125,7 +132,16 @@ title: "Pressure index — how it is calculated"
 </table>
 </div>
 
-<p class="pm-note">Version {{ pc.version }}, introduced {{ pc.since | date: "%-d %B %Y" }}: a first calibration, provisional. The weights and bands will be recalibrated once a few weeks of scored days exist. Days published before 10 December 2026 were scored afterwards from their text; later days are scored by the run that wrote them. Every input is in the day file's front matter in the <a href="https://github.com/phrewww/phrewww.github.io">site repository</a>, and each day page links its audit log: the searches run, the date checks and the candidates that were dropped.</p>
+{%- if pc.corrections.size > 0 %}
+<h3>Corrections to scored inputs</h3>
+<ul class="pm-corrections">
+{%- for c in pc.corrections %}
+  <li><span class="pm-muted nw">{{ c.date | date: "%-d %b %Y" }}, v{{ c.version }}:</span> {{ c.text }}</li>
+{%- endfor %}
+</ul>
+{%- endif %}
+
+<p class="pm-note">Version {{ pc.version }}, {{ pc.since | date: "%-d %B %Y" }}: provisional calibration. Version 2 added the scoring rules and corrections above; the weights and bands are those of version 1. The weights and bands will be recalibrated once a few weeks of scored days exist. Days published before 10 December 2026 were scored afterwards from their text; later days are scored by the run that wrote them. Every input is in the day file's front matter in the <a href="https://github.com/phrewww/phrewww.github.io">site repository</a>, and each day page links its audit log: the searches run, the date checks and the candidates that were dropped.</p>
 
 {%- for sec in site.data.sections %}
 {%- assign sid = sec[0] -%}{%- assign sdef = sec[1] -%}
@@ -222,7 +238,7 @@ title: "Pressure index — how it is calculated"
       <td role="cell" class="pm-num" data-label="Pressure">{{ f2 }}</td>
       {%- assign wv = c[1] %}{% include fmt2.html v=wv %}
       <td role="cell" class="pm-num" data-label="Day score">{{ f2 }}</td>
-      <td role="cell" data-label="Main driver"><a href="{{ ia_href }}">{{ c[5] }}</a>{% if c[4] != c[0] %} <span class="pm-muted nw">({{ c[4] | date: "%-d %b" }})</span>{% endif %}</td>
+      <td role="cell" data-label="Main driver">{% if c[5] != "" %}<a href="{{ ia_href }}">{{ c[5] }}</a>{% else %}<span class="pm-muted">No counted item</span>{% endif %}{% if c[5] != "" and c[4] != c[0] %} <span class="pm-muted nw">({{ c[4] | date: "%-d %b" }})</span>{% endif %}</td>
     </tr>
   {%- endfor %}
   </tbody>
@@ -241,7 +257,7 @@ title: "Pressure index — how it is calculated"
     <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Item</th><th scope="col" role="columnheader">Maturity</th><th scope="col" role="columnheader">Exposure</th><th scope="col" role="columnheader">Remedy</th><th scope="col" role="columnheader">Severity</th><th scope="col" role="columnheader" class="pm-num">Score</th></tr></thead>
     <tbody role="rowgroup">
     {%- for it in e.pressure %}{%- include pressure-item.html item=it %}{%- include fmt2.html v=pi %}
-      <tr role="row"><td role="cell" class="pm-item-cell" data-label="Item">{{ it.item | escape }}</td><td role="cell" data-label="Maturity">{{ it.maturity }}</td><td role="cell" data-label="Exposure">{{ it.exposure }}</td><td role="cell" data-label="Remedy">{{ it.remedy }}</td><td role="cell" data-label="Severity">{{ it.severity }}</td><td role="cell" class="pm-num" data-label="Score">{{ f2 }}</td></tr>
+      <tr role="row"><td role="cell" class="pm-item-cell" data-label="Item">{{ it.item | escape }}{% if it.carried %} <span class="pm-tag">carried{% if it.ref %} from {{ it.ref | date: "%-d %b" }}{% endif %}</span>{% endif %}{% if it.target == "conventional" %} <span class="pm-tag">AI-enabled attack, not counted</span>{% endif %}</td><td role="cell" data-label="Maturity">{{ it.maturity }}</td><td role="cell" data-label="Exposure">{{ it.exposure }}</td><td role="cell" data-label="Remedy">{{ it.remedy }}</td><td role="cell" data-label="Severity">{{ it.severity }}</td><td role="cell" class="pm-num" data-label="Score">{{ f2 }}</td></tr>
     {%- endfor %}
     </tbody>
   </table>
