@@ -1,0 +1,20 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+{%- assign latest = site.pages | where_exp: "p", "p.day" | sort: "day" | last %}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- assign pages = site.pages | sort: "url" %}
+{%- for p in pages %}
+{%- assign u = p.url | replace: "/index.html", "/" %}
+{%- assign last2 = u | slice: -1, 1 %}
+{%- assign ext = u | slice: -5, 5 %}
+{%- if last2 == "/" or ext == ".html" %}{% unless p.sitemap == false or u contains "/assets/" %}
+  <url>
+    <loc>{{ site.url }}{{ u }}</loc>
+    <lastmod>{% if p.day %}{{ p.day }}{% elsif latest %}{{ latest.day }}{% else %}{{ site.time | date: "%Y-%m-%d" }}{% endif %}</lastmod>
+  </url>
+{%- endunless %}{% endif %}
+{%- endfor %}
+</urlset>

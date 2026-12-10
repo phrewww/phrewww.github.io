@@ -14,6 +14,18 @@
 {%- else %}
 <meta name="description" content="{{ site.description | escape }}">
 {%- endif %}
+{%- capture canon %}{{ site.url }}{{ page.url | replace: "/index.html", "/" }}{% endcapture %}
+<link rel="canonical" href="{{ canon }}">
+<meta property="og:site_name" content="phrewww">
+<meta property="og:type" content="{% if page.day %}article{% else %}website{% endif %}">
+<meta property="og:url" content="{{ canon }}">
+<meta property="og:title" content="{% if page_kind == 'home' %}phrewww: security for systems that reason and act{% elsif page.title %}{{ page.title | escape }}{% else %}phrewww{% endif %}">
+{%- if page.day %}
+<meta property="article:published_time" content="{{ page.day }}">
+{%- endif %}
+{%- if site.google_site_verification and site.google_site_verification != "" %}
+<meta name="google-site-verification" content="{{ site.google_site_verification }}">
+{%- endif %}
 <meta name="color-scheme" content="light dark">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
