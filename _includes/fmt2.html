@@ -1,0 +1,9 @@
+{%- comment -%}
+  Formats a number with exactly two decimals for display: 1 -> "1.00",
+  0.3 -> "0.30", 0.24384 -> "0.24". Usage: {% include fmt2.html v=x %}
+  Sets: f2. Display only: calculations never use the rounded value.
+{%- endcomment -%}
+{%- assign f2 = include.v | times: 1.0 | round: 2 | append: "" -%}
+{%- unless f2 contains "." -%}{%- assign f2 = f2 | append: ".0" -%}{%- endunless -%}
+{%- assign f2_dec = f2 | split: "." | last -%}
+{%- if f2_dec.size == 1 -%}{%- assign f2 = f2 | append: "0" -%}{%- endif -%}

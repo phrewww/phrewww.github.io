@@ -1,0 +1,22 @@
+{%- comment -%}
+  Link to the n-th item of a day page. Usage:
+  {% include item-anchor.html url=day_page_url idx=n %}   (n = 0 for the first item)
+  Sets: ia_href, the page URL plus "#<id>" of the n-th ### heading, or the
+  plain page URL if that heading cannot be found.
+  Kramdown gives each ### heading an id. Depending on build order, another
+  page's `content` is either already rendered HTML or still Markdown; in the
+  second case it is converted here with the site's own converter, so the ids
+  are the same as on the day page.
+{%- endcomment -%}
+{%- assign ia_href = include.url -%}
+{%- assign ia_page = site.pages | where: "url", include.url | first -%}
+{%- if ia_page -%}
+  {%- assign ia_html = ia_page.content -%}
+  {%- unless ia_html contains '<h3 id="' -%}{%- assign ia_html = ia_page.content | markdownify -%}{%- endunless -%}
+  {%- assign ia_parts = ia_html | split: '<h3 id="' -%}
+  {%- assign ia_n = include.idx | plus: 1 -%}
+  {%- if ia_parts.size > ia_n -%}
+    {%- assign ia_id = ia_parts[ia_n] | split: '"' | first -%}
+    {%- if ia_id != "" -%}{%- assign ia_href = include.url | append: "#" | append: ia_id -%}{%- endif -%}
+  {%- endif -%}
+{%- endif -%}

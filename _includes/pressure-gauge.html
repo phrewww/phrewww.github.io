@@ -1,34 +1,73 @@
 {%- comment -%}
-  The pressure gauge on a publication front. Usage: {% include pressure-gauge.html id="watch" %}
-  Five bars of rising height (level 1 to 5); the bars up to the current level are filled.
-  Below: what the level means, which item sets it, and the last 14 scored days.
+  The pressure gauge: a compact card with the current level of one
+  publication. Usage:
+    {% include pressure-gauge.html id="watch" %}              landing front (h3)
+    {% include pressure-gauge.html id="watch" place="cover" %} section index cover (h2)
+  Shows: a five-segment meter filled up to the level, the level name, the
+  item that drives it (linked to its heading on the day page), the direction,
+  the last 14 calendar days and a link to /pressure/. Everything is drawn
+  with currentColor, so it follows the band colours and dark mode.
+  The one date format on the card is "%-d %b" (8 Dec).
 {%- endcomment -%}
 {%- include pressure-calc.html id=include.id -%}
 {%- if p_level -%}
-<section class="gauge" aria-labelledby="gauge-{{ include.id }}">
-  <h3 class="gauge-title" id="gauge-{{ include.id }}">Pressure</h3>
+{%- assign g_sec = site.data.sections[include.id] -%}
+{%- if include.place == "cover" -%}{%- assign g_h = "h2" -%}{%- else -%}{%- assign g_h = "h3" -%}{%- endif -%}
+{%- assign g_latest = site.pages | where: g_sec.key, true | sort: "day" | last -%}
+{%- include item-anchor.html url=p_driver_url idx=p_driver_idx -%}
+{%- include pressure-direction.html -%}
+<div class="gauge{% if include.place == 'cover' %} gauge--cover{% endif %}">
+  <div class="gauge-head">
+    <{{ g_h }} class="gauge-title" id="gauge-{{ include.id }}">Pressure on defenders</{{ g_h }}>
+    <p class="gauge-scope">Past 7 days of verified news. Not your own risk.</p>
+  </div>
   <div class="gauge-reading">
-    <ol class="gauge-scale" aria-hidden="true">
-      {%- for lvl in site.data.pressure.levels %}
-      <li class="gauge-bar{% if lvl.level <= p_level %} is-on{% endif %}{% if lvl.level == p_level %} is-now{% endif %}" style="--h: {{ lvl.level }}"></li>
-      {%- endfor %}
-    </ol>
-    <p class="gauge-level"><span class="gauge-name">{{ p_name }}</span> <span class="gauge-num">{{ p_level }} of 5</span></p>
+    <div class="gauge-meter" aria-hidden="true">
+      <span class="gauge-segs">
+        {%- for lvl in site.data.pressure.levels %}<span class="gauge-seg{% if lvl.level <= p_level %} is-on{% endif %}"></span>{% endfor -%}
+      </span>
+      <span class="gauge-ends"><span>Calm</span><span>Storm</span></span>
+    </div>
+    <p class="gauge-level"><span class="gauge-name">{{ p_name }}</span> <span class="gauge-num"><span class="vh">Level </span>{{ p_level }} of 5</span></p>
   </div>
   <p class="gauge-summary">{{ p_summary }}</p>
   {%- if p_driver != "" %}
-  <p class="gauge-driver">Set by <a href="{{ p_driver_url }}">{{ p_driver | escape }}</a> <span class="gauge-day">({{ p_driver_day | date: "%-d %b" }})</span></p>
+  {%- if p_driver_day == g_latest.day and p_driver_idx == 0 %}
+  <p class="gauge-driver">Main driver: <a href="{{ ia_href }}">today's lead story</a></p>
+  {%- else %}
+  <p class="gauge-driver">Main driver: <a href="{{ ia_href }}">{{ p_driver | escape }}</a> <span class="gauge-day nw">({{ p_driver_day | date: "%-d %b" }}{% if p_driver_day < g_latest.day %}, fading{% endif %})</span></p>
   {%- endif %}
+  {%- endif %}
+  <p class="gauge-dir">{{ p_dir_text }}</p>
+  {%- comment -%} The last 14 calendar days, ending on the latest scored day. {%- endcomment -%}
   {%- assign g_rows = p_rows | split: "~" -%}
-  {%- assign g_n = g_rows.size -%}
-  {%- assign g_from = g_n | minus: 14 | at_least: 0 -%}
-  <div class="gauge-trend">
-    <ol class="gauge-history" aria-label="Level on the last {{ g_n | at_most: 14 }} scored days">
-      {%- for r in g_rows offset: g_from %}{%- assign c = r | split: "^" %}
-      <li style="--h: {{ c[3] }}"><span class="vh">{{ c[0] | date: "%-d %b" }}: level {{ c[3] }}</span></li>
-      {%- endfor %}
-    </ol>
-    <a class="gauge-method" href="/pressure/">How this is calculated</a>
+  {%- assign g_issue_days = site.pages | where: g_sec.key, true | map: "day" | join: "," -%}
+  {%- assign g_first = p_asof_dn | minus: 13 %}
+  <div class="gauge-foot">
+    <div class="gauge-trend">
+      <ol class="gauge-history" aria-label="Level by day, last 14 days">
+        {%- for k in (0..13) %}
+        {%- assign g_dn = g_first | plus: k -%}
+        {%- assign g_ts = g_dn | times: 86400 | plus: 43200 -%}
+        {%- assign g_iso = g_ts | date: "%Y-%m-%d" -%}
+        {%- assign g_lv = 0 -%}
+        {%- for r in g_rows %}{%- assign c = r | split: "^" -%}{%- if c[0] == g_iso -%}{%- assign g_lv = c[3] | plus: 0 -%}{%- break -%}{%- endif -%}{%- endfor -%}
+        {%- if g_lv > 0 -%}{%- assign g_li = g_lv | minus: 1 -%}
+          {%- capture g_say -%}{{ g_ts | date: "%-d %b" }}: {{ site.data.pressure.levels[g_li].name }}, level {{ g_lv }}{%- endcapture -%}
+        {%- elsif g_issue_days contains g_iso -%}
+          {%- capture g_say -%}{{ g_ts | date: "%-d %b" }}: not scored{%- endcapture -%}
+        {%- else -%}
+          {%- capture g_say -%}{{ g_ts | date: "%-d %b" }}: no issue{%- endcapture -%}
+        {%- endif %}
+        <li{% if forloop.last %} class="is-latest"{% endif %} style="--lv: {{ g_lv }}"><span class="vh">{{ g_say }}</span></li>
+        {%- endfor %}
+      </ol>
+      <p class="gauge-dates" aria-hidden="true"><span>{{ g_first | times: 86400 | plus: 43200 | date: "%-d %b" }}</span><span class="gauge-cap">Last 14 days</span><span>{{ p_asof_dn | times: 86400 | plus: 43200 | date: "%-d %b" }}</span></p>
+    </div>
+    <p class="gauge-more">
+      <a class="gauge-method" href="/pressure/">What this means and how it's calculated</a>
+      <span class="gauge-cal">Calibration v{{ site.data.pressure.version }}, provisional</span>
+    </p>
   </div>
-</section>
+</div>
 {%- endif -%}

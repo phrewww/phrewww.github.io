@@ -1,6 +1,7 @@
 {%- comment -%}
   Masthead. On publication pages the strip carries the series colour; on
   section index pages a cover (publication name + summary) follows it.
+  The cover also carries the publication's pressure gauge.
   In dark mode only the strip keeps full colour (see components.css).
 {%- endcomment -%}
 <header class="masthead{% if sec %} masthead--series{% endif %}">
@@ -20,9 +21,12 @@
   {%- assign cover_latest = site.pages | where: sec.key, true | sort: "day" | last %}
   <div class="cover-wrap band">
     <div class="frame cover">
-      <h1 class="cover-title">{{ sec.name | escape }}</h1>
-      <p class="cover-summary">{{ sec.summary }}</p>
-      <p class="cover-note">Compiled by an AI model each morning, Amsterdam time.{% if cover_latest %} Latest: <a href="{{ cover_latest.url }}"><time datetime="{{ cover_latest.day }}">{{ cover_latest.day | date: "%A %-d %B" }}</time></a>.{% endif %}</p>
+      <div class="cover-text">
+        <h1 class="cover-title">{{ sec.name | escape }}</h1>
+        <p class="cover-summary">{{ sec.summary }}</p>
+        <p class="cover-note">Compiled by an AI model each morning, Amsterdam time.{% if cover_latest %} Latest: <a href="{{ cover_latest.url }}"><time datetime="{{ cover_latest.day }}">{{ cover_latest.day | date: "%A %-d %B" }}</time></a>.{% endif %}</p>
+      </div>
+      {%- include pressure-gauge.html id=sec_key place="cover" %}
     </div>
   </div>
   {%- endif %}

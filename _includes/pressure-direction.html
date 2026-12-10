@@ -1,0 +1,29 @@
+{%- comment -%}
+  One line on where the level is heading, from the values pressure-calc.html
+  sets. Usage: {% include pressure-direction.html %}   Sets: p_dir_text, e.g.
+  "Easing from Storm (7–8 Dec)", "Rising from Breeze (6–9 Dec)",
+  "Steady since 9 Dec, down from Storm (7–8 Dec)" or "Steady since 6 Dec".
+{%- endcomment -%}
+{%- assign pd_text = "" -%}
+{%- if p_dir_prev_level > 0 -%}
+  {%- assign pd_li = p_dir_prev_level | minus: 1 -%}
+  {%- assign pd_name = site.data.pressure.levels[pd_li].name -%}
+  {%- assign pd_m1 = p_dir_prev_first | date: "%b %Y" -%}{%- assign pd_m2 = p_dir_prev_last | date: "%b %Y" -%}
+  {%- if p_dir_prev_first == p_dir_prev_last -%}
+    {%- capture pd_span -%}{{ p_dir_prev_last | date: "%-d %b" }}{%- endcapture -%}
+  {%- elsif pd_m1 == pd_m2 -%}
+    {%- capture pd_span -%}{{ p_dir_prev_first | date: "%-d" }}–{{ p_dir_prev_last | date: "%-d %b" }}{%- endcapture -%}
+  {%- else -%}
+    {%- capture pd_span -%}{{ p_dir_prev_first | date: "%-d %b" }} – {{ p_dir_prev_last | date: "%-d %b" }}{%- endcapture -%}
+  {%- endif -%}
+  {%- if p_dir_prev_level > p_level -%}{%- assign pd_way = "down" -%}{%- else -%}{%- assign pd_way = "up" -%}{%- endif -%}
+{%- endif -%}
+{%- if p_dir == "easing" -%}
+  {%- capture p_dir_text -%}Easing from {{ pd_name }} <span class="nw">({{ pd_span }})</span>{%- endcapture -%}
+{%- elsif p_dir == "rising" -%}
+  {%- capture p_dir_text -%}Rising from {{ pd_name }} <span class="nw">({{ pd_span }})</span>{%- endcapture -%}
+{%- elsif p_dir_prev_level > 0 -%}
+  {%- capture p_dir_text -%}Steady since <span class="nw">{{ p_dir_since | date: "%-d %b" }}</span>, {{ pd_way }} from {{ pd_name }} <span class="nw">({{ pd_span }})</span>{%- endcapture -%}
+{%- else -%}
+  {%- capture p_dir_text -%}Steady since <span class="nw">{{ p_dir_since | date: "%-d %b" }}</span>{%- endcapture -%}
+{%- endif -%}
