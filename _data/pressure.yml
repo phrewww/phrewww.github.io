@@ -13,19 +13,19 @@ since: "2026-12-10"
 levels:
   - level: 1
     name: Calm
-    summary: "Nothing verified this week calls for more than routine patching."
+    summary: "No verified issue this week needs more than routine patching. Calm is not the absence of threat."
   - level: 2
     name: Breeze
-    summary: "Weaknesses worth scheduling; little or no confirmed exploitation."
+    summary: "Some issues to schedule; nothing recent needs urgent action."
   - level: 3
-    name: Headwind
-    summary: "Confirmed exploitation or serious flaws in commonly used systems. Check your exposure this week."
+    name: Strong wind
+    summary: "Serious issues in common systems. Check your exposure this week."
   - level: 4
     name: Gale
-    summary: "Widely used systems are being exploited. Act within days."
+    summary: "Exploitation of widely used systems. If you run them, check exposure within days."
   - level: 5
     name: Storm
-    summary: "Widely used systems are exploited with no complete fix. Act today."
+    summary: "Exploitation of widely used systems with no full fix. If you run them, check exposure today."
 
 # Item score = maturity × exposure × remedy × severity (0 to 1).
 weights:
