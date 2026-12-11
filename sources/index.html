@@ -1,0 +1,25 @@
+---
+layout: watch
+title: "Sources checked every morning"
+---
+{%- assign src = site.data.sources -%}{%- assign freqs = "daily,weekly" | split: "," -%}
+<article class="pm">
+<h1 class="pm-title">Sources checked every morning</h1>
+<p class="pm-lede">Before searching the web, each morning run checks a fixed list of primary sources: government and CERT bulletins, vendor advisories and research teams' publications, plus three news sites for discovery. Sources marked weekly are checked on Mondays. Every audit log records what each check found or why it failed.</p>
+{%- for pub in site.data.sections %}
+{%- assign key = pub[0] -%}{%- assign s = pub[1] -%}{%- assign lst = src[key] -%}
+<h2>{{ s.name }}</h2>
+{%- for freq in freqs %}
+{%- assign items = lst[freq] -%}
+{%- if items.size > 0 %}
+<h3>{% if freq == "daily" %}Every day{% else %}Mondays{% endif %}</h3>
+<ul class="pm-sources">
+{%- for it in items %}
+  <li><a href="{% if it.url %}{{ it.url }}{% else %}{{ it.urls.first }}{% endif %}">{{ it.name }}</a> <span class="pm-tag">{{ it.kind }}</span>{% if it.urls %} <span class="pm-muted">({{ it.urls.size }} pages)</span>{% endif %}</li>
+{%- endfor %}
+</ul>
+{%- endif %}
+{%- endfor %}
+{%- endfor %}
+<p class="pm-note">List version {{ src.version }}, updated {{ src.updated | date: "%-d %B %Y" }}. Kinds: authority (government, CERT, regulator), vendor (the maker's own advisories), research (named research teams), news (used to find candidates, never as the only source).</p>
+</article>

@@ -1,0 +1,216 @@
+# Sources the morning runs check every day (daily) or on Mondays (weekly),
+# before their own searches. Public: rendered on /sources/.
+# Fields: name; url (or urls); kind: authority | vendor | research | news;
+# search: query to run when the page cannot be fetched or comes back as a
+# stored copy older than the window; note: optional.
+# Fetch results seen while building this list on 11 December 2026: CISA pages
+# refuse fetching (use the search); some GitHub and MSRC pages come back as
+# old stored copies (check the copy's date).
+version: 1
+updated: "2026-12-11"
+
+cyber:
+  daily:
+    - name: CISA Known Exploited Vulnerabilities additions
+      url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+      kind: authority
+      search: "CISA adds known exploited vulnerabilities to catalog"
+      note: Page refuses fetching; rely on the search and CISA alert pages it returns.
+    - name: CISA cybersecurity advisories
+      url: https://www.cisa.gov/news-events/cybersecurity-advisories
+      kind: authority
+      search: "CISA cybersecurity advisory joint advisory"
+    - name: NCSC-NL beveiligingsadviezen
+      url: https://advisories.ncsc.nl/advisories
+      kind: authority
+      search: "NCSC beveiligingsadvies kans hoog schade hoog"
+    - name: NCSC-NL nieuws
+      url: https://www.ncsc.nl/actueel/nieuws
+      kind: authority
+      search: "NCSC nieuws kwetsbaarheid"
+    - name: CERT-EU security advisories
+      url: https://cert.europa.eu/publications/security-advisories
+      kind: authority
+      search: "CERT-EU security advisory"
+    - name: CERT/CC vulnerability notes
+      url: https://kb.cert.org/vuls/
+      kind: authority
+      search: "CERT/CC vulnerability note VU#"
+    - name: Microsoft Security Response Center blog
+      url: https://msrc.microsoft.com/blog/
+      kind: vendor
+      search: "MSRC blog Microsoft security update out-of-band"
+      note: Fetches have returned old stored copies; check the copy's date.
+    - name: Cisco security advisories
+      url: https://sec.cloudapps.cisco.com/security/center/publicationListing.x
+      kind: vendor
+      search: "Cisco security advisory critical"
+    - name: Fortinet PSIRT advisories
+      url: https://www.fortiguard.com/psirt
+      kind: vendor
+      search: "FortiGuard PSIRT advisory"
+    - name: Palo Alto Networks security advisories
+      url: https://security.paloaltonetworks.com/
+      kind: vendor
+      search: "Palo Alto Networks security advisory PAN-OS"
+    - name: oss-security mailing list
+      url: https://www.openwall.com/lists/oss-security/
+      kind: research
+      search: "oss-security mailing list vulnerability"
+    - name: Cisco Talos blog
+      url: https://blog.talosintelligence.com/
+      kind: research
+      search: "Talos Intelligence blog"
+    - name: Google Threat Intelligence blog
+      url: https://cloud.google.com/blog/topics/threat-intelligence
+      kind: research
+      search: "Google Threat Intelligence Group blog"
+    - name: Security.nl
+      url: https://www.security.nl/
+      kind: news
+      search: "security.nl nieuws"
+    - name: BleepingComputer
+      url: https://www.bleepingcomputer.com/
+      kind: news
+      search: "BleepingComputer security news"
+    - name: The Record
+      url: https://therecord.media/
+      kind: news
+      search: "The Record Recorded Future News cybersecurity"
+  weekly:
+    - name: ENISA news
+      url: https://www.enisa.europa.eu/news
+      kind: authority
+      search: "ENISA news"
+    - name: Autoriteit Persoonsgegevens actueel
+      url: https://www.autoriteitpersoonsgegevens.nl/actueel
+      kind: authority
+      search: "Autoriteit Persoonsgegevens boete datalek"
+      note: Page refused fetching on 11 December 2026; use the search.
+    - name: Microsoft Threat Intelligence blog
+      url: https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/
+      kind: research
+      search: "Microsoft Threat Intelligence blog"
+    - name: Unit 42
+      url: https://unit42.paloaltonetworks.com/
+      kind: research
+      search: "Unit 42 threat research"
+    - name: ESET WeLiveSecurity
+      url: https://www.welivesecurity.com/en/
+      kind: research
+      search: "ESET research WeLiveSecurity"
+    - name: Check Point Research
+      url: https://research.checkpoint.com/
+      kind: research
+      search: "Check Point Research"
+    - name: Kaspersky Securelist
+      url: https://securelist.com/
+      kind: research
+      search: "Securelist Kaspersky GReAT"
+    - name: Google Project Zero
+      url: https://googleprojectzero.blogspot.com/
+      kind: research
+      search: "Project Zero blog"
+    - name: Zero Day Initiative published advisories
+      url: https://www.zerodayinitiative.com/advisories/published/
+      kind: research
+      search: "Zero Day Initiative advisory ZDI-26"
+    - name: Trail of Bits blog
+      url: https://blog.trailofbits.com/
+      kind: research
+      search: "Trail of Bits blog vulnerability"
+    - name: watchTowr Labs
+      url: https://labs.watchtowr.com/
+      kind: research
+      search: "watchTowr Labs"
+    - name: Rapid7 blog
+      url: https://www.rapid7.com/blog/
+      kind: research
+      search: "Rapid7 ETR emergent threat response"
+
+watch:
+  daily:
+    - name: arXiv cs.CR new submissions
+      url: https://arxiv.org/list/cs.CR/new
+      kind: research
+      search: "arXiv LLM agent prompt injection attack"
+      note: Scan titles for LLM, agent, MCP, prompt injection, model supply chain.
+    - name: GitHub security advisories of major AI projects
+      urls:
+        - https://github.com/vllm-project/vllm/security/advisories
+        - https://github.com/langchain-ai/langchain/security/advisories
+        - https://github.com/ollama/ollama/security/advisories
+        - https://github.com/BerriAI/litellm/security/advisories
+        - https://github.com/ggml-org/llama.cpp/security/advisories
+        - https://github.com/run-llama/llama_index/security/advisories
+        - https://github.com/modelcontextprotocol/servers/security/advisories
+      kind: vendor
+      search: "GHSA vLLM OR LangChain OR Ollama OR LiteLLM OR llama.cpp advisory"
+      note: These pages have come back as stored copies months old; check each copy's date.
+    - name: Zero Day Initiative published advisories
+      url: https://www.zerodayinitiative.com/advisories/published/
+      kind: research
+      search: "Zero Day Initiative advisory ZDI-26"
+      note: Source of the llama.cpp CVEs of 10 December 2026.
+    - name: Trail of Bits blog
+      url: https://blog.trailofbits.com/
+      kind: research
+      search: "Trail of Bits blog"
+    - name: Simon Willison's weblog
+      url: https://simonwillison.net/
+      kind: research
+      search: "Simon Willison prompt injection"
+    - name: Embrace The Red
+      url: https://embracethered.com/blog/
+      kind: research
+      search: "Embrace The Red prompt injection"
+    - name: Invariant Labs blog
+      url: https://invariantlabs.ai/blog
+      kind: research
+      search: "Invariant Labs MCP security"
+    - name: Anthropic news
+      url: https://www.anthropic.com/news
+      kind: vendor
+      search: "Anthropic security research announcement"
+    - name: OpenAI security news
+      url: https://openai.com/news/security/
+      kind: vendor
+      search: "OpenAI security research"
+    - name: Google DeepMind blog
+      url: https://deepmind.google/discover/blog/
+      kind: vendor
+      search: "Google DeepMind security"
+    - name: Hugging Face blog
+      url: https://huggingface.co/blog
+      kind: vendor
+      search: "Hugging Face security"
+    - name: NVIDIA product security
+      url: https://www.nvidia.com/en-us/security/
+      kind: vendor
+      search: "NVIDIA security bulletin Triton NeMo"
+    - name: Microsoft Security Response Center blog
+      url: https://msrc.microsoft.com/blog/
+      kind: vendor
+      search: "MSRC Copilot vulnerability"
+      note: Fetches have returned old stored copies; check the copy's date.
+  weekly:
+    - name: OWASP GenAI Security Project
+      url: https://genai.owasp.org/
+      kind: authority
+      search: "OWASP GenAI security project"
+    - name: EU AI Office
+      url: https://digital-strategy.ec.europa.eu/en/policies/ai-office
+      kind: authority
+      search: "EU AI Office AI Act"
+    - name: Google Project Zero
+      url: https://googleprojectzero.blogspot.com/
+      kind: research
+      search: "Project Zero blog"
+    - name: JFrog security research
+      url: https://jfrog.com/blog/
+      kind: research
+      search: "JFrog security research malicious model"
+    - name: Wiz research
+      url: https://www.wiz.io/blog
+      kind: research
+      search: "Wiz research AI vulnerability"

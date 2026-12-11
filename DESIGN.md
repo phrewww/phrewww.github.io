@@ -469,3 +469,13 @@ UTC on the day, since Jekyll on GitHub Pages has no file timestamps. Every page
 advertises the relevant feeds in `<head>`; the footer links to `/feeds/`, a short
 page explaining how to follow, and each section cover links its own feed.
 There is no sign-up and nothing is stored about followers.
+
+## Source list (added 11 December 2026)
+
+`_data/sources.yml` lists the sources each morning run checks before its
+own searches: `daily` entries every day, `weekly` entries on Mondays, per
+publication. Each entry has a `search` query the run uses when the page
+cannot be fetched or comes back as a stored copy older than the window.
+Rendered on `/sources/`. Runs record each check in the audit log section
+"Source sweep". Changing the list changes the runs' behaviour; keep it short
+and primary.
