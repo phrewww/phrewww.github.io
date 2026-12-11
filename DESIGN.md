@@ -180,10 +180,15 @@ Rules:
    those seven days.
 4. **AI watch scope.** Every AI watch item has `target`. `ai`: a threat to AI
    systems that organisations run or build on: models, agents, MCP servers,
-   AI frameworks and platforms, model and data supply chain, agent
-   identity and integrations. `conventional`: an AI-enabled attack on, or
-   AI-assisted research into, conventional systems. Conventional items stay
-   in the text but weigh 0.
+   AI frameworks and platforms, model and data supply chain, agent identity
+   and integrations; also a flaw in a general-purpose component that major AI
+   serving or agent software depends on directly (for example orjson under
+   vLLM, ChromaDB, Gradio and the LiteLLM proxy), when the item names those
+   dependents with evidence such as package metadata. `conventional`: an
+   AI-enabled attack on, or AI-assisted research into, conventional systems
+   with no such dependency shown. Who found a flaw never decides the target.
+   Conventional items stay in the text but weigh 0, rank below every `ai`
+   item and never lead the issue or its headline (added 11 December 2026).
 5. **Self-check before writing.** An item whose text says unpatched, no fix
    or zero-day cannot have remedy `patch` or `done`; text that says
    exploited, attacked or in the wild needs maturity `exploited`; every open

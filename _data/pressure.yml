@@ -72,7 +72,7 @@ rules:
   - name: Patch race
     text: "When mass exploitation starts before a fix or within 48 hours of it, the remedy counts as mitigation, not patch, for seven days after the fix is released: most organisations cannot patch faster than attackers here."
   - name: AI watch scope
-    text: "The AI & ML security watch counts threats to AI systems. AI-enabled attacks on conventional systems stay in the text but do not set its level."
+    text: "The AI & ML security watch counts threats to AI systems, including flaws in general-purpose components that major AI serving or agent software depends on directly. AI-enabled attacks on conventional systems stay in the text but do not set its level, and never lead the issue. Who found a flaw does not decide this."
 
   - name: Unacknowledged flaws
     text: "A flaw in shipped software counts as confirmed, not research, once a CVE authority has assigned identifiers and a working proof of concept is public, even if the maintainer has not responded (added 11 December 2026)."
