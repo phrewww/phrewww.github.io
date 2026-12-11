@@ -139,8 +139,12 @@ Judge what defenders face on the day of the issue, from the verified sources.
 
 - **Maturity.** `exploited`: exploitation in the wild confirmed by the vendor,
   a CERT or CISA KEV, or a credible incident report naming victims or counts.
-  `confirmed`: vendor-confirmed weakness, no known exploitation. `claimed`:
-  attacker or anonymous claim. `research`: research, proof of concept.
+  `confirmed`: vendor-confirmed weakness, no known exploitation; also a flaw
+  in shipped software with CVE identifiers assigned by a CNA or CERT and a
+  working proof of concept made public, even when the vendor or maintainer
+  has not acknowledged it (added 11 December 2026, after orjson). `claimed`:
+  attacker or anonymous claim. `research`: research or proof of concept
+  without assigned CVEs, or against lab or prototype systems.
   `policy`: regulation, guidance, defensive releases.
 - **Exposure.** `wide`: broadly deployed across sectors and usually
   internet-facing or processing untrusted input: Exchange, IIS/ASP.NET, mail
