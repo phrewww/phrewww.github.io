@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /cyber/feed.xml
+---
+{% include atom.xml sections="cyber" title="Cyber security brief" subtitle=site.data.sections.cyber.summary self="/cyber/feed.xml" home="/cyber/" %}

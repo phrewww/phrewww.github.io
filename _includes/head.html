@@ -26,6 +26,13 @@
 {%- if site.google_site_verification and site.google_site_verification != "" %}
 <meta name="google-site-verification" content="{{ site.google_site_verification }}">
 {%- endif %}
+{%- if sec %}
+<link rel="alternate" type="application/atom+xml" title="{{ sec.name | escape }}" href="{{ sec.url }}feed.xml">
+{%- else %}
+<link rel="alternate" type="application/atom+xml" title="{{ site.data.sections.watch.name | escape }}" href="/watch/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="{{ site.data.sections.cyber.name | escape }}" href="/cyber/feed.xml">
+{%- endif %}
+<link rel="alternate" type="application/atom+xml" title="phrewww: both publications" href="/feed.xml">
 <meta name="color-scheme" content="light dark">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">

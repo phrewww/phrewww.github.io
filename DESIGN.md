@@ -450,3 +450,15 @@ a series colour pair in `tokens.css`, an index page and a flag.
 
 No analytics, cookies, external scripts, external fonts or external images.
 Outbound links in digests go to sources only.
+
+## Feeds (added 11 December 2026)
+
+Atom feeds, built by Liquid from the day files with no plugin, so they need
+nothing from the writers: `/watch/feed.xml`, `/cyber/feed.xml` and `/feed.xml`
+(both). Template: `_includes/atom.xml`. One entry per day file, newest first,
+at most 30; the entry id is the day page's URL, the title is the date and the
+headline, and the content is the full issue as HTML. Times are set to 06:30
+UTC on the day, since Jekyll on GitHub Pages has no file timestamps. Every page
+advertises the relevant feeds in `<head>`; the footer links to `/feeds/`, a short
+page explaining how to follow, and each section cover links its own feed.
+There is no sign-up and nothing is stored about followers.

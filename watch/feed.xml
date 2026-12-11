@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /watch/feed.xml
+---
+{% include atom.xml sections="watch" title="AI & ML security watch" subtitle=site.data.sections.watch.summary self="/watch/feed.xml" home="/watch/" %}
