@@ -75,7 +75,7 @@ rules:
     text: "The AI & ML security watch counts threats to AI systems, including flaws in general-purpose components that major AI serving or agent software depends on directly. AI-enabled attacks on conventional systems stay in the text but do not set its level, and never lead the issue. Who found a flaw does not decide this."
 
   - name: Unacknowledged flaws
-    text: "A flaw in shipped software counts as confirmed, not research, once a CVE authority has assigned identifiers and a working proof of concept is public, even if the maintainer has not responded (added 11 December 2026)."
+    text: "A flaw in shipped software counts as confirmed, not research, once a CVE authority has assigned identifiers and either a working proof of concept or a technical write-up from a named research team or vendor is public, even if the maintainer has not responded (added 11 December 2026)."
 
 # Changes to already scored inputs. Each is shown on /pressure/.
 corrections:
