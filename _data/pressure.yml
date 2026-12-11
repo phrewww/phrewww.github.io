@@ -77,6 +77,12 @@ rules:
   - name: Unacknowledged flaws
     text: "A flaw in shipped software counts as confirmed, not research, once a CVE authority has assigned identifiers and either a working proof of concept or a technical write-up from a named research team or vendor is public, even if the maintainer has not responded (added 11 December 2026)."
 
+  - name: Honeypot attempts
+    text: "Exploit attempts seen only on honeypots or decoys do not make a flaw exploited. It stays confirmed until a vendor, a CERT, CISA KEV or an incident report naming victims or counts confirms exploitation (added 11 December 2026)."
+
+  - name: Partial fixes
+    text: "A flaw fixed on some supported branches but not on others counts as mitigation, not patch, until every affected supported branch has a fixed release (added 11 December 2026)."
+
 # Changes to already scored inputs. Each is shown on /pressure/.
 corrections:
   - date: "2026-12-10"
@@ -97,6 +103,15 @@ corrections:
   - date: "2026-12-10"
     version: 2
     text: "AI watch, 6 to 10 December: every item tagged by target. The FBI ARTEX warning, the cryptography research reports, the NSA claim and the Apereo CAS breaches are AI-enabled attacks or research on conventional systems and no longer count."
+  - date: "2026-12-11"
+    version: 2
+    text: "Cyber, 7 December: Exchange zero-day remedy from none to mitigation (the Emergency Mitigation Service rule and EOMT script were available); ExtendThemes WordPress plugins remedy from patch to mitigation (no fixed version was named), which makes it an open item."
+  - date: "2026-12-11"
+    version: 2
+    text: "AI watch, 9 December: the Copilot entry covered two flaws and is split in two (GitHub Copilot CLI and M365 Copilot), values unchanged."
+  - date: "2026-12-11"
+    version: 2
+    text: "AI watch, 11 December: orjson serializer flaws and both llama.cpp flaws from research to confirmed: CVEs assigned and technical write-ups from named teams (Trail of Bits, ZDI) are public."
 
 # Day score = highest item + second ÷ 3 + third ÷ 9 (at most 1).
 # Volume cannot raise the level: the fourth item and beyond add nothing.

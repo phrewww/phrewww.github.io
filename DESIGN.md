@@ -41,9 +41,9 @@ watch_entry: true
 
 ### <item title> (<YYYY-MM-DD>)
 
-◆ Evidence: <paragraph, ≤120 words, ends with Markdown links to sources>
+◆ Evidence: <paragraph, ≤130 words, ends with Markdown links to sources>
 
-◇ Analysis: <paragraph, ≤120 words>
+◇ Analysis: <paragraph, ≤130 words>
 
 ### <next item> ...
 ```
@@ -147,7 +147,10 @@ Judge what defenders face on the day of the issue, from the verified sources.
   llama.cpp). `claimed`: attacker or anonymous claim. `research`: research or
   proof of concept without assigned CVEs, a CVE entry with no public
   technical detail, or work against lab or prototype systems.
-  `policy`: regulation, guidance, defensive releases.
+  `policy`: regulation, guidance, defensive releases. Exploit attempts seen
+  only on honeypots or decoys do not make a flaw `exploited`; it stays
+  `confirmed` until a vendor, a CERT, CISA KEV or an incident report naming
+  victims or counts confirms exploitation (added 11 December 2026).
 - **Exposure.** `wide`: broadly deployed across sectors and usually
   internet-facing or processing untrusted input: Exchange, IIS/ASP.NET, mail
   gateways, VPNs, firewalls and other edge devices, browsers, Windows and
@@ -168,7 +171,9 @@ Rules:
 
 1. **One item per flaw.** Split a story that covers several flaws or incidents
    (a Patch Tuesday round-up, two products in one advisory). Never let a fixed
-   flaw and an unfixed one share an item.
+   flaw and an unfixed one share an item. A flaw fixed on some supported
+   branches but not on others is scored `mitigation` until every affected
+   supported branch has a fixed release (added 11 December 2026).
 2. **Open items stay at full weight.** An item that is `exploited`, `wide` or
    `common`, with remedy `none` or `mitigation`, is re-listed in every later
    issue's `pressure:` block with `carried: true` and `ref`/`at` pointing at
