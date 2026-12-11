@@ -482,3 +482,14 @@ results. The run fetches the result matching `url` or a `fetch` pattern and
 follows the links on it. The procedure is in the file's header. Rendered on
 `/sources/`. Runs record each check in the audit log section "Source sweep".
 Tune a query when the audit logs show it repeatedly missing its listing page.
+
+## Weekly housekeeping (added 11 December 2026)
+
+A third scheduled task runs on Sunday evenings (Amsterdam). It reads the past
+seven days of `watch/`, `cyber/`, `_audit/` and `_data/sources.yml`, checks the
+data contract and scoring rubric, the health of the source sweep, missed and
+duplicated stories and open items, and writes `_housekeeping/YYYY-Www.md`. It
+may change only the `search` and `fetch` fields of sources in
+`_data/sources.yml` that failed on three or more mornings, after testing the
+new query, and records each change in the report. It changes no day file, no
+audit log, no prompt and no other file.
