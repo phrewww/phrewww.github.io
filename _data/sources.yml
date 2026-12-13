@@ -19,15 +19,15 @@
 # Fields: name; url (or urls); kind: authority | vendor | research | news;
 # search; fetch (address patterns to look for in the results); note.
 
-version: 2
-updated: "2026-12-11"
+version: 3
+updated: "2026-12-13"
 
 cyber:
   daily:
     - name: CISA Known Exploited Vulnerabilities additions
       url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
       kind: authority
-      search: '"CISA adds" known exploited vulnerabilities catalog site:cisa.gov {Month} {YYYY}'
+      search: 'site:cisa.gov news-events alerts {YYYY}/{MM} "Known Exploited Vulnerabilities"'
       note: Page refuses fetching; rely on the search and CISA alert pages it returns.
       fetch:
         - "cisa.gov/news-events/alerts/{YYYY}/{MM}/"
@@ -92,7 +92,7 @@ cyber:
     - name: Palo Alto Networks security advisories
       url: https://security.paloaltonetworks.com/
       kind: vendor
-      search: 'site:security.paloaltonetworks.com PAN-OS {YYYY}'
+      search: 'site:security.paloaltonetworks.com CVE-{YYYY} {Month} {YYYY}'
       fetch:
         - "security.paloaltonetworks.com/"
         - "security.paloaltonetworks.com/CVE-{YYYY}-"
