@@ -19,7 +19,7 @@
 # Fields: name; url (or urls); kind: authority | vendor | research | news;
 # search; fetch (address patterns to look for in the results); note.
 
-version: 3
+version: 4
 updated: "2026-12-13"
 
 cyber:
@@ -28,32 +28,28 @@ cyber:
       url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
       kind: authority
       search: 'site:cisa.gov news-events alerts {YYYY}/{MM} "Known Exploited Vulnerabilities"'
-      note: Page refuses fetching; rely on the search and CISA alert pages it returns.
+      note: Page refuses fetching. The search returns CISA's alerts feed (feedburner), which also carries CISA's other alerts and advisories; the separate advisories entry was merged into this one on 13 December 2026.
       fetch:
         - "cisa.gov/news-events/alerts/{YYYY}/{MM}/"
         - "feeds.feedburner.com/cisa"
-    - name: CISA cybersecurity advisories
-      url: https://www.cisa.gov/news-events/cybersecurity-advisories
-      kind: authority
-      search: 'site:cisa.gov cybersecurity advisory {Month} {YYYY}'
-      fetch:
-        - "cisa.gov/news-events/cybersecurity-advisories"
-        - "cisa.gov/news-events/alerts/{YYYY}/{MM}/"
     - name: NCSC-NL beveiligingsadviezen
       url: https://advisories.ncsc.nl/advisories
       kind: authority
-      search: 'site:advisories.ncsc.nl NCSC-{YYYY}'
+      search: 'site:advisories.ncsc.nl advisories {Month} {YYYY}'
+      note: NCSC's own listing has not been reachable. defconlevel.com mirrors NCSC advisories by date (third-party mirror, accepted 13 December 2026); confirm each advisory on advisories.ncsc.nl or the vendor's page before publishing.
       fetch:
         - "advisories.ncsc.nl/advisories"
         - "advisories.ncsc.nl/rss/advisories"
+        - "defconlevel.com/alert/{YYYY}-{MM}-"
         - "advisories.ncsc.nl/{YYYY}/"
     - name: NCSC-NL nieuws
       url: https://www.ncsc.nl/actueel/nieuws
       kind: authority
       search: 'site:ncsc.nl actueel nieuws'
+      note: The www.ncsc.nl/actueel lists do not render; try the RSS feed first.
       fetch:
-        - "www.ncsc.nl/actueel"
         - "feeds.ncsc.nl/nieuws.rss"
+        - "www.ncsc.nl/actueel"
     - name: CERT-EU security advisories
       url: https://cert.europa.eu/publications/security-advisories
       kind: authority
@@ -67,13 +63,6 @@ cyber:
       search: 'site:kb.cert.org vuls bypublished'
       fetch:
         - "kb.cert.org/vuls/bypublished/desc/"
-    - name: Microsoft Security Response Center blog
-      url: https://msrc.microsoft.com/blog/
-      kind: vendor
-      search: 'site:msrc.microsoft.com blog {Month} {YYYY}'
-      note: Fetches have returned old stored copies; check the copy's date.
-      fetch:
-        - "msrc.microsoft.com/blog/"
     - name: Cisco security advisories
       url: https://sec.cloudapps.cisco.com/security/center/publicationListing.x
       kind: vendor
@@ -114,19 +103,6 @@ cyber:
       search: 'site:cloud.google.com threat intelligence blog {Month} {YYYY}'
       fetch:
         - "cloud.google.com/blog/topics/threat-intelligence"
-    - name: Security.nl
-      url: https://www.security.nl/
-      kind: news
-      search: 'site:security.nl beveiligingslek OR datalek'
-      fetch:
-        - "www.security.nl/"
-    - name: BleepingComputer
-      url: https://www.bleepingcomputer.com/
-      kind: news
-      search: 'site:bleepingcomputer.com news security {Month} {YYYY}'
-      fetch:
-        - "www.bleepingcomputer.com/news/security/"
-        - "www.bleepingcomputer.com/"
     - name: The Record
       url: https://therecord.media/
       kind: news
@@ -277,13 +253,6 @@ watch:
       fetch:
         - "www.nvidia.com/en-us/security/"
         - "nvidia.custhelp.com/app/answers/detail/"
-    - name: Microsoft Security Response Center blog
-      url: https://msrc.microsoft.com/blog/
-      kind: vendor
-      search: 'site:msrc.microsoft.com blog {Month} {YYYY}'
-      note: Fetches have returned old stored copies; check the copy's date.
-      fetch:
-        - "msrc.microsoft.com/blog/"
   weekly:
     - name: OWASP GenAI Security Project
       url: https://genai.owasp.org/

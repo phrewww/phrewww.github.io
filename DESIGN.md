@@ -150,7 +150,10 @@ Judge what defenders face on the day of the issue, from the verified sources.
   `policy`: regulation, guidance, defensive releases. Exploit attempts seen
   only on honeypots or decoys do not make a flaw `exploited`; it stays
   `confirmed` until a vendor, a CERT, CISA KEV or an incident report naming
-  victims or counts confirms exploitation (added 11 December 2026).
+  victims or counts confirms exploitation (added 11 December 2026). A
+  malicious package release or malware campaign published by an attacker is
+  `exploited` without named victims; its exposure follows the reach of the
+  poisoned component or campaign (added 13 December 2026).
 - **Exposure.** `wide`: broadly deployed across sectors and usually
   internet-facing or processing untrusted input: Exchange, IIS/ASP.NET, mail
   gateways, VPNs, firewalls and other edge devices, browsers, Windows and
@@ -178,7 +181,11 @@ Rules:
    `common`, with remedy `none` or `mitigation`, is re-listed in every later
    issue's `pressure:` block with `carried: true` and `ref`/`at` pointing at
    the latest write-up, until a fix is released, for at most 30 days after it
-   was first reported. The run checks its status each day and says so in the
+   was first reported. An item with no product fix to release (a campaign, an
+   incident, abuse of exposed systems, an unconfirmed secret rotation) is
+   carried until the authority or victim reports containment, or until 14 days
+   pass without a material new development, whichever comes first (added 13
+   December 2026). The run checks its status each day and says so in the
    audit log. Single-victim incidents are not carried.
 3. **Patch race.** When mass exploitation (hundreds of systems, or
    indiscriminate scanning and exploitation) starts before a fix or within

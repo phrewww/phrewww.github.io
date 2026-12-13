@@ -68,7 +68,7 @@ rules:
   - name: One item per flaw
     text: "A story that covers several flaws or incidents is scored as one item per flaw, so a fixed issue cannot hide an unfixed one."
   - name: Open items stay at full weight
-    text: "An item that is exploited, affects common or widely used systems, and has no fix (remedy none or mitigation) is re-listed every day at full weight until a fix is released, for at most 30 days. Only then does it start to fade."
+    text: "An item that is exploited, affects common or widely used systems, and has no fix (remedy none or mitigation) is re-listed every day at full weight until a fix is released, for at most 30 days. An item with no product fix to release (a campaign, an incident, an unconfirmed secret rotation) is re-listed until containment is reported or for 14 days without a new development, whichever comes first (added 13 December 2026). Only then does it start to fade."
   - name: Patch race
     text: "When mass exploitation starts before a fix or within 48 hours of it, the remedy counts as mitigation, not patch, for seven days after the fix is released: most organisations cannot patch faster than attackers here."
   - name: AI watch scope
@@ -79,6 +79,9 @@ rules:
 
   - name: Honeypot attempts
     text: "Exploit attempts seen only on honeypots or decoys do not make a flaw exploited. It stays confirmed until a vendor, a CERT, CISA KEV or an incident report naming victims or counts confirms exploitation (added 11 December 2026)."
+
+  - name: Malicious releases
+    text: "A malicious package release or malware campaign published by an attacker counts as exploited without named victims; its exposure follows the reach of the poisoned component or campaign (added 13 December 2026)."
 
   - name: Partial fixes
     text: "A flaw fixed on some supported branches but not on others counts as mitigation, not patch, until every affected supported branch has a fixed release (added 11 December 2026)."
