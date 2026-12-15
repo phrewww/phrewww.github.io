@@ -55,8 +55,11 @@ layout: base
 
 {%- comment -%} Evidence and Analysis paragraphs. {%- endcomment -%}
 {%- capture ev_open -%}<p class="evidence"><span class="tag tag--evidence"><span class="tag-mark tag-mark--evidence" aria-hidden="true"></span>Evidence<span class="vh">: </span></span>{%- endcapture -%}
+{%- capture do_open -%}<p class="item-do"><span class="item-do-label">Do<span class="vh">:</span></span>{%- endcapture -%}
+{%- assign do_open = do_open | append: ' ' -%}
 {%- capture an_open -%}<p class="analysis"><span class="tag tag--analysis"><span class="tag-mark tag-mark--analysis" aria-hidden="true"></span>Analysis<span class="vh">: </span></span>{%- endcapture -%}
 {%- assign rest = rest
+    | replace: '<p>Do: ', do_open
     | replace: '<p>◆ Evidence: ', ev_open
     | replace: '<p>◇ Analysis: ', an_open
     | replace: '<p>◆', '<p class="evidence">◆'

@@ -707,6 +707,22 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
 .st--hot { border-color: currentColor; color: var(--text); font-weight: 680; }
 .st--cu { border-style: dashed; border-color: var(--text-muted); color: var(--text); }
 .st--quiet { border-style: dotted; }
+.item-do {
+  margin: 0 0 var(--space-5) !important;
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  font-weight: 600;
+  line-height: 1.45;
+}
+.item-do-label {
+  display: inline-block;
+  margin-right: var(--space-2);
+  padding: 0.05rem 0.45rem;
+  background: var(--text);
+  color: var(--surface);
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
 .correction {
   margin: 0 0 var(--space-5) !important;
   padding: var(--space-3) var(--space-4);

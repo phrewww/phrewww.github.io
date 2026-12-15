@@ -52,7 +52,7 @@
   {%- if f_open == '<p>' -%}{%- assign f_p1 = body | split: '</p>' | first -%}{%- assign f_c1 = f_p1 | remove_first: '<p>' | strip | slice: 0, 1 -%}
     {%- unless f_c1 == '◆' or f_c1 == '◇' -%}{%- assign f_p1 = f_p1 | append: '</p>' -%}{%- assign body = body | remove_first: f_p1 | strip -%}{%- endunless -%}
   {%- endif -%}
-  {%- assign body = body | replace: '<p>◆ Evidence: ', '<p><strong>Evidence:</strong> ' | replace: '<p>◇ Analysis: ', '<p><strong>Analysis:</strong> ' -%}
+  {%- assign body = body | replace: '<p>Do: ', '<p><strong>Do:</strong> ' | replace: '<p>◆ Evidence: ', '<p><strong>Evidence:</strong> ' | replace: '<p>◇ Analysis: ', '<p><strong>Analysis:</strong> ' -%}
   {%- comment -%} A status line after each heading. {%- endcomment -%}
   {%- assign f_chunks = body | split: '<h3' -%}
   {%- capture body -%}

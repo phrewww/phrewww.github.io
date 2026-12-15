@@ -41,12 +41,18 @@ watch_entry: true
 
 ### <item title> (<YYYY-MM-DD>)
 
+Do: <one sentence, ≤25 words: the check or decision for a security leader>
+
 ◆ Evidence: <paragraph, ≤130 words, ends with Markdown links to sources>
 
 ◇ Analysis: <paragraph, ≤130 words>
 
 ### <next item> ...
 ```
+
+The `Do:` line was added on 16 December 2026; earlier items have none and
+open their Evidence with a "Status: …" sentence instead, which the status line
+under each heading now replaces.
 
 For the cyber brief, `title` starts with `Cyber security brief — ` and the
 flag is `cyber_entry: true` instead of `watch_entry: true`.
@@ -66,13 +72,22 @@ On a quiet day the body is only the H1 and the headline paragraph.
 7. **Item headings are `###`** and end with a space and the item date in
    parentheses: `### Title (YYYY-MM-DD)`. Parentheses earlier in the title are
    fine.
-8. **Evidence paragraphs start with `◆ Evidence: `** (U+25C6, space, the word,
-   colon, space). **Analysis paragraphs start with `◇ Analysis: `** (U+25C7).
-   One paragraph each, in that order, per item.
+8. **Each item opens with a `Do: ` paragraph** (the word, colon, space), one
+   sentence of at most 25 words. **Evidence paragraphs start with
+   `◆ Evidence: `** (U+25C6, space, the word, colon, space). **Analysis
+   paragraphs start with `◇ Analysis: `** (U+25C7). One paragraph each, in
+   that order, per item.
 9. Do not use `◆` anywhere else in the file: the item count is the number of
    `◆` characters.
-10. Sources are Markdown links at the end of the Evidence paragraph.
+10. Sources are Markdown links at the end of the Evidence paragraph. At least
+    one is a primary source (authority, vendor or named research team);
+    otherwise the Evidence says "Secondary sources only." Link text names what
+    it links to; "CVE-…" as link text only for the CVE record itself.
 11. No raw HTML, no images, no extra front-matter keys are needed.
+13. Reader text never describes the run's own process (what was or was not
+    fetched, how an item was found, how the site scores it); that belongs in
+    the audit log. A claim that the other publication covered a story must
+    match a published heading in that publication's day file.
 12. The site says no person writes or reviews an issue. Keep generated text
     consistent with that: no bylines and no claims of human review.
 
@@ -85,6 +100,7 @@ On a quiet day the body is only the H1 and the headline paragraph.
 | `# YYYY-MM-DD` | `watch.html` splits the rendered HTML on the first `</h1>` | Dateline: the giant date, as the page's `h1` |
 | First paragraph | `watch.html` takes the first `<p>` after the H1 (unless it starts with ◆/◇) | Standfirst. Falls back to `headline` if missing |
 | `### Title (YYYY-MM-DD)` | `watch.html` splits on `<h3`, reads kramdown's `id`, and moves a trailing `(20YY-MM-DD)` into a rail label | Item heading, rendered as `h2.item-title` (outline h1 > h2) with "Reported 5 Dec 2026" in the rail, and an entry in the "In this issue" list linking to `#<id>` |
+| `<p>Do: ` | Liquid `replace` | `p.item-do`: the action line, with a "Do" label, between the status line and Evidence |
 | `<p>◆ Evidence: ` | Liquid `replace` | `p.evidence` with a rail tag |
 | `<p>◇ Analysis: ` | Liquid `replace` | `p.analysis` with a rail tag |
 | Any other `<p>◆…` / `<p>◇…` | Liquid `replace` (fallback) | Same classes, original text kept |
