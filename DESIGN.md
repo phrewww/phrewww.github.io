@@ -180,7 +180,7 @@ Rules:
    flaw and an unfixed one share an item. A flaw fixed on some supported
    branches but not on others is scored `mitigation` until every affected
    supported branch has a fixed release (added 11 December 2026).
-2. **Open items stay at full weight.** An item that is `exploited`, `wide` or
+2. **Open items set a floor.** An item that is `exploited`, `wide` or
    `common`, with remedy `none` or `mitigation`, is re-listed in every later
    issue's `pressure:` block with `carried: true` and `ref`/`at` pointing at
    the latest write-up, until a fix is released, for at most 30 days after it
@@ -189,7 +189,11 @@ Rules:
    carried until the authority or victim reports containment, or until 14 days
    pass without a material new development, whichever comes first (added 13
    December 2026). The run checks its status each day and says so in the
-   audit log. Single-victim incidents are not carried.
+   audit log. Single-victim incidents are not carried. Since calibration v3
+   (15 December 2026) carried entries do not add to the day score: the
+   highest carried item, banded, sets a floor under the level of at most
+   `open_floor_max` (4, Gale). Writers carry items exactly as before; only
+   the site's arithmetic changed.
 3. **Patch race.** When mass exploitation (hundreds of systems, or
    indiscriminate scanning and exploitation) starts before a fix or within
    48 hours of it, score remedy `mitigation`, not `patch`, for seven days
@@ -378,7 +382,7 @@ Width tokens: `--wdth-condensed` 68 %, `--wdth-semi` 84 %, `--wdth-normal`
 | `--text-lg` | 22px | Summaries, intro |
 | `--text-xl` | 24–30px fluid | Standfirst, latest headline |
 | `--text-2xl` | 30–44px fluid | Front names |
-| `--text-display` | 44–100px fluid | Landing statement, cover title |
+| `--text-display` | 44–100px fluid | Method-page titles (the landing statement uses `--text-2xl` since 15 December 2026) |
 | `--text-dateline` | 52–96px fluid | Digest dateline (capped at 6rem) |
 
 Sentence case throughout. No all-caps labels. Numerals in dates are tabular.
@@ -420,7 +424,7 @@ animation. `prefers-reduced-motion: reduce` removes transitions.
 | **Action** | `.action`, `.action--primary` | Standalone underlined text link with a 44px hit area. |
 | **Key** | `_includes/key.html` | Explains Evidence and Analysis. Landing page. |
 | **Provenance line** | `index.html`, `.provenance` | One muted line under the key: compiled before the first coffee by an unattended AI run, from public sources (no vendor or model name, by choice), a link to the method page (which also points to the audit logs) and the build date. One line on wide screens. |
-| **Pressure gauge** | `_includes/pressure-gauge.html` | On each landing front (h3) and each section cover (`place="cover"`, h2). A plain `div`, not a region. Heading "Pressure on defenders" and scope line; a meter of five equal segments (1.75rem × 0.5rem, 3px gap) filled up to the level, outlines at 70% ink, "Calm" and "Storm" under the ends; level name (`--text-lg`, 700) and "Level N of 5"; the level summary (on every viewport since 15 December 2026); "Main driver:" linked to the item's heading, with "(8 Dec, fading)" when older than the latest issue, "(still open; last write-up 10 Dec)" when the driver is a carried open item, or "today's lead story" when it is the first item of the latest issue; one direction line; a strip of the last 14 calendar days (8px columns, 2px gap, 6px per level, ghost track at 18%, a 2px tick under the latest day, empty slot for a day without a scored issue) with a micro-caption; a 44px link to the publication's section of `/pressure/` (`#ms-watch`, `#ms-cyber`) and "Calibration v2, provisional". One date format on the card: `8 Dec`. On the landing page the fronts' subgrid spans the gauge's six rows so both cards line up. |
+| **Pressure gauge** | `_includes/pressure-gauge.html` | On each landing front (h3) and each section cover (`place="cover"`, h2). A plain `div`, not a region. Heading "Pressure on defenders" and scope line; a meter of five equal segments (1.75rem × 0.5rem, 3px gap) filled up to the level, outlines at 70% ink, "Calm" and "Storm" under the ends; level name (`--text-lg`, 700) and "Level N of 5"; the level summary (on every viewport since 15 December 2026); "Main driver:" linked to the item's heading, with "(8 Dec, fading)" when older than the latest issue, "(still open; last write-up 10 Dec)" when the driver is a carried open item, or "today's lead story" when it is the first item of the latest issue; one direction line; a strip of the last 7 calendar days, the same window as the level (14px columns, 3px gap, 6px per level, ghost track at 18%, a 2px tick under the latest day, empty slot for a day without a scored issue) with a micro-caption; a 44px link to the publication's section of `/pressure/` (`#ms-watch`, `#ms-cyber`) and "Calibration v3, provisional"; when open items exist, a line with their number, whether they hold the level and the level from new items alone, linking to the latest issue's "Still open". One date format on the card: `8 Dec`. On the landing page the fronts' subgrid spans the gauge's six rows so both cards line up. |
 | **Pressure method page** | `pressure/index.html`, `.pm-*` | Lede; scale table (level with meter glyph, name, pressure from, meaning); the formula in plain language; a worked example computed from live data; weights; per publication a step chart (inline SVG by Liquid, last 28 calendar days at most, HTML labels, 2px line in `--series-accent`, 10px dot on the latest day, `role="img"` with a summary) above the day table and per-day input tables in `<details>`. Every table has a caption and sits in a focusable, labelled `.pm-scroll` wrapper; numbers are right-aligned with two decimals. Below 32rem the scale, day and item tables become stacked cards (`.pm-stack`; explicit table roles keep the semantics). |
 | **Day list** | `_includes/day-list.html` | Newest first, grouped by month. Rail: date and weekday. Column: headline and item count. The newest day is set larger. Empty state when the series has no files. |
 | **Digest** | `_layouts/watch.html` | Dateline (h1), weekday, date and count (rail), standfirst, contents, items, day navigation. |
@@ -538,3 +542,29 @@ All of it is template work; the writer contract is unchanged.
   rounded, for display, so 0.1757 shows as 0.17 next to a band that starts
   at 0.18.
 - `404.html`, `og:description`, 320 px reflow fixes on `/feeds/` and the chart.
+
+## Security, corrections and calibration v3 (added 15 December 2026)
+
+- **Content Security Policy.** Every page carries a CSP `<meta>` in
+  `_includes/head.html`: no scripts, frames, forms, objects or third-party
+  loads; styles, fonts and images from the site only. There are no inline
+  styles: the gauge strip and the method chart use classes (`lv-N`,
+  `days-N`, `dx-N`, `dy-N`). `frame-ancestors` cannot be set from a meta tag
+  and GitHub Pages sends no CSP header. Behind it, `_layouts/watch.html` and
+  `_includes/atom.xml` show tags a day file must never contain (`<script`,
+  `<iframe`, `<object`, `<embed`, `<form`, `<style`, `<link`, `<meta`,
+  `<base`, `<svg`, `<img`) as text. Day files must contain no raw HTML; the
+  daily runs check this before publishing and housekeeping reports any.
+- **Correction notes.** A day file may carry an optional `corrections:` list
+  in its front matter (`at`, `date`, `text`), added by maintenance, never by
+  the daily runs, which keep it unchanged on same-day reruns. The item's text
+  stays as published; the note appears under the item's status line (or
+  under the standfirst without `at`), "Corrected" appears in the contents,
+  and the feed carries the note. Template: `_includes/correction-notes.html`.
+- **Calibration v3.** Open items are a floor of at most Gale, not part of the
+  day score (rule 2 above; `_includes/pressure-calc.html`). The method page
+  shows the open items and floor per day; earlier days are recomputed.
+- **One window.** The level, the gauge strip and the method-page chart all
+  cover the last 7 days.
+- **Landing.** The statement is set at `--text-2xl` with less padding, so the
+  two fronts reach the first screen.

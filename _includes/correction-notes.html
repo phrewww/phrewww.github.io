@@ -1,0 +1,19 @@
+{%- comment -%}
+  Correction notes from a day file's optional `corrections:` front matter.
+  Usage: {% include correction-notes.html pg=page k=3 %}   notes for heading 3
+         {% include correction-notes.html pg=page k=0 %}   notes for the whole issue (no `at`)
+         add mode="feed" for plain markup.
+  Each note: `at` (heading number, optional), `date` (YYYY-MM-DD), `text`.
+  The issue's own text is never changed; the note says what was wrong.
+  Sets cn_html ("" when there are none).
+{%- endcomment -%}
+{%- assign cn_html = "" -%}
+{%- for cn in include.pg.corrections -%}
+  {%- assign cn_k = cn.at | default: 0 -%}
+  {%- if cn_k != include.k -%}{%- continue -%}{%- endif -%}
+  {%- if include.mode == "feed" -%}
+    {%- capture cn_html -%}{{ cn_html }}<p><strong>Correction, {{ cn.date | date: "%-d %B %Y" }}:</strong> {{ cn.text | escape }}</p>{%- endcapture -%}
+  {%- else -%}
+    {%- capture cn_html -%}{{ cn_html }}<p class="correction"><strong class="correction-label">Correction, <time datetime="{{ cn.date }}">{{ cn.date | date: "%-d %b %Y" }}</time>:</strong> {{ cn.text | escape }}</p>{%- endcapture -%}
+  {%- endif -%}
+{%- endfor -%}

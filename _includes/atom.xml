@@ -45,6 +45,7 @@
   {%- for id in ids -%}{%- assign s = site.data.sections[id] -%}{%- if p[s.key] -%}{%- assign pub = s -%}{%- assign pub_id = id -%}{%- endif -%}{%- endfor -%}
   {%- assign body = p.content -%}
   {%- unless body contains '<h3 id="' or body contains '<p>' -%}{%- assign body = p.content | markdownify -%}{%- endunless -%}
+  {%- assign body = body | replace: '<script', '&lt;script' | replace: '<SCRIPT', '&lt;SCRIPT' | replace: '<iframe', '&lt;iframe' | replace: '<object', '&lt;object' | replace: '<embed', '&lt;embed' | replace: '<form', '&lt;form' | replace: '<style', '&lt;style' | replace: '<link', '&lt;link' | replace: '<meta', '&lt;meta' | replace: '<base', '&lt;base' | replace: '<svg', '&lt;svg' | replace: '<img', '&lt;img' -%}
   {%- comment -%} Drop the dateline and the headline paragraph. {%- endcomment -%}
   {%- if body contains '</h1>' -%}{%- assign f_h1 = body | split: '</h1>' | first | append: '</h1>' -%}{%- assign body = body | remove_first: f_h1 | strip -%}{%- endif -%}
   {%- assign f_open = body | slice: 0, 3 -%}
@@ -59,7 +60,8 @@
     {%- if forloop.first -%}{{ f_ch }}{%- continue -%}{%- endif -%}
     {%- if f_ch contains 'Catch-up:' -%}{%- assign f_cu = true -%}{%- else -%}{%- assign f_cu = false -%}{%- endif -%}
     {%- include item-status.html pg=p k=forloop.index0 cu=f_cu -%}
-    {%- if st_text != "" -%}{%- capture f_st -%}</h3><p><em>Status: {{ st_text }}.</em></p>{%- endcapture -%}{%- else -%}{%- assign f_st = '</h3>' -%}{%- endif -%}
+    {%- include correction-notes.html pg=p k=forloop.index0 mode="feed" -%}
+    {%- if st_text != "" -%}{%- capture f_st -%}</h3><p><em>Status: {{ st_text }}.</em></p>{{ cn_html }}{%- endcapture -%}{%- else -%}{%- capture f_st -%}</h3>{{ cn_html }}{%- endcapture -%}{%- endif -%}
 <h3{{ f_ch | replace_first: '</h3>', f_st }}
   {%- endfor -%}
   {%- endcapture -%}
@@ -67,7 +69,8 @@
   {%- assign f_key = pub_id | append: ":" | append: p.day | append: ":" -%}
   {%- assign f_lv = f_levels | split: f_key | last | split: ";" | first -%}
   {%- capture f_head -%}{% if f_levels contains f_key %}{% assign f_li = f_lv | plus: 0 | minus: 1 %}<p>Pressure that day: <strong>{{ site.data.pressure.levels[f_li].name }}</strong>, level {{ f_lv }} of 5 (<a href="{{ site.url }}/pressure/#ms-{{ pub_id }}">what this means</a>). Compiled by an AI model from public sources, without human review.</p>{% endif %}{%- endcapture -%}
-  {%- assign body = f_head | append: body | append: so_html -%}
+  {%- include correction-notes.html pg=p k=0 mode="feed" -%}
+  {%- assign body = f_head | append: cn_html | append: body | append: so_html -%}
   {%- if p.day == f_today -%}{%- assign f_upd = site.time | date_to_xmlschema -%}{%- else -%}{%- assign f_upd = p.day | append: "T07:00:00Z" -%}{%- endif %}
   <entry>
     <title>{% if ids.size > 1 %}{{ pub.name | xml_escape }}, {% endif %}{{ p.day | date: "%-d %B %Y" }}: {{ p.headline | xml_escape }}</title>

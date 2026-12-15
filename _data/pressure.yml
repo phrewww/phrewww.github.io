@@ -8,9 +8,18 @@
 # rule, AI watch scope, and corrected inputs for 6 to 10 December (see
 # `corrections` below). Weights and bands are unchanged and will be
 # recalibrated once a few weeks of scored days exist.
+# Version 3, 15 December 2026: open items no longer add to the day score.
+# They set a floor under the level instead, at most `open_floor_max` (Gale),
+# so Storm means new exploitation this week and a long-running unfixed item
+# cannot hold the top level for a month. Weights, bands and decay unchanged;
+# earlier days are recomputed under version 3.
 
-version: 2
-since: "2026-12-10"
+version: 3
+since: "2026-12-15"
+
+# The highest level that carried open items can hold the index at by
+# themselves (4 = Gale). New items can still raise it to Storm.
+open_floor_max: 4
 
 # Level 1 is the quietest, 5 the most severe. Names follow a wind scale.
 levels:
@@ -25,10 +34,10 @@ levels:
     summary: "Serious issues in common systems. Check your exposure this week."
   - level: 4
     name: Gale
-    summary: "Exploitation of widely used systems. If you run them, check exposure within days."
+    summary: "Exploitation of widely used systems, new this week or still without a full fix. If you run them, check exposure within days."
   - level: 5
     name: Storm
-    summary: "Exploitation of widely used systems with no full fix. If you run them, check exposure today."
+    summary: "New exploitation of widely used systems with no full fix. If you run them, check exposure today."
 
 # Item score = maturity × exposure × remedy × severity (0 to 1).
 weights:
@@ -67,8 +76,8 @@ weights:
 rules:
   - name: One item per flaw
     text: "A story that covers several flaws or incidents is scored as one item per flaw, so a fixed issue cannot hide an unfixed one."
-  - name: Open items stay at full weight
-    text: "An item that is exploited, affects common or widely used systems, and has no fix (remedy none or mitigation) is re-listed every day at full weight until a fix is released, for at most 30 days. An item with no product fix to release (a campaign, an incident, an unconfirmed secret rotation) is re-listed until containment is reported or for 14 days without a new development, whichever comes first (added 13 December 2026). Only then does it start to fade."
+  - name: Open items set a floor
+    text: "An item that is exploited, affects common or widely used systems, and has no fix (remedy none or mitigation) is re-listed every day at full weight until a fix is released, for at most 30 days. An item with no product fix to release (a campaign, an incident, an unconfirmed secret rotation) is re-listed until containment is reported or for 14 days without a new development, whichever comes first (added 13 December 2026). Re-listed items do not add to the day score: the highest of them sets a floor under the level, at most Gale (version 3, 15 December 2026)."
   - name: Patch race
     text: "When mass exploitation starts before a fix or within 48 hours of it, the remedy counts as mitigation, not patch, for seven days after the fix is released: most organisations cannot patch faster than attackers here."
   - name: AI watch scope

@@ -5,7 +5,7 @@
     {% include pressure-gauge.html id="watch" place="cover" %} section index cover (h2)
   Shows: a five-segment meter filled up to the level, the level name, the
   item that drives it (linked to its heading on the day page), the direction,
-  the last 14 calendar days and a link to its section of /pressure/. Everything is drawn
+  the last 7 calendar days and a link to its section of /pressure/. Everything is drawn
   with currentColor, so it follows the band colours and dark mode.
   The one date format on the card is "%-d %b" (8 Dec).
 {%- endcomment -%}
@@ -40,15 +40,21 @@
   <p class="gauge-driver">Main driver: <a href="{{ ia_href }}">{{ p_driver | escape }}</a> <span class="gauge-day nw">({{ p_driver_day | date: "%-d %b" }}{% if p_driver_day < g_latest.day %}, fading{% endif %})</span></p>
   {%- endif %}
   {%- endif %}
+  {%- comment -%} Always present (empty without open items), so both landing fronts keep the same rows. {%- endcomment -%}
+  {%- if p_open_n > 0 %}
+  <p class="gauge-open">{{ p_open_n }} open item{% if p_open_n != 1 %}s{% endif %} without a full fix{% if p_held %} hold{% if p_open_n == 1 %}s{% endif %} the level at {{ p_name }}{% assign nl = p_new_level | minus: 1 %}; this week's new items alone: {{ site.data.pressure.levels[nl].name }}{% endif %}. <a href="{{ g_latest.url }}#still-open-title">See {% if p_open_n == 1 %}it{% else %}them{% endif %}</a></p>
+  {%- else %}
+  <p class="gauge-open"></p>
+  {%- endif %}
   <p class="gauge-dir">{{ p_dir_text }}</p>
-  {%- comment -%} The last 14 calendar days, ending on the latest scored day. {%- endcomment -%}
+  {%- comment -%} The last 7 calendar days, ending on the latest scored day: the same window as the level. {%- endcomment -%}
   {%- assign g_rows = p_rows | split: "~" -%}
   {%- assign g_issue_days = site.pages | where: g_sec.key, true | map: "day" | join: "," -%}
-  {%- assign g_first = p_asof_dn | minus: 13 %}
+  {%- assign g_first = p_asof_dn | minus: 6 %}
   <div class="gauge-foot">
     <div class="gauge-trend">
-      <ol class="gauge-history" aria-label="Level by day, last 14 days">
-        {%- for k in (0..13) %}
+      <ol class="gauge-history" aria-label="Level by day, last 7 days">
+        {%- for k in (0..6) %}
         {%- assign g_dn = g_first | plus: k -%}
         {%- assign g_ts = g_dn | times: 86400 | plus: 43200 -%}
         {%- assign g_iso = g_ts | date: "%Y-%m-%d" -%}
@@ -61,10 +67,10 @@
         {%- else -%}
           {%- capture g_say -%}{{ g_ts | date: "%-d %b" }}: no issue{%- endcapture -%}
         {%- endif %}
-        <li{% if forloop.last %} class="is-latest"{% endif %} style="--lv: {{ g_lv }}"><span class="vh">{{ g_say }}</span></li>
+        <li class="lv-{{ g_lv }}{% if forloop.last %} is-latest{% endif %}"><span class="vh">{{ g_say }}</span></li>
         {%- endfor %}
       </ol>
-      <p class="gauge-dates" aria-hidden="true"><span>{{ g_first | times: 86400 | plus: 43200 | date: "%-d %b" }}</span><span class="gauge-cap">Last 14 days</span><span>{{ p_asof_dn | times: 86400 | plus: 43200 | date: "%-d %b" }}</span></p>
+      <p class="gauge-dates" aria-hidden="true"><span>{{ g_first | times: 86400 | plus: 43200 | date: "%-d %b" }}</span><span class="gauge-cap">Last 7 days</span><span>{{ p_asof_dn | times: 86400 | plus: 43200 | date: "%-d %b" }}</span></p>
     </div>
     <p class="gauge-more">
       <a class="gauge-method" href="/pressure/#ms-{{ include.id }}">What this means and how it's calculated</a>

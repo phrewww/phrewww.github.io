@@ -164,14 +164,14 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
   grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
   align-items: end;
   gap: var(--space-6) clamp(2rem, 5vw, 5rem);
-  padding-block: clamp(2.5rem, 1rem + 7vw, 7rem) clamp(2.5rem, 1.5rem + 4vw, 4.5rem);
+  padding-block: clamp(1.5rem, 1rem + 2vw, 3rem) clamp(1.5rem, 1rem + 1.5vw, 2.5rem);
 }
 .statement {
-  font-size: var(--text-display);
+  font-size: var(--text-2xl);
   font-weight: 780;
   font-stretch: var(--wdth-condensed);
-  line-height: 0.93;
-  letter-spacing: -0.022em;
+  line-height: 1;
+  letter-spacing: -0.015em;
   text-wrap: balance;
 }
 .intro-text {
@@ -297,6 +297,9 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
 
 .gauge-summary, .gauge-driver { max-width: 30rem; margin-top: var(--space-2); }
 .gauge-summary + .gauge-driver { margin-top: var(--space-1); }
+.gauge-open { max-width: 30rem; margin-top: var(--space-1); font-size: var(--text-sm); line-height: 1.4; }
+.gauge-open a { color: inherit; }
+.gauge-open:empty { margin: 0; }
 .gauge-driver a { text-underline-offset: 0.16em; }
 .gauge-day { color: var(--band-muted); }
 .gauge-dir { max-width: 30rem; margin-top: var(--space-1); font-size: var(--text-xs); color: var(--band-muted); }
@@ -308,19 +311,19 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
   gap: var(--space-2) var(--space-5);
   margin-top: var(--space-2);
 }
-/* 14 columns of 8px with 2px gaps; 6px per level, so level 5 fills the 30px track. */
-.gauge-trend { flex: none; width: calc(14 * 8px + 13 * 2px); }
+/* 7 columns of 14px with 3px gaps; 6px per level, so level 5 fills the 30px track. */
+.gauge-trend { flex: none; width: calc(7 * 14px + 6 * 3px); }
 
 .gauge-history {
   display: flex;
-  gap: 2px;
+  gap: 3px;
   margin: 0;
   padding: 0 0 4px;
   list-style: none;
 }
 .gauge-history li {
   position: relative;
-  width: 8px;
+  width: 14px;
   height: 30px;
   background: color-mix(in srgb, currentColor 18%, transparent);
 }
@@ -328,9 +331,15 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
   content: "";
   position: absolute;
   inset: auto 0 0;
-  height: calc(var(--lv) * 6px);
+  height: 0;
   background: currentColor;
 }
+/* Level classes instead of inline styles, so the CSP needs no 'unsafe-inline'. */
+.gauge-history li.lv-1::before { height: 6px; }
+.gauge-history li.lv-2::before { height: 12px; }
+.gauge-history li.lv-3::before { height: 18px; }
+.gauge-history li.lv-4::before { height: 24px; }
+.gauge-history li.lv-5::before { height: 30px; }
 .gauge-history li.is-latest::after {
   content: "";
   position: absolute;
@@ -338,8 +347,8 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
   height: 2px;
   background: currentColor;
 }
-/* Micro-caption: first date, "Last 14 days", last date, in condensed type so
-   the three fit under the 138px strip; it wraps under text-spacing overrides. */
+/* Micro-caption: first date, "Last 7 days", last date, in condensed type so
+   the three fit under the 116px strip; it wraps under text-spacing overrides. */
 .gauge-dates {
   display: flex;
   flex-wrap: wrap;
@@ -698,6 +707,19 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
 .st--hot { border-color: currentColor; color: var(--text); font-weight: 680; }
 .st--cu { border-style: dashed; border-color: var(--text-muted); color: var(--text); }
 .st--quiet { border-style: dotted; }
+.correction {
+  margin: 0 0 var(--space-5) !important;
+  padding: var(--space-3) var(--space-4);
+  border-left: var(--rule-accent) solid var(--text);
+  background: color-mix(in srgb, var(--text) 5%, transparent);
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+.correction-label { font-weight: 700; }
+.digest-corrections { grid-column: 2; margin-top: var(--space-4); }
+.digest-corrections .correction { margin-bottom: var(--space-2) !important; }
+.toc-corrected { font-weight: 650; color: var(--text); }
 .item-back { margin: 0 !important; font-family: var(--font-sans); font-size: var(--text-sm); }
 .item-back a { display: inline-flex; align-items: center; min-height: var(--target); color: var(--text-muted); }
 
@@ -869,8 +891,8 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
   :root { --text-read: 1.125rem; }
   .intro {
     grid-template-columns: minmax(0, 1fr);
-    gap: var(--space-4);
-    padding-block: var(--space-6) var(--space-6);
+    gap: var(--space-3);
+    padding-block: var(--space-5) var(--space-5);
   }
   .intro-text { font-size: 1.125rem; line-height: 1.42; padding-bottom: 0; }
   .fronts { grid-template-columns: minmax(0, 1fr); }
@@ -914,7 +936,7 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
   .still-open { grid-template-columns: minmax(0, 1fr); margin-top: var(--space-5); }
   .still-open-title { padding-top: 0; }
   .still-open-note { padding-top: var(--space-1); }
-  .digest-stale, .digest-note { grid-column: 1; }
+  .digest-stale, .digest-note, .digest-corrections { grid-column: 1; }
   .digest-when .digest-level { display: flex; align-items: center; min-height: var(--target); margin-top: var(--space-1); }
   .digest-when .digest-level .pm-glyph { display: inline-flex; margin: 0 var(--space-2) 0 0; }
   .day-items { padding-left: 0; margin-top: calc(-1 * var(--space-2)); }
@@ -1023,6 +1045,27 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
    size; the SVG stretches to the plot and keeps 1px and 2px strokes. */
 .pm-chart { margin: var(--space-5) 0 0; max-width: 40rem; }
 .pm-chart-title { font-size: var(--text-sm); font-weight: 650; }
+/* Chart geometry as classes (at most 7 days), so the CSP needs no 'unsafe-inline'. */
+.days-1 { --days: 1; }
+.days-2 { --days: 2; }
+.days-3 { --days: 3; }
+.days-4 { --days: 4; }
+.days-5 { --days: 5; }
+.days-6 { --days: 6; }
+.days-7 { --days: 7; }
+.dx-0 { --x: 0; }
+.dx-1 { --x: 1; }
+.dx-2 { --x: 2; }
+.dx-3 { --x: 3; }
+.dx-4 { --x: 4; }
+.dx-5 { --x: 5; }
+.dx-6 { --x: 6; }
+.dy-0 { --y: 0; }
+.dy-1 { --y: 1; }
+.dy-2 { --y: 2; }
+.dy-3 { --y: 3; }
+.dy-4 { --y: 4; }
+
 .pm-chart-grid {
   display: grid;
   grid-template-columns: max-content minmax(0, 1fr);
@@ -1153,12 +1196,12 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
 }
 
 /* Fronts side by side: align name, summary, each row of the gauge and the
-   latest issue across both (2 + 6 + 1 rows). */
+   latest issue across both (2 + 7 + 1 rows). */
 @supports (grid-template-rows: subgrid) {
   @media (min-width: 52.0625rem) {
-    .fronts { grid-template-rows: repeat(9, auto); }
-    .front { display: grid; grid-row: span 9; grid-template-rows: subgrid; row-gap: 0; }
-    .front .gauge { display: grid; grid-row: span 6; grid-template-rows: subgrid; row-gap: 0; }
+    .fronts { grid-template-rows: repeat(10, auto); }
+    .front { display: grid; grid-row: span 10; grid-template-rows: subgrid; row-gap: 0; }
+    .front .gauge { display: grid; grid-row: span 7; grid-template-rows: subgrid; row-gap: 0; }
   }
 }
 

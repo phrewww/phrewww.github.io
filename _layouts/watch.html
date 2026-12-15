@@ -24,6 +24,8 @@ layout: base
 </div>
 {%- else -%}
 {%- assign raw = content | strip -%}
+{%- comment -%} Defence in depth behind the CSP: raw HTML that a day file should never contain is shown as text, not run. {%- endcomment -%}
+{%- assign raw = raw | replace: '<script', '&lt;script' | replace: '<SCRIPT', '&lt;SCRIPT' | replace: '<iframe', '&lt;iframe' | replace: '<object', '&lt;object' | replace: '<embed', '&lt;embed' | replace: '<form', '&lt;form' | replace: '<style', '&lt;style' | replace: '<link', '&lt;link' | replace: '<meta', '&lt;meta' | replace: '<base', '&lt;base' | replace: '<svg', '&lt;svg' | replace: '<img', '&lt;img' -%}
 
 {%- comment -%} Dateline: the bare date in the H1. {%- endcomment -%}
 {%- assign dateline = page.day -%}
@@ -76,6 +78,8 @@ layout: base
   {%- if h_attrs contains 'id="' -%}{%- assign h_id = h_attrs | split: 'id="' | last | split: '"' | first -%}{%- endif -%}
   {%- if chunk contains 'Catch-up:' -%}{%- assign h_cu = true -%}{%- else -%}{%- assign h_cu = false -%}{%- endif -%}
   {%- include item-status.html pg=page k=hk cu=h_cu -%}
+  {%- include correction-notes.html pg=page k=hk -%}{%- assign st_html = st_html | append: cn_html -%}
+  {%- if cn_html != '' -%}{%- capture toc_cn -%}<span class="toc-status toc-corrected">Corrected</span>{%- endcapture -%}{%- else -%}{%- assign toc_cn = '' -%}{%- endif -%}
   {%- capture h_num -%}<span class="item-num">Item {{ hk }} of {{ h_total }}</span>{%- endcapture -%}
   {%- assign bits = h_head | split: ' (' -%}
   {%- assign last_bit = bits | last -%}
@@ -96,9 +100,9 @@ layout: base
   {%- assign toc_text = h_title | remove_first: h_attrs | remove_first: '>' | strip_html | strip -%}
   {%- capture toc_st -%}{% if st_short != "" %}<span class="toc-status"><span class="vh">: </span>{{ st_short }}</span>{% endif %}{%- endcapture -%}
   {%- if h_id != '' -%}
-    {%- capture toc -%}{{ toc }}<li><a href="#{{ h_id }}"><span class="toc-text">{{ toc_text }}</span>{{ toc_st }}</a></li>{%- endcapture -%}
+    {%- capture toc -%}{{ toc }}<li><a href="#{{ h_id }}"><span class="toc-text">{{ toc_text }}</span>{{ toc_st }}{{ toc_cn }}</a></li>{%- endcapture -%}
   {%- else -%}
-    {%- capture toc -%}{{ toc }}<li><span class="toc-text">{{ toc_text }}</span>{{ toc_st }}</li>{%- endcapture -%}
+    {%- capture toc -%}{{ toc }}<li><span class="toc-text">{{ toc_text }}</span>{{ toc_st }}{{ toc_cn }}</li>{%- endcapture -%}
   {%- endif -%}
 {%- endfor -%}
 {%- endcapture -%}
@@ -136,6 +140,10 @@ layout: base
     {%- endif %}
     {%- if latest_day and latest_day.url != page.url %}
     <p class="digest-stale">This is an older issue: facts may have changed. Latest: <a href="{{ latest_day.url }}">{{ latest_day.day | date: "%A %-d %B" }}</a>.</p>
+    {%- endif %}
+    {%- include correction-notes.html pg=page k=0 -%}
+    {%- if cn_html != "" %}
+    <div class="digest-corrections">{{ cn_html }}</div>
     {%- endif %}
     <p class="digest-note">Written by an AI model from public sources and published without human review. <a href="/about/">About this site</a></p>
     {%- if toc != '' %}
