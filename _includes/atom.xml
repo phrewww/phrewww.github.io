@@ -58,11 +58,13 @@
   {%- capture body -%}
   {%- for f_ch in f_chunks -%}
     {%- if forloop.first -%}{{ f_ch }}{%- continue -%}{%- endif -%}
-    {%- if f_ch contains 'Catch-up:' -%}{%- assign f_cu = true -%}{%- else -%}{%- assign f_cu = false -%}{%- endif -%}
+    {%- include evidence-lead.html html=f_ch marker='<p><strong>Evidence:</strong> ' -%}
+    {%- assign f_ck = el_html -%}{%- assign f_cu = el_cu -%}
+    {%- if f_cu == '' and f_ck contains 'Catch-up:' -%}{%- assign f_cu = 'Catch-up' -%}{%- endif -%}
     {%- include item-status.html pg=p k=forloop.index0 cu=f_cu -%}
     {%- include correction-notes.html pg=p k=forloop.index0 mode="feed" -%}
     {%- if st_text != "" -%}{%- capture f_st -%}</h3><p><em>Status: {{ st_text }}.</em></p>{{ cn_html }}{%- endcapture -%}{%- else -%}{%- capture f_st -%}</h3>{{ cn_html }}{%- endcapture -%}{%- endif -%}
-<h3{{ f_ch | replace_first: '</h3>', f_st }}
+<h3{{ f_ck | replace_first: '</h3>', f_st }}
   {%- endfor -%}
   {%- endcapture -%}
   {%- include still-open.html pg=p mode="feed" -%}

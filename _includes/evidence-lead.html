@@ -1,0 +1,38 @@
+{%- comment -%}
+  Takes the leading marker sentences out of an item's Evidence paragraph,
+  because the status line under the heading already shows them:
+    "Status: <standard wording>."   items written before 16 December 2026;
+                                    only wordings the status line says in
+                                    full are taken out ("CVEs assigned …; not
+                                    acknowledged by the vendor" stays, since
+                                    the status line cannot say it)
+    "Catch-up: <sentence>."         becomes the catch-up marker's text
+  The day file is not changed; this is display only.
+  Usage: {% include evidence-lead.html html=chunk marker=ev_marker %}
+    marker  the text that ends the Evidence label in `html`
+  Sets el_html (the chunk without those sentences) and el_cu ("" or the
+  marker text: "Catch-up", "Catch-up from the AI watch",
+  "Catch-up from the cyber brief").
+{%- endcomment -%}
+{%- assign el_html = include.html -%}{%- assign el_cu = "" -%}
+{%- if el_html contains include.marker -%}
+  {%- assign el_head = el_html | split: include.marker | first -%}
+  {%- assign el_rest = el_html | remove_first: el_head | remove_first: include.marker -%}
+  {%- assign el_open = el_rest | slice: 0, 8 -%}
+  {%- if el_open == "Status: " -%}
+    {%- assign el_sent = el_rest | split: ". " | first -%}
+    {%- assign el_val = el_sent | remove_first: "Status: " | downcase | strip -%}
+    {%- if el_val == "exploited in the wild" or el_val == "vendor-confirmed, no known exploitation" or el_val == "claimed, not confirmed" or el_val == "research proof of concept" or el_val == "policy" or el_val == "policy or enforcement" or el_val == "policy or standard" -%}
+      {%- assign el_rest = el_rest | remove_first: el_sent | remove_first: ". " -%}
+    {%- endif -%}
+  {%- endif -%}
+  {%- assign el_open = el_rest | slice: 0, 10 -%}
+  {%- if el_open == "Catch-up: " -%}
+    {%- assign el_sent = el_rest | split: ". " | first -%}
+    {%- if el_sent contains "first covered in the AI" -%}{%- assign el_cu = "Catch-up from the AI watch" -%}
+    {%- elsif el_sent contains "first covered in the Cyber" or el_sent contains "first covered in the cyber" -%}{%- assign el_cu = "Catch-up from the cyber brief" -%}
+    {%- else -%}{%- assign el_cu = "Catch-up" -%}{%- endif -%}
+    {%- assign el_rest = el_rest | remove_first: el_sent | remove_first: ". " -%}
+  {%- endif -%}
+  {%- assign el_html = el_head | append: include.marker | append: el_rest -%}
+{%- endif -%}

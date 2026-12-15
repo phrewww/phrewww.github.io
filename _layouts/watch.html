@@ -73,13 +73,17 @@ layout: base
 {%- for chunk in chunks -%}
   {%- if forloop.first -%}{{ chunk }}{%- continue -%}{%- endif -%}
   {%- assign hk = forloop.index0 -%}
-  {%- assign h_parts = chunk | split: '</h3>' -%}
+  {%- include evidence-lead.html html=chunk marker='Evidence<span class="vh">: </span></span>' -%}
+  {%- comment -%} A for-loop variable cannot be reassigned in Liquid, so the trimmed chunk is `ck`. {%- endcomment -%}
+  {%- assign ck = el_html -%}
+  {%- assign h_cu = el_cu -%}
+  {%- if h_cu == '' and ck contains 'Catch-up:' -%}{%- assign h_cu = 'Catch-up' -%}{%- endif -%}
+  {%- assign h_parts = ck | split: '</h3>' -%}
   {%- assign h_head = h_parts.first -%}
-  {%- assign h_tail = chunk | remove_first: h_head | remove_first: '</h3>' -%}
+  {%- assign h_tail = ck | remove_first: h_head | remove_first: '</h3>' -%}
   {%- assign h_attrs = h_head | split: '>' | first -%}
   {%- assign h_id = '' -%}
   {%- if h_attrs contains 'id="' -%}{%- assign h_id = h_attrs | split: 'id="' | last | split: '"' | first -%}{%- endif -%}
-  {%- if chunk contains 'Catch-up:' -%}{%- assign h_cu = true -%}{%- else -%}{%- assign h_cu = false -%}{%- endif -%}
   {%- include item-status.html pg=page k=hk cu=h_cu -%}
   {%- include correction-notes.html pg=page k=hk -%}{%- assign st_html = st_html | append: cn_html -%}
   {%- if cn_html != '' -%}{%- capture toc_cn -%}<span class="toc-status toc-corrected">Corrected</span>{%- endcapture -%}{%- else -%}{%- assign toc_cn = '' -%}{%- endif -%}

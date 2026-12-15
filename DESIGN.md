@@ -51,8 +51,14 @@ Do: <one sentence, ≤25 words: the check or decision for a security leader>
 ```
 
 The `Do:` line was added on 16 December 2026; earlier items have none and
-open their Evidence with a "Status: …" sentence instead, which the status line
-under each heading now replaces.
+open their Evidence with a "Status: …" sentence instead. The site does not
+show that sentence when it is one of the standard wordings the status line
+says in full; non-standard ones (for example "CVEs assigned …; not
+acknowledged by the vendor") stay. A leading "Catch-up: …" sentence is never
+shown as text either: it becomes the catch-up marker ("Catch-up", "Catch-up
+from the AI watch", "Catch-up from the cyber brief"). Writers keep writing it;
+it is how the site recognises a catch-up. Template:
+`_includes/evidence-lead.html`; display only, the day files are unchanged.
 
 For the cyber brief, `title` starts with `Cyber security brief — ` and the
 flag is `cyber_entry: true` instead of `watch_entry: true`.
