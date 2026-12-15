@@ -88,7 +88,10 @@ On a quiet day the body is only the H1 and the headline paragraph.
 | `<p>◆ Evidence: ` | Liquid `replace` | `p.evidence` with a rail tag |
 | `<p>◇ Analysis: ` | Liquid `replace` | `p.analysis` with a rail tag |
 | Any other `<p>◆…` / `<p>◇…` | Liquid `replace` (fallback) | Same classes, original text kept |
-| `◆` count | `_includes/count-items.html` | "6 items", "1 item", "Quiet day" |
+| `◆` count | `_includes/count-items.html` | "6 items", "1 item", "Quiet day"; with "Catch-up:" counted too: "6 items, 2 catch-ups" |
+| `pressure:` entries (`at`) | `_includes/item-status.html`, `_includes/status-chips.html` | Status line under each item heading ("Exploited", "No fix", "Critical severity", "Wide use"; one row per flaw when an item has several entries) and the short status after each title in "In this issue". Pages without `at` map entries to headings by position |
+| `pressure:` entries with `carried: true` | `_includes/still-open.html` | "Still open" block after the contents, linking each item's latest write-up (`ref`, `at`) |
+| "Catch-up:" in an item | `watch.html` (`contains`) | "Catch-up" marker in the status line and the contents |
 
 All of this is plain Liquid that GitHub Pages runs without plugins. There is
 **no JavaScript** on the site. If a file departs from the contract, the page
@@ -384,7 +387,7 @@ Sentence case throughout. No all-caps labels. Numerals in dates are tabular.
 
 - Spacing: 4px base, `--space-1` (4) to `--space-9` (96).
 - `--frame` 66rem outer frame; `--measure` 40rem reading column (~70
-  characters); analysis capped at 36rem; `--rail` 11rem annotation rail
+  characters); analysis on the same measure as evidence (since 15 December 2026); `--rail` 11rem annotation rail
   (9rem below 64rem wide, folds into the column below 52rem); `--rail-gap`
   2.5rem; `--gutter` 16–48px.
 - Below 52rem the reading size drops to 18px (`--text-read: 1.125rem`).
@@ -413,11 +416,11 @@ animation. `prefers-reduced-motion: reduce` removes transitions.
 | **Band** | `.band` | Full-width series colour. Sets `--accent` to the band text colour so links and focus rings stay visible. |
 | **Cover** | masthead, section pages only | Publication name at display size, summary, "Latest" link, and the publication's pressure gauge (a second column from 52rem). |
 | **Statement** | `index.html` | Landing headline and intro. |
-| **Publication front** | `_includes/pub-front.html` | One per series on the landing page: name (to the index), summary (hidden below 52rem so the latest headline reaches the first screen), the pressure gauge, latest date with weekday and item count, latest headline (to the day), and two actions: "Read 6 December" and "All days". Empty state when no files exist yet. |
+| **Publication front** | `_includes/pub-front.html` | One per series on the landing page: name (to the index), summary (hidden below 52rem; the gauge's level summary stays), the pressure gauge, latest date with weekday and item count, latest headline (to the day), and two actions: "Read 6 December" and "All days". Empty state when no files exist yet. |
 | **Action** | `.action`, `.action--primary` | Standalone underlined text link with a 44px hit area. |
 | **Key** | `_includes/key.html` | Explains Evidence and Analysis. Landing page. |
 | **Provenance line** | `index.html`, `.provenance` | One muted line under the key: compiled before the first coffee by an unattended AI run, from public sources (no vendor or model name, by choice), a link to the method page (which also points to the audit logs) and the build date. One line on wide screens. |
-| **Pressure gauge** | `_includes/pressure-gauge.html` | On each landing front (h3) and each section cover (`place="cover"`, h2). A plain `div`, not a region. Heading "Pressure on defenders" and scope line; a meter of five equal segments (1.75rem × 0.5rem, 3px gap) filled up to the level, outlines at 70% ink, "Calm" and "Storm" under the ends; level name (`--text-lg`, 700) and "Level N of 5"; the level summary (covers, and fronts at 52rem and wider); "Main driver:" linked to the item's heading, with "(8 Dec, fading)" when older than the latest issue or "today's lead story" when it is the first item of the latest issue; one direction line; a strip of the last 14 calendar days (8px columns, 2px gap, 6px per level, ghost track at 18%, a 2px tick under the latest day, empty slot for a day without a scored issue) with a micro-caption; a 44px link to `/pressure/` and "Calibration v1, provisional". One date format on the card: `8 Dec`. On the landing page the fronts' subgrid spans the gauge's six rows so both cards line up. |
+| **Pressure gauge** | `_includes/pressure-gauge.html` | On each landing front (h3) and each section cover (`place="cover"`, h2). A plain `div`, not a region. Heading "Pressure on defenders" and scope line; a meter of five equal segments (1.75rem × 0.5rem, 3px gap) filled up to the level, outlines at 70% ink, "Calm" and "Storm" under the ends; level name (`--text-lg`, 700) and "Level N of 5"; the level summary (on every viewport since 15 December 2026); "Main driver:" linked to the item's heading, with "(8 Dec, fading)" when older than the latest issue, "(still open; last write-up 10 Dec)" when the driver is a carried open item, or "today's lead story" when it is the first item of the latest issue; one direction line; a strip of the last 14 calendar days (8px columns, 2px gap, 6px per level, ghost track at 18%, a 2px tick under the latest day, empty slot for a day without a scored issue) with a micro-caption; a 44px link to the publication's section of `/pressure/` (`#ms-watch`, `#ms-cyber`) and "Calibration v2, provisional". One date format on the card: `8 Dec`. On the landing page the fronts' subgrid spans the gauge's six rows so both cards line up. |
 | **Pressure method page** | `pressure/index.html`, `.pm-*` | Lede; scale table (level with meter glyph, name, pressure from, meaning); the formula in plain language; a worked example computed from live data; weights; per publication a step chart (inline SVG by Liquid, last 28 calendar days at most, HTML labels, 2px line in `--series-accent`, 10px dot on the latest day, `role="img"` with a summary) above the day table and per-day input tables in `<details>`. Every table has a caption and sits in a focusable, labelled `.pm-scroll` wrapper; numbers are right-aligned with two decimals. Below 32rem the scale, day and item tables become stacked cards (`.pm-stack`; explicit table roles keep the semantics). |
 | **Day list** | `_includes/day-list.html` | Newest first, grouped by month. Rail: date and weekday. Column: headline and item count. The newest day is set larger. Empty state when the series has no files. |
 | **Digest** | `_layouts/watch.html` | Dateline (h1), weekday, date and count (rail), standfirst, contents, items, day navigation. |
@@ -476,8 +479,13 @@ Atom feeds, built by Liquid from the day files with no plugin, so they need
 nothing from the writers: `/watch/feed.xml`, `/cyber/feed.xml` and `/feed.xml`
 (both). Template: `_includes/atom.xml`. One entry per day file, newest first,
 at most 30; the entry id is the day page's URL, the title is the date and the
-headline, and the content is the full issue as HTML. Times are set to 06:30
-UTC on the day, since Jekyll on GitHub Pages has no file timestamps. Every page
+headline. The content is the issue as HTML without the dateline and
+standfirst, opened by the pressure level that day, with a status line after
+each heading, "Evidence:"/"Analysis:" in bold instead of the ◆/◇ markers, and
+the "Still open" items at the end. Entries are published at 07:00 UTC on the
+day; the latest entry's `updated` is the build time when the build falls on its
+day, so same-day reruns reach readers. Jekyll on GitHub Pages has no file
+timestamps, so later corrections to older days do not change their `updated`. Every page
 advertises the relevant feeds in `<head>`; the footer links to `/feeds/`, a short
 page explaining how to follow, and each section cover links its own feed.
 There is no sign-up and nothing is stored about followers.
@@ -505,3 +513,28 @@ may change only the `search` and `fetch` fields of sources in
 `_data/sources.yml` that failed on three or more mornings, after testing the
 new query, and records each change in the report. It changes no day file, no
 audit log, no prompt and no other file.
+
+## Reader aids (added 15 December 2026)
+
+Added after an independent review of the live site (`_reviews/2026-12-15-ux/`).
+All of it is template work; the writer contract is unchanged.
+
+- **Status line** under each item heading and in short in "In this issue",
+  from the day file's `pressure:` entries (see 1.4). Words carry the meaning;
+  "Exploited" and "No fix" get weight, not colour. Research and policy items
+  show no remedy, because "no fix" would overstate a lab result.
+- **Still open**: the day's carried entries, after the contents and in the
+  feed, so the items that hold the level up are visible where people read.
+- **Day rail**: "Item n of N" above "Reported"; the pressure level that day,
+  linked to the publication's section of `/pressure/`.
+- **Disclosure and freshness** under the standfirst: written by an AI model,
+  not reviewed by a person, with a link to `/about/`; older issues say so and
+  link the latest. `/about/` explains how issues are made, how to read them and
+  how to report an error (a GitHub issue; the runs do not read issues).
+- **Navigation**: "Back to contents" after each item; index pages list each
+  day's item titles, linked, so the browser's find searches the archive.
+- **Method page**: the current readings come before the method; the scoring
+  rules and corrections are folded; pressure values are truncated, not
+  rounded, for display, so 0.1757 shows as 0.17 next to a band that starts
+  at 0.18.
+- `404.html`, `og:description`, 320 px reflow fixes on `/feeds/` and the chart.

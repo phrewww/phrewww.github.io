@@ -1,10 +1,20 @@
 {%- comment -%}
-  Counts the items in a daily file: one Evidence paragraph (◆) per item.
-  Works on raw Markdown and on rendered HTML alike. Sets n_items, n_label.
+  Counts the items in a daily file: one Evidence paragraph (◆) per item, and
+  how many of them are catch-ups (their Evidence opens with "Catch-up:").
+  Works on raw Markdown and on rendered HTML alike. Sets n_items, n_catchup,
+  n_label ("6 items", "6 items, 2 catch-ups", "1 item", "Quiet day").
   Usage: {% include count-items.html page=e %}
 {%- endcomment -%}
 {%- assign n_items = include.page.content | split: '◆' | size | minus: 1 | at_least: 0 -%}
+{%- assign n_catchup = include.page.content | split: 'Catch-up:' | size | minus: 1 | at_least: 0 | at_most: n_items -%}
 {%- if n_items == 0 -%}{%- assign n_label = 'Quiet day' -%}
 {%- elsif n_items == 1 -%}{%- assign n_label = '1 item' -%}
 {%- else -%}{%- capture n_label -%}{{ n_items }} items{%- endcapture -%}
+{%- endif -%}
+{%- if n_catchup > 0 -%}
+  {%- if n_catchup == n_items and n_items == 1 -%}{%- assign n_label = n_label | append: ', a catch-up' -%}
+  {%- elsif n_catchup == n_items -%}{%- assign n_label = n_label | append: ', all catch-ups' -%}
+  {%- elsif n_catchup == 1 -%}{%- assign n_label = n_label | append: ', 1 catch-up' -%}
+  {%- else -%}{%- capture n_label -%}{{ n_label }}, {{ n_catchup }} catch-ups{%- endcapture -%}
+  {%- endif -%}
 {%- endif -%}

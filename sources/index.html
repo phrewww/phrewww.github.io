@@ -15,7 +15,12 @@ title: "Sources checked every morning"
 <h3>{% if freq == "daily" %}Every day{% else %}Mondays{% endif %}</h3>
 <ul class="pm-sources">
 {%- for it in items %}
-  <li><a href="{% if it.url %}{{ it.url }}{% else %}{{ it.urls.first }}{% endif %}">{{ it.name }}</a> <span class="pm-tag">{{ it.kind }}</span>{% if it.urls %} <span class="pm-muted">({{ it.urls.size }} pages)</span>{% endif %}</li>
+  {%- if it.urls %}
+  <li>{{ it.name }} <span class="pm-tag">{{ it.kind }}</span>
+    <ul class="pm-sources-sub">{% for u in it.urls %}<li><a href="{{ u }}">{{ u | remove_first: "https://" | remove_first: "http://" | remove_first: "www." | remove_first: "github.com/" | split: "/security" | first }}</a></li>{% endfor %}</ul></li>
+  {%- else %}
+  <li><a href="{{ it.url }}">{{ it.name }}</a> <span class="pm-tag">{{ it.kind }}</span></li>
+  {%- endif %}
 {%- endfor %}
 </ul>
 {%- endif %}

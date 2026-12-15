@@ -8,16 +8,17 @@
     p_asof                      day of the latest scored issue (YYYY-MM-DD)
     p_asof_dn                   the same day as a day number (UTC days since 1970)
     p_driver, p_driver_url, p_driver_day   the item that sets the pressure
-    p_driver_idx                its position (0 = first) in that day's
-                                `pressure:` list, which follows the order of
-                                the day's ### headings
+    p_driver_idx                its heading position (0 = first) on the page
+                                p_driver_url points to
+    p_driver_ref                "-", or the day of the latest write-up when
+                                the driver is a carried open item
     p_dir                       "rising", "easing" or "steady": the latest
                                 level compared with the previous scored day
     p_dir_since                 first day of the current run of this level
     p_dir_prev_level            the most recent different level (0 if none)
     p_dir_prev_first, p_dir_prev_last   the days that level covered
     p_rows                      one row per scored day, oldest first, as
-                                "day^dayscore^pressure^level^driverday^drivertitle^url^driveridx^daynumber",
+                                "day^dayscore^pressure^level^driverday^drivertitle^url^driveridx^daynumber^driverref",
                                 rows separated by "~". Scores are rounded to
                                 6 decimals here; pages round them for display.
   Pages without a `pressure:` key are not scored. A quiet day has `pressure: []`.
@@ -84,11 +85,12 @@
   {%- if pc_R[arg] != "-" -%}{%- assign ea_ref = pc_entries | where: "day", pc_R[arg] | first -%}{%- if ea_ref -%}{%- assign ea_url = ea_ref.url -%}{%- endif -%}{%- endif -%}
   {%- assign ei_dn = ei.day | append: "T12:00:00Z" | date: "%s" | divided_by: 86400 -%}
   {%- capture pc_levels -%}{{ pc_levels }}{% unless forloop.first %}~{% endunless %}{{ lv }}{%- endcapture -%}
-  {%- capture p_rows -%}{{ p_rows }}{% unless forloop.first %}~{% endunless %}{{ ei.day }}^{{ pc_S[i] | times: 1.0 | round: 6 }}^{{ pv | round: 6 }}^{{ lv }}^{{ ea.day }}^{{ pc_T[arg] }}^{{ ea_url }}^{{ pc_I[arg] }}^{{ ei_dn }}{%- endcapture -%}
+  {%- capture p_rows -%}{{ p_rows }}{% unless forloop.first %}~{% endunless %}{{ ei.day }}^{{ pc_S[i] | times: 1.0 | round: 6 }}^{{ pv | round: 6 }}^{{ lv }}^{{ ea.day }}^{{ pc_T[arg] }}^{{ ea_url }}^{{ pc_I[arg] }}^{{ ei_dn }}^{{ pc_R[arg] }}{%- endcapture -%}
   {%- if forloop.last -%}
     {%- assign p_level = lv -%}{%- assign p_value = pv | round: 2 -%}{%- assign p_asof = ei.day -%}{%- assign p_asof_dn = ei_dn -%}
     {%- assign p_driver = pc_T[arg] -%}{%- assign p_driver_url = ea_url -%}{%- assign p_driver_day = ea.day -%}
     {%- assign p_driver_idx = pc_I[arg] | plus: 0 -%}
+    {%- assign p_driver_ref = pc_R[arg] -%}
   {%- endif -%}
 {%- endfor -%}
 {%- assign p_li = p_level | minus: 1 -%}

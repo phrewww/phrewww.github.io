@@ -1,0 +1,43 @@
+{%- comment -%}
+  Status of one item on a day page, from the page's `pressure:` entries.
+  Usage: {% include item-status.html pg=page k=3 cu=true %}
+    k   the item's heading number (1 = first ### heading)
+    cu  true when the item is a catch-up (its Evidence says "Catch-up:")
+  Entries map to headings by `at`, or by their position on pages written
+  before `at` existed. Carried entries are skipped: they belong to the
+  "Still open" block (still-open.html).
+  Sets:
+    st_html   the status block for the day page ("" when there is nothing)
+    st_text   plain text for the feed ("" when there is nothing)
+    st_short  the highest-scoring entry's maturity and remedy, for the contents
+{%- endcomment -%}
+{%- assign st_rows = "" -%}{%- assign st_texts = "" -%}{%- assign st_short = "" -%}
+{%- assign st_n = 0 -%}{%- assign st_best = -1.0 -%}{%- assign st_one = "" -%}{%- assign st_one_text = "" -%}
+{%- for se in include.pg.pressure -%}
+  {%- if se.carried -%}{%- continue -%}{%- endif -%}
+  {%- assign se_k = se.at | default: forloop.index -%}
+  {%- if se_k != include.k -%}{%- continue -%}{%- endif -%}
+  {%- include status-chips.html entry=se -%}
+  {%- include pressure-item.html item=se -%}
+  {%- if pi > st_best -%}{%- assign st_best = pi -%}{%- assign st_short = sc_short -%}{%- endif -%}
+  {%- assign st_n = st_n | plus: 1 -%}
+  {%- assign st_one = sc_html -%}{%- assign st_one_text = sc_text -%}
+  {%- capture st_rows -%}{{ st_rows }}<li><span class="st-label">{{ se.item | escape }}</span> <span class="st-chips">{{ sc_html }}</span></li>{%- endcapture -%}
+  {%- capture st_texts -%}{{ st_texts }}~{{ se.item }}: {{ sc_text }}{%- endcapture -%}
+{%- endfor -%}
+{%- capture st_cu_chip -%}<span class="st st--cu">Catch-up</span>{%- endcapture -%}
+{%- if st_n == 0 -%}
+  {%- if include.cu -%}
+    {%- capture st_html -%}<p class="item-status"><span class="vh">Status: </span>{{ st_cu_chip }}</p>{%- endcapture -%}
+    {%- assign st_text = "Catch-up" -%}{%- assign st_short = "Catch-up" -%}
+  {%- else -%}
+    {%- assign st_html = "" -%}{%- assign st_text = "" -%}
+  {%- endif -%}
+{%- elsif st_n == 1 -%}
+  {%- capture st_html -%}<p class="item-status"><span class="vh">Status: </span>{{ st_one }}{% if include.cu %}<span class="vh">, </span>{{ st_cu_chip }}{% endif %}</p>{%- endcapture -%}
+  {%- assign st_text = st_one_text -%}
+{%- else -%}
+  {%- capture st_html -%}<div class="item-status item-status--multi"><p class="vh">Status of each flaw in this item:</p><ul>{{ st_rows }}</ul>{% if include.cu %}<p class="item-status-cu">{{ st_cu_chip }}</p>{% endif %}</div>{%- endcapture -%}
+  {%- assign st_text = st_texts | remove_first: "~" | split: "~" | join: ". " -%}
+{%- endif -%}
+{%- if include.cu and st_n > 0 -%}{%- assign st_text = st_text | append: ". Catch-up" -%}{%- assign st_short = st_short | append: ", catch-up" -%}{%- endif -%}

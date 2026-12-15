@@ -60,18 +60,23 @@ layout: base
     | replace: '<p>◆', '<p class="evidence">◆'
     | replace: '<p>◇', '<p class="analysis">◇' -%}
 
-{%- comment -%} Item headings: output as h2 (h1 is the dateline); move a trailing "(YYYY-MM-DD)" into a dated rail label. {%- endcomment -%}
+{%- comment -%} Item headings: output as h2 (h1 is the dateline); move a trailing "(YYYY-MM-DD)" into a dated rail label with the item's number; add the item's status line (item-status.html) under the heading and a link back to the contents after it. {%- endcomment -%}
 {%- assign toc = '' -%}
-{%- capture body -%}
 {%- assign chunks = rest | split: '<h3' -%}
+{%- assign h_total = chunks.size | minus: 1 -%}
+{%- capture body -%}
 {%- for chunk in chunks -%}
   {%- if forloop.first -%}{{ chunk }}{%- continue -%}{%- endif -%}
+  {%- assign hk = forloop.index0 -%}
   {%- assign h_parts = chunk | split: '</h3>' -%}
   {%- assign h_head = h_parts.first -%}
   {%- assign h_tail = chunk | remove_first: h_head | remove_first: '</h3>' -%}
   {%- assign h_attrs = h_head | split: '>' | first -%}
   {%- assign h_id = '' -%}
   {%- if h_attrs contains 'id="' -%}{%- assign h_id = h_attrs | split: 'id="' | last | split: '"' | first -%}{%- endif -%}
+  {%- if chunk contains 'Catch-up:' -%}{%- assign h_cu = true -%}{%- else -%}{%- assign h_cu = false -%}{%- endif -%}
+  {%- include item-status.html pg=page k=hk cu=h_cu -%}
+  {%- capture h_num -%}<span class="item-num">Item {{ hk }} of {{ h_total }}</span>{%- endcapture -%}
   {%- assign bits = h_head | split: ' (' -%}
   {%- assign last_bit = bits | last -%}
   {%- assign last_end = last_bit | slice: -1, 1 -%}
@@ -79,29 +84,41 @@ layout: base
   {%- if bits.size > 1 and last_bit.size == 11 and last_end == ')' and last_start == '20' -%}
     {%- assign item_date = last_bit | remove: ')' -%}
     {%- capture h_title -%}{%- for b in bits -%}{%- unless forloop.last -%}{%- unless forloop.first -%}{{ ' (' }}{%- endunless -%}{{ b }}{%- endunless -%}{%- endfor -%}{%- endcapture -%}
-<h2 class="item-title"{{ h_title }} <span class="item-date">Reported <time datetime="{{ item_date }}">{{ item_date | date: "%-d %b %Y" }}</time></span></h2>{{ h_tail }}
+<h2 class="item-title"{{ h_title }} <span class="item-date">{{ h_num }} <span class="item-reported">Reported <time datetime="{{ item_date }}">{{ item_date | date: "%-d %b %Y" }}</time></span></span></h2>{{ st_html }}{{ h_tail }}
   {%- else -%}
     {%- assign h_title = h_head -%}
-<h2 class="item-title"{{ chunk | replace_first: '</h3>', '</h2>' }}
+<h2 class="item-title"{{ h_head }} <span class="item-date">{{ h_num }}</span></h2>{{ st_html }}{{ h_tail }}
   {%- endif -%}
-  {%- comment -%} Contents entry: the title text, linked to kramdown's heading id. {%- endcomment -%}
+  {%- if h_id != '' %}
+<p class="item-back"><a href="#toc-title">Back to contents</a></p>
+  {%- endif -%}
+  {%- comment -%} Contents entry: the title text, linked to kramdown's heading id, with the status in short. {%- endcomment -%}
   {%- assign toc_text = h_title | remove_first: h_attrs | remove_first: '>' | strip_html | strip -%}
+  {%- capture toc_st -%}{% if st_short != "" %}<span class="toc-status"><span class="vh">: </span>{{ st_short }}</span>{% endif %}{%- endcapture -%}
   {%- if h_id != '' -%}
-    {%- capture toc -%}{{ toc }}<li><a href="#{{ h_id }}">{{ toc_text }}</a></li>{%- endcapture -%}
+    {%- capture toc -%}{{ toc }}<li><a href="#{{ h_id }}"><span class="toc-text">{{ toc_text }}</span>{{ toc_st }}</a></li>{%- endcapture -%}
   {%- else -%}
-    {%- capture toc -%}{{ toc }}<li>{{ toc_text }}</li>{%- endcapture -%}
+    {%- capture toc -%}{{ toc }}<li><span class="toc-text">{{ toc_text }}</span>{{ toc_st }}</li>{%- endcapture -%}
   {%- endif -%}
 {%- endfor -%}
 {%- endcapture -%}
 
 {%- include count-items.html page=page -%}
 {%- assign all_days = site.pages | where: sec.key, true | sort: "day" -%}
+{%- assign latest_day = all_days | last -%}
 {%- assign here = -1 -%}
 {%- for e in all_days -%}{%- if e.url == page.url -%}{%- assign here = forloop.index0 -%}{%- endif -%}{%- endfor -%}
 {%- assign earlier = nil -%}{%- assign later = nil -%}
 {%- if here > 0 -%}{%- assign i = here | minus: 1 -%}{%- assign earlier = all_days[i] -%}{%- endif -%}
 {%- assign i = here | plus: 1 -%}
 {%- if here >= 0 and i < all_days.size -%}{%- assign later = all_days[i] -%}{%- endif -%}
+
+{%- comment -%} The pressure level on this day, from the same calculation as the gauge. {%- endcomment -%}
+{%- include pressure-calc.html id=sec_key -%}
+{%- assign day_lv = 0 -%}
+{%- assign day_rows = p_rows | split: "~" -%}
+{%- for r in day_rows -%}{%- assign c = r | split: "^" -%}{%- if c[0] == page.day -%}{%- assign day_lv = c[3] | plus: 0 -%}{%- break -%}{%- endif -%}{%- endfor -%}
+{%- include still-open.html pg=page -%}
 
 <article class="frame digest{% if n_items == 0 %} digest--quiet{% endif %}" aria-labelledby="dateline">
   <header class="digest-head">
@@ -110,15 +127,25 @@ layout: base
       <span class="digest-weekday">{{ page.day | date: "%A" }}</span>
       <span class="digest-date">{{ page.day | date: "%-d %B %Y" }}</span>
       <span class="digest-count">{{ n_label }}</span>
+      {%- if day_lv > 0 %}{% assign day_li = day_lv | minus: 1 %}
+      <a class="digest-level" href="/pressure/#ms-{{ sec_key }}"><span class="pm-glyph" aria-hidden="true">{% for s in (1..5) %}<span{% if s <= day_lv %} class="is-on"{% endif %}></span>{% endfor %}</span>Pressure: {{ site.data.pressure.levels[day_li].name }}<span class="vh">, level {{ day_lv }} of 5</span></a>
+      {%- endif %}
     </p>
     {%- if standfirst != '' %}
     <p class="standfirst">{{ standfirst }}</p>
     {%- endif %}
+    {%- if latest_day and latest_day.url != page.url %}
+    <p class="digest-stale">This is an older issue: facts may have changed. Latest: <a href="{{ latest_day.url }}">{{ latest_day.day | date: "%A %-d %B" }}</a>.</p>
+    {%- endif %}
+    <p class="digest-note">Written by an AI model from public sources and published without human review. <a href="/about/">About this site</a></p>
     {%- if toc != '' %}
     <nav class="toc" aria-labelledby="toc-title">
       <h2 class="toc-title" id="toc-title">In this issue</h2>
       <ol class="toc-list">{{ toc }}</ol>
     </nav>
+    {%- endif %}
+    {%- if so_html != "" %}
+    {{ so_html }}
     {%- endif %}
   </header>
   {%- if body != '' %}

@@ -1,0 +1,53 @@
+{%- comment -%}
+  Plain-language status of one `pressure:` entry. Usage:
+    {% include status-chips.html entry=it %}
+  Sets:
+    sc_html   chips as <span class="st"> elements, with hidden commas for
+              screen readers ("Exploited, No fix, Critical severity, Wide use")
+    sc_text   the same as plain text, lower case after the first word
+    sc_short  maturity and remedy only, for contents lists
+  Words, not colour, carry the meaning; "st--hot" only adds weight.
+  Policy entries show only "Policy"; research and policy entries show no
+  remedy, because "no fix" would overstate a lab result.
+{%- endcomment -%}
+{%- assign sc = include.entry -%}
+{%- assign sc_parts = "" | split: "" -%}
+{%- assign sc_hot = "" | split: "" -%}
+{%- case sc.maturity -%}
+  {%- when "exploited" -%}{%- assign sc_m = "Exploited" -%}{%- assign sc_mh = "1" -%}
+  {%- when "confirmed" -%}{%- assign sc_m = "Confirmed, no known exploitation" -%}{%- assign sc_mh = "0" -%}
+  {%- when "claimed" -%}{%- assign sc_m = "Claimed, not confirmed" -%}{%- assign sc_mh = "0" -%}
+  {%- when "research" -%}{%- assign sc_m = "Research" -%}{%- assign sc_mh = "0" -%}
+  {%- when "policy" -%}{%- assign sc_m = "Policy" -%}{%- assign sc_mh = "0" -%}
+  {%- else -%}{%- assign sc_m = "" -%}{%- assign sc_mh = "0" -%}
+{%- endcase -%}
+{%- assign sc_r = "" -%}{%- assign sc_rh = "0" -%}
+{%- unless sc.maturity == "policy" or sc.maturity == "research" -%}
+  {%- case sc.remedy -%}
+    {%- when "none" -%}{%- assign sc_r = "No fix" -%}{%- assign sc_rh = "1" -%}
+    {%- when "mitigation" -%}{%- assign sc_r = "Mitigation only" -%}
+    {%- when "patch" -%}{%- assign sc_r = "Patch available" -%}
+    {%- when "done" -%}{%- assign sc_r = "Fixed by vendor" -%}
+  {%- endcase -%}
+{%- endunless -%}
+{%- assign sc_s = "" -%}{%- assign sc_e = "" -%}
+{%- unless sc.maturity == "policy" -%}
+  {%- if sc.severity -%}{%- assign sc_s = sc.severity | capitalize | append: " severity" -%}{%- endif -%}
+  {%- case sc.exposure -%}
+    {%- when "wide" -%}{%- assign sc_e = "Wide use" -%}
+    {%- when "common" -%}{%- assign sc_e = "Common use" -%}
+    {%- when "niche" -%}{%- assign sc_e = "Niche use" -%}
+  {%- endcase -%}
+{%- endunless -%}
+{%- assign sc_t = "" -%}
+{%- if sc.target == "conventional" -%}{%- assign sc_t = "Conventional systems, not counted" -%}{%- endif -%}
+
+{%- capture sc_html -%}
+{%- if sc_m != "" -%}<span class="st{% if sc_mh == '1' %} st--hot{% endif %}">{{ sc_m }}</span>{%- endif -%}
+{%- if sc_r != "" -%}<span class="vh">, </span><span class="st{% if sc_rh == '1' %} st--hot{% endif %}">{{ sc_r }}</span>{%- endif -%}
+{%- if sc_s != "" -%}<span class="vh">, </span><span class="st">{{ sc_s }}</span>{%- endif -%}
+{%- if sc_e != "" -%}<span class="vh">, </span><span class="st">{{ sc_e }}</span>{%- endif -%}
+{%- if sc_t != "" -%}<span class="vh">, </span><span class="st st--quiet">{{ sc_t }}</span>{%- endif -%}
+{%- endcapture -%}
+{%- capture sc_text -%}{{ sc_m }}{% if sc_r != "" %}, {{ sc_r | downcase }}{% endif %}{% if sc_s != "" %}, {{ sc_s | downcase }}{% endif %}{% if sc_e != "" %}, {{ sc_e | downcase }}{% endif %}{% if sc_t != "" %}; {{ sc_t | downcase }}{% endif %}{%- endcapture -%}
+{%- capture sc_short -%}{{ sc_m }}{% if sc_r != "" %}, {{ sc_r | downcase }}{% endif %}{%- endcapture -%}

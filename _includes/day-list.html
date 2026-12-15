@@ -1,5 +1,7 @@
 {%- comment -%}
   Day list: every daily file of one series, newest first, grouped by month.
+  Under each day's headline it lists the day's item titles, linked to their
+  headings, so the archive can be searched with the browser's find.
   Usage: {% include day-list.html section=sec %}
 {%- endcomment -%}
 {%- assign dl_sec = include.section -%}
@@ -29,6 +31,20 @@
             <span class="day-count">{{ n_label }}</span>
           </span>
         </a>
+        {%- assign dl_html = e.content -%}
+        {%- unless dl_html contains '<h3 id="' -%}{%- assign dl_html = e.content | markdownify -%}{%- endunless -%}
+        {%- assign dl_chunks = dl_html | split: '<h3 id="' -%}
+        {%- if dl_chunks.size > 1 %}
+        <ul class="day-items" aria-label="Items on {{ e.day | date: '%-d %B' }}">
+          {%- for dl_c in dl_chunks offset: 1 %}
+          {%- assign dl_id = dl_c | split: '"' | first -%}
+          {%- assign dl_t = dl_c | split: '</h3>' | first | remove_first: dl_id | remove_first: '">' | strip_html | strip -%}
+          {%- assign dl_bits = dl_t | split: ' (' -%}{%- assign dl_last = dl_bits | last -%}
+          {%- if dl_bits.size > 1 and dl_last.size == 11 -%}{%- assign dl_cut = dl_last | prepend: ' (' -%}{%- assign dl_t = dl_t | remove: dl_cut -%}{%- endif %}
+          <li><a href="{{ e.url }}#{{ dl_id }}">{{ dl_t }}</a></li>
+          {%- endfor %}
+        </ul>
+        {%- endif %}
       </li>
       {%- endfor %}
     </ol>

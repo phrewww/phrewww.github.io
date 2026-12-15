@@ -8,18 +8,20 @@
 <title>phrewww</title>
 {%- endif %}
 {%- if page.headline %}
-<meta name="description" content="{{ page.headline | escape }}">
+{%- capture desc %}{{ page.headline }} Compiled by an AI model from public sources, without human review.{% endcapture %}
 {%- elsif sec %}
-<meta name="description" content="{{ sec.summary | escape }}">
+{%- assign desc = sec.summary | strip_html %}
 {%- else %}
-<meta name="description" content="{{ site.description | escape }}">
+{%- assign desc = site.description %}
 {%- endif %}
+<meta name="description" content="{{ desc | escape }}">
 {%- capture canon %}{{ site.url }}{{ page.url | replace: "/index.html", "/" }}{% endcapture %}
 <link rel="canonical" href="{{ canon }}">
 <meta property="og:site_name" content="phrewww">
 <meta property="og:type" content="{% if page.day %}article{% else %}website{% endif %}">
 <meta property="og:url" content="{{ canon }}">
 <meta property="og:title" content="{% if page_kind == 'home' %}phrewww: security for systems that reason and act{% elsif page.title %}{{ page.title | escape }}{% else %}phrewww{% endif %}">
+<meta property="og:description" content="{{ desc | escape }}">
 {%- if page.day %}
 <meta property="article:published_time" content="{{ page.day }}">
 {%- endif %}

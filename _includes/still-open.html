@@ -1,0 +1,48 @@
+{%- comment -%}
+  "Still open": the carried entries of a day file, i.e. items exploited in
+  an earlier issue that had no full fix when this issue was compiled. They
+  count towards the pressure level but get no write-up of their own, so this
+  block is where a reader of the day page or the feed finds them.
+  Usage: {% include still-open.html pg=page %}              day page
+         {% include still-open.html pg=p mode="feed" %}     feed entry
+  Sets so_html ("" when the day has no carried entries). Each line links the
+  latest write-up (`ref`, heading `at`). The first report is not shown: labels
+  can change between days, so it cannot be found reliably.
+{%- endcomment -%}
+{%- assign so_html = "" -%}
+{%- assign so_items = include.pg.pressure | where: "carried", true -%}
+{%- if so_items.size > 0 -%}
+{%- if include.pg.cyber_entry -%}{%- assign so_key = "cyber_entry" -%}{%- else -%}{%- assign so_key = "watch_entry" -%}{%- endif -%}
+{%- assign so_pages = site.pages | where: so_key, true -%}
+{%- capture so_lis -%}
+{%- for so in so_items -%}
+  {%- include status-chips.html entry=so -%}
+  {%- assign so_href = "" -%}
+  {%- if so.ref -%}
+    {%- assign so_ref = so_pages | where: "day", so.ref | first -%}
+    {%- if so_ref -%}
+      {%- assign so_idx = so.at | default: 1 | minus: 1 -%}
+      {%- include item-anchor.html url=so_ref.url idx=so_idx -%}
+      {%- assign so_href = ia_href -%}
+    {%- endif -%}
+  {%- endif -%}
+  {%- capture so_when -%}{% if so.ref %}last write-up {{ so.ref | date: "%-d %b" }}{% endif %}{%- endcapture -%}
+  {%- if include.mode == "feed" -%}
+<li>{% if so_href != "" %}<a href="{{ site.url }}{{ so_href }}">{{ so.item | escape }}</a>{% else %}{{ so.item | escape }}{% endif %}: {{ sc_text }}{% if so_when != "" %} ({{ so_when }}){% endif %}</li>
+  {%- else -%}
+<li class="so-item"><span class="so-name">{% if so_href != "" %}<a href="{{ so_href }}">{{ so.item | escape }}</a>{% else %}{{ so.item | escape }}{% endif %}</span> <span class="so-when">{{ sc_text }}.{% if so.ref %} Last write-up {{ so.ref | date: "%-d %b" }}.{% endif %}</span></li>
+  {%- endif -%}
+{%- endfor -%}
+{%- endcapture -%}
+{%- if include.mode == "feed" -%}
+{%- capture so_html -%}<h3>Still open</h3><p>Exploited in an earlier issue and without a full fix when this issue was compiled; still counted in the pressure level.</p><ul>{{ so_lis }}</ul>{%- endcapture -%}
+{%- else -%}
+{%- capture so_html -%}<section class="still-open" aria-labelledby="still-open-title">
+      <h2 class="still-open-title" id="still-open-title">Still open</h2>
+      <div class="still-open-body">
+        <p class="still-open-note">Exploited in an earlier issue and without a full fix when this issue was compiled. No new write-up today; each still counts in the pressure level.</p>
+        <ul class="still-open-list">{{ so_lis }}</ul>
+      </div>
+    </section>{%- endcapture -%}
+{%- endif -%}
+{%- endif -%}

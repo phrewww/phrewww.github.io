@@ -638,7 +638,7 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
 .analysis {
   --pad: 1.125rem;
   position: relative;
-  max-width: calc(36rem + var(--pad) + var(--rule-accent));
+  max-width: calc(var(--measure) + var(--pad) + var(--rule-accent));
   margin-left: calc(-1 * (var(--pad) + var(--rule-accent))) !important;
   padding-left: var(--pad);
   border-left: var(--rule-accent) solid var(--accent-display);
@@ -666,6 +666,90 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
   /* Absolute offsets start inside the border, at the padding edge. */
   left: calc(-1 * (var(--rail) + var(--rail-gap)) + var(--pad));
 }
+
+/* Item number and status. The number sits in the rail above "Reported";
+   the status line sits under the heading: plain words in quiet boxes, with
+   weight (not colour) on "Exploited" and "No fix". */
+.item-num { display: block; font-weight: 650; color: var(--accent); margin-bottom: var(--space-1); }
+.item-reported { display: block; }
+.item-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: calc(-1 * var(--space-1)) 0 var(--space-5) !important;
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  line-height: 1.3;
+}
+.item-status--multi { display: block; }
+.item-status--multi ul { margin: 0 !important; padding: 0 !important; list-style: none; display: grid; gap: var(--space-2); }
+.item-status--multi ul { gap: var(--space-3); }
+.item-status--multi li { display: block; }
+.st-label { display: block; font-weight: 600; margin-bottom: var(--space-2); }
+.st-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.item-status-cu { margin: var(--space-2) 0 0 !important; }
+.st {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  border: var(--rule-thin) solid var(--rule);
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.st--hot { border-color: currentColor; color: var(--text); font-weight: 680; }
+.st--cu { border-style: dashed; border-color: var(--text-muted); color: var(--text); }
+.st--quiet { border-style: dotted; }
+.item-back { margin: 0 !important; font-family: var(--font-sans); font-size: var(--text-sm); }
+.item-back a { display: inline-flex; align-items: center; min-height: var(--target); color: var(--text-muted); }
+
+/* Contents: each title is followed by its status in short. */
+.toc-text, .toc-status { grid-column: 2; }
+.toc-status { margin-top: 0.15rem; font-size: var(--text-sm); font-weight: 450; color: var(--text-muted); }
+
+/* Day-page rail: the pressure level on that day. */
+.digest-level {
+  display: block;
+  margin-top: var(--space-3);
+  padding-block: var(--space-1);
+  color: var(--text);
+  font-weight: 600;
+}
+.digest-when .digest-level .pm-glyph { display: flex; margin: 0 0 var(--space-2); }
+
+/* Disclosure and freshness, under the standfirst. */
+.digest-stale, .digest-note { grid-column: 2; margin-top: var(--space-4); font-size: var(--text-sm); line-height: 1.5; }
+.digest-stale { padding: var(--space-3) var(--space-4); border: var(--rule-thin) solid currentColor; font-weight: 550; }
+.digest-note { color: var(--text-muted); }
+.digest-note a { color: var(--text); }
+
+/* Still open: carried items, in the same rail/column grid as the contents. */
+.still-open {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: var(--rail) minmax(0, var(--measure));
+  column-gap: var(--rail-gap);
+  margin-top: var(--space-6);
+}
+.still-open-title { padding-top: 0.7rem; font-size: var(--text-sm); font-weight: 650; line-height: 1.3; }
+.still-open-note { padding-top: 0.6rem; font-size: var(--text-sm); line-height: 1.5; color: var(--text-muted); }
+.still-open-list { margin-top: var(--space-3); padding: 0; list-style: none; border-bottom: var(--rule-thin) solid var(--rule); }
+.so-item { display: grid; gap: var(--space-1); padding-block: var(--space-3); border-top: var(--rule-thin) solid var(--rule); }
+.so-name { font-weight: 600; line-height: 1.35; }
+.so-when { font-size: var(--text-sm); color: var(--text-muted); }
+
+/* Index: each day's item titles under its headline, so the archive can be
+   searched with the browser's find. */
+.day-items {
+  display: grid;
+  gap: 0;
+  max-width: calc(var(--rail) + var(--rail-gap) + var(--measure));
+  margin: calc(-1 * var(--space-3)) 0 0;
+  padding: 0 0 var(--space-5) calc(var(--rail) + var(--rail-gap));
+  list-style: none;
+  font-size: var(--text-sm);
+  line-height: 1.4;
+}
+.day-items a { display: inline-block; padding-block: 0.35rem; color: var(--text-muted); text-decoration-color: transparent; }
+.day-items a:hover { color: var(--text); text-decoration-color: var(--accent); }
 
 /* ---- Day navigation (end of a digest) ------------------------------------ */
 .day-nav {
@@ -791,7 +875,6 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
   .intro-text { font-size: 1.125rem; line-height: 1.42; padding-bottom: 0; }
   .fronts { grid-template-columns: minmax(0, 1fr); }
   .front-summary { display: none; }       /* each index cover carries it */
-  .front .gauge-summary { display: none; } /* so is the level summary */
   .front-latest { padding-top: var(--space-5); }
   .front-date { margin-bottom: var(--space-3); }
   .method { grid-template-columns: minmax(0, 1fr); }
@@ -824,6 +907,17 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
   .day-nav-all { grid-column: 1; grid-row: auto; margin-top: 0; }
 
   .empty { padding-left: 0; }
+
+  .audit-link { padding-left: 0; }
+  .item-num { display: inline; margin: 0 var(--space-3) 0 0; }
+  .item-reported { display: inline; }
+  .still-open { grid-template-columns: minmax(0, 1fr); margin-top: var(--space-5); }
+  .still-open-title { padding-top: 0; }
+  .still-open-note { padding-top: var(--space-1); }
+  .digest-stale, .digest-note { grid-column: 1; }
+  .digest-when .digest-level { display: flex; align-items: center; min-height: var(--target); margin-top: var(--space-1); }
+  .digest-when .digest-level .pm-glyph { display: inline-flex; margin: 0 var(--space-2) 0 0; }
+  .day-items { padding-left: 0; margin-top: calc(-1 * var(--space-2)); }
 }
 
 
@@ -984,6 +1078,13 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
 .pm-chart-x--ends li:not(:first-child):not(:last-child) { visibility: hidden; }
 .pm-chart-x--ends li:first-child { text-align: left; }
 .pm-chart-x--ends li:last-child { text-align: right; }
+.pm-chart-x li:first-child { display: flex; justify-content: flex-start; }
+.pm-chart-x li:last-child { display: flex; justify-content: flex-end; }
+.pm dd a { overflow-wrap: anywhere; }
+.pm-sources-sub { margin: var(--space-1) 0 0; padding-left: 1.25rem; font-size: var(--text-sm); }
+.pm-sources-sub li { margin-top: 0; }
+.pm-sources-sub a { overflow-wrap: anywhere; }
+.pm-fold { margin-top: var(--space-3); }
 
 /* Inputs per day: a visible disclosure marker that turns when open. */
 .pm-day { margin-top: var(--space-2); }

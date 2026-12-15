@@ -5,7 +5,7 @@
     {% include pressure-gauge.html id="watch" place="cover" %} section index cover (h2)
   Shows: a five-segment meter filled up to the level, the level name, the
   item that drives it (linked to its heading on the day page), the direction,
-  the last 14 calendar days and a link to /pressure/. Everything is drawn
+  the last 14 calendar days and a link to its section of /pressure/. Everything is drawn
   with currentColor, so it follows the band colours and dark mode.
   The one date format on the card is "%-d %b" (8 Dec).
 {%- endcomment -%}
@@ -32,7 +32,9 @@
   </div>
   <p class="gauge-summary">{{ p_summary }}</p>
   {%- if p_driver != "" %}
-  {%- if p_driver_day == g_latest.day and p_driver_idx == 0 %}
+  {%- if p_driver_ref != "-" %}
+  <p class="gauge-driver">Main driver: <a href="{{ ia_href }}">{{ p_driver | escape }}</a> <span class="gauge-day">(still open; last write-up <span class="nw">{{ p_driver_ref | date: "%-d %b" }})</span></span></p>
+  {%- elsif p_driver_day == g_latest.day and p_driver_idx == 0 %}
   <p class="gauge-driver">Main driver: <a href="{{ ia_href }}">today's lead story</a></p>
   {%- else %}
   <p class="gauge-driver">Main driver: <a href="{{ ia_href }}">{{ p_driver | escape }}</a> <span class="gauge-day nw">({{ p_driver_day | date: "%-d %b" }}{% if p_driver_day < g_latest.day %}, fading{% endif %})</span></p>
@@ -65,7 +67,7 @@
       <p class="gauge-dates" aria-hidden="true"><span>{{ g_first | times: 86400 | plus: 43200 | date: "%-d %b" }}</span><span class="gauge-cap">Last 14 days</span><span>{{ p_asof_dn | times: 86400 | plus: 43200 | date: "%-d %b" }}</span></p>
     </div>
     <p class="gauge-more">
-      <a class="gauge-method" href="/pressure/">What this means and how it's calculated</a>
+      <a class="gauge-method" href="/pressure/#ms-{{ include.id }}">What this means and how it's calculated</a>
       <span class="gauge-cal">Calibration v{{ site.data.pressure.version }}, provisional</span>
     </p>
   </div>
