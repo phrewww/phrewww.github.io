@@ -19,8 +19,8 @@
 # Fields: name; url (or urls); kind: authority | vendor | research | news;
 # search; fetch (address patterns to look for in the results); note.
 
-version: 4
-updated: "2026-12-13"
+version: 5
+updated: "2026-12-20"
 
 cyber:
   daily:
@@ -60,7 +60,7 @@ cyber:
     - name: CERT/CC vulnerability notes
       url: https://kb.cert.org/vuls/
       kind: authority
-      search: 'site:kb.cert.org vuls bypublished'
+      search: 'site:kb.cert.org vuls bypublished desc {YYYY}'
       fetch:
         - "kb.cert.org/vuls/bypublished/desc/"
     - name: Cisco security advisories
@@ -237,13 +237,15 @@ watch:
     - name: Google DeepMind blog
       url: https://deepmind.google/discover/blog/
       kind: vendor
-      search: 'site:deepmind.google blog security {YYYY}'
+      search: 'site:deepmind.google blog {Month} {YYYY}'
       fetch:
         - "deepmind.google/discover/blog/"
+        - "deepmind.google/blog/feed"
+        - "deepmind.google/blog/"
     - name: Hugging Face blog
       url: https://huggingface.co/blog
       kind: vendor
-      search: 'site:huggingface.co blog security {YYYY}'
+      search: 'site:huggingface.co blog {Month} {YYYY}'
       fetch:
         - "huggingface.co/blog"
     - name: NVIDIA product security
