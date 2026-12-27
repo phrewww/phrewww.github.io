@@ -19,8 +19,8 @@
 # Fields: name; url (or urls); kind: authority | vendor | research | news;
 # search; fetch (address patterns to look for in the results); note.
 
-version: 5
-updated: "2026-12-20"
+version: 6
+updated: "2026-12-27"
 
 cyber:
   daily:
@@ -53,10 +53,10 @@ cyber:
     - name: CERT-EU security advisories
       url: https://cert.europa.eu/publications/security-advisories
       kind: authority
-      search: 'site:cert.europa.eu security advisories {YYYY}'
+      search: 'site:cert.europa.eu publications security-advisories {YYYY} {Month}'
       fetch:
         - "cert.europa.eu/publications/security-advisories/{YYYY}"
-        - "cert.europa.eu/publications/security-advisories-rss"
+        - "cert.europa.eu/publications/security-advisories/"
     - name: CERT/CC vulnerability notes
       url: https://kb.cert.org/vuls/
       kind: authority
@@ -224,9 +224,10 @@ watch:
     - name: Anthropic news
       url: https://www.anthropic.com/news
       kind: vendor
-      search: 'site:anthropic.com news security OR safeguards {Month} {YYYY}'
+      search: 'site:anthropic.com news {Month} {YYYY}'
       fetch:
         - "www.anthropic.com/news"
+        - "anthropic.com/news"
         - "www.anthropic.com/research"
     - name: OpenAI security news
       url: https://openai.com/news/security/
