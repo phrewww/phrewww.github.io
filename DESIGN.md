@@ -169,8 +169,11 @@ Judge what defenders face on the day of the issue, from the verified sources.
   either a working proof of concept or a technical write-up from a named
   research team or vendor made public, even when the vendor or maintainer
   has not acknowledged it (added 11 December 2026, after orjson and
-  llama.cpp). `claimed`: attacker or anonymous claim. `research`: research or
-  proof of concept without assigned CVEs, a CVE entry with no public
+  llama.cpp). A weakness the vendor or maintainer confirms in its own
+  advisory or fixed release, including a GitHub security advisory, is
+  `confirmed` with or without a CVE (added 27 December 2026, after OpenWrt).
+  `claimed`: attacker or anonymous claim. `research`: research or
+  proof of concept without assigned CVEs or a vendor or maintainer advisory, a CVE entry with no public
   technical detail, or work against lab or prototype systems.
   `policy`: regulation, guidance, defensive releases. Exploit attempts seen
   only on honeypots or decoys do not make a flaw `exploited`; it stays

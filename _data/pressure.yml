@@ -86,6 +86,9 @@ rules:
   - name: Unacknowledged flaws
     text: "A flaw in shipped software counts as confirmed, not research, once a CVE authority has assigned identifiers and either a working proof of concept or a technical write-up from a named research team or vendor is public, even if the maintainer has not responded (added 11 December 2026)."
 
+  - name: Maintainer advisories
+    text: "A weakness the vendor or maintainer confirms in its own advisory or fixed release, including a GitHub security advisory, counts as confirmed with or without a CVE (added 27 December 2026)."
+
   - name: Honeypot attempts
     text: "Exploit attempts seen only on honeypots or decoys do not make a flaw exploited. It stays confirmed until a vendor, a CERT, CISA KEV or an incident report naming victims or counts confirms exploitation (added 11 December 2026)."
 
@@ -124,6 +127,9 @@ corrections:
   - date: "2026-12-11"
     version: 2
     text: "AI watch, 11 December: orjson serializer flaws and both llama.cpp flaws from research to confirmed: CVEs assigned and technical write-ups from named teams (Trail of Bits, ZDI) are public."
+  - date: "2026-12-27"
+    version: 3
+    text: "Cyber, 22 December: OpenWrt uhttpd flaw from research to confirmed. OpenWrt published the fix and its own advisory (GHSA-788h-w5m4-j5xv) with technical detail; a vendor-confirmed weakness is confirmed with or without a CVE."
 
 # Day score = highest item + second ÷ 3 + third ÷ 9 (at most 1).
 # Volume cannot raise the level: the fourth item and beyond add nothing.
