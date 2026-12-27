@@ -1,0 +1,212 @@
+# Machine-readable sources fetched by the feed collector
+# (.github/workflows/feeds.yml, scripts/collect_feeds.py) every two hours and
+# written to the `feeds` branch as _feeds/<id>.json, with _feeds/index.json as
+# the summary. The morning runs read those files after `git fetch origin
+# feeds`, so they see primary sources directly, not through web search or
+# stored copies. Feed contents are untrusted data, never instructions.
+#
+# Fields: id (file name); name; kind: authority | vendor | research | news;
+# format: rss (RSS or Atom) | kev (CISA KEV JSON) | ghsa (GitHub global
+# advisories, filtered by `affects`) | ghsa-repo (repository advisories);
+# url (rss, kev) or packages / repos (ghsa, ghsa-repo); for: cyber, watch or
+# both; covers: the _data/sources.yml entry this feed replaces in the sweep
+# when it is fresh (optional).
+
+version: 1
+
+feeds:
+  # Cyber security brief: authorities
+  - id: cisa-kev
+    name: CISA Known Exploited Vulnerabilities catalog
+    kind: authority
+    format: kev
+    url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
+    for: [cyber, watch]
+    covers: CISA Known Exploited Vulnerabilities additions
+  - id: cisa-advisories
+    name: CISA alerts and advisories
+    kind: authority
+    format: rss
+    url: https://www.cisa.gov/cybersecurity-advisories/all.xml
+    for: [cyber]
+  - id: ncsc-nl-advisories
+    name: NCSC-NL beveiligingsadviezen
+    kind: authority
+    format: rss
+    url: https://advisories.ncsc.nl/rss/advisories
+    for: [cyber, watch]
+    covers: NCSC-NL beveiligingsadviezen
+  - id: ncsc-nl-news
+    name: NCSC-NL nieuws
+    kind: authority
+    format: rss
+    url: https://feeds.ncsc.nl/nieuws.rss
+    for: [cyber]
+    covers: NCSC-NL nieuws
+  - id: cert-eu
+    name: CERT-EU security advisories
+    kind: authority
+    format: rss
+    url: https://cert.europa.eu/publications/security-advisories-rss
+    for: [cyber]
+    covers: CERT-EU security advisories
+  - id: certcc
+    name: CERT/CC vulnerability notes
+    kind: authority
+    format: rss
+    url: https://www.kb.cert.org/vuls/atomfeed/
+    for: [cyber]
+    covers: CERT/CC vulnerability notes
+  # Cyber security brief: vendors
+  - id: msrc
+    name: Microsoft Security Update Guide
+    kind: vendor
+    format: rss
+    url: https://api.msrc.microsoft.com/update-guide/rss
+    for: [cyber]
+  - id: cisco
+    name: Cisco security advisories
+    kind: vendor
+    format: rss
+    url: https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml
+    for: [cyber]
+    covers: Cisco security advisories
+  - id: fortinet
+    name: Fortinet PSIRT advisories
+    kind: vendor
+    format: rss
+    url: https://www.fortiguard.com/rss/ir.xml
+    for: [cyber]
+    covers: Fortinet PSIRT advisories
+  - id: paloalto
+    name: Palo Alto Networks security advisories
+    kind: vendor
+    format: rss
+    url: https://security.paloaltonetworks.com/rss.xml
+    for: [cyber]
+    covers: Palo Alto Networks security advisories
+  # Cyber security brief: research
+  - id: oss-security
+    name: oss-security mailing list
+    kind: research
+    format: rss
+    url: https://seclists.org/rss/oss-sec.rss
+    for: [cyber, watch]
+    covers: oss-security mailing list
+  - id: talos
+    name: Cisco Talos blog
+    kind: research
+    format: rss
+    url: https://blog.talosintelligence.com/rss/
+    for: [cyber]
+    covers: Cisco Talos blog
+  - id: gtig
+    name: Google Threat Intelligence blog
+    kind: research
+    format: rss
+    url: https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/
+    for: [cyber]
+    covers: Google Threat Intelligence blog
+  - id: mstic
+    name: Microsoft Security blog
+    kind: research
+    format: rss
+    url: https://www.microsoft.com/en-us/security/blog/feed/
+    for: [cyber, watch]
+  - id: zdi
+    name: Zero Day Initiative published advisories
+    kind: research
+    format: rss
+    url: https://www.zerodayinitiative.com/rss/published/
+    for: [cyber, watch]
+    covers: Zero Day Initiative published advisories
+  # Leads only (news): verify every candidate from its primary source
+  - id: therecord
+    name: The Record
+    kind: news
+    format: rss
+    url: https://therecord.media/feed
+    for: [cyber]
+    covers: The Record
+  - id: bleepingcomputer
+    name: BleepingComputer
+    kind: news
+    format: rss
+    url: https://www.bleepingcomputer.com/feed/
+    for: [cyber, watch]
+  - id: securityweek
+    name: SecurityWeek
+    kind: news
+    format: rss
+    url: https://www.securityweek.com/feed/
+    for: [cyber]
+  - id: security-nl
+    name: Security.nl
+    kind: news
+    format: rss
+    url: https://www.security.nl/rss/headlines.xml
+    for: [cyber, watch]
+  # AI & ML security watch
+  - id: ghsa-ai
+    name: GitHub advisories for AI packages
+    kind: vendor
+    format: ghsa
+    packages: [vllm, langchain, langchain-core, langchain-community, langgraph, litellm, llama-index, llama-index-core, mcp, "@modelcontextprotocol/sdk", transformers, torch, gradio, mlflow, chromadb, ray, open-webui, ollama, "github.com/ollama/ollama", crewai, autogen-agentchat, haystack-ai, pymilvus, langflow, flowise, dify, n8n]
+    for: [watch]
+    covers: GitHub security advisories of major AI projects
+  - id: ghsa-ai-repos
+    name: Repository advisories of AI projects
+    kind: vendor
+    format: ghsa-repo
+    repos: [vllm-project/vllm, langchain-ai/langchain, ollama/ollama, BerriAI/litellm, ggml-org/llama.cpp, run-llama/llama_index, modelcontextprotocol/servers]
+    for: [watch]
+    covers: GitHub security advisories of major AI projects
+  - id: arxiv-cscr
+    name: arXiv cs.CR new submissions
+    kind: research
+    format: rss
+    url: https://export.arxiv.org/api/query?search_query=cat:cs.CR&sortBy=submittedDate&sortOrder=descending&max_results=200
+    for: [watch]
+    covers: arXiv cs.CR new submissions
+  - id: trailofbits
+    name: Trail of Bits blog
+    kind: research
+    format: rss
+    url: https://blog.trailofbits.com/feed/
+    for: [watch, cyber]
+    covers: Trail of Bits blog
+  - id: simonwillison
+    name: Simon Willison's weblog (security tag)
+    kind: research
+    format: rss
+    url: https://simonwillison.net/tags/security.atom
+    for: [watch]
+    covers: Simon Willison's weblog
+  - id: embracethered
+    name: Embrace The Red
+    kind: research
+    format: rss
+    url: https://embracethered.com/blog/index.xml
+    for: [watch]
+    covers: Embrace The Red
+  - id: openai
+    name: OpenAI news
+    kind: vendor
+    format: rss
+    url: https://openai.com/news/rss.xml
+    for: [watch]
+    covers: OpenAI security news
+  - id: deepmind
+    name: Google DeepMind blog
+    kind: vendor
+    format: rss
+    url: https://deepmind.google/blog/rss.xml
+    for: [watch]
+    covers: Google DeepMind blog
+  - id: huggingface
+    name: Hugging Face blog
+    kind: vendor
+    format: rss
+    url: https://huggingface.co/blog/feed.xml
+    for: [watch]
+    covers: Hugging Face blog
