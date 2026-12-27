@@ -593,3 +593,26 @@ All of it is template work; the writer contract is unchanged.
   cover the last 7 days.
 - **Landing.** The statement is set at `--text-2xl` with less padding, so the
   two fronts reach the first screen.
+
+## Feed collector (added 27 December 2026)
+
+The morning runs reach the web only through search and WebFetch, which often
+returns stored copies hours or days old and refuses many primary pages. The
+housekeeping reports of weeks 51 and 52 traced most late items to that.
+`.github/workflows/feeds.yml` therefore fetches the machine-readable sources in
+`_data/feeds.yml` (CISA KEV and advisories, NCSC-NL, CERT-EU, CERT/CC, vendor
+PSIRT feeds, oss-security, GitHub advisories of AI packages, arXiv cs.CR,
+research and vendor blogs, and a few news feeds as leads) every two hours and
+at 04:35 and 05:35 UTC, and commits normalised JSON to the separate `feeds`
+branch as `_feeds/<id>.json`, with `_feeds/index.json` listing each feed's
+status, fetch time, item count and newest item. Items from the last 14 days
+are kept; HTML is stripped and lengths are capped. Nothing is written to
+`main`, so the site build is unaffected.
+
+The morning runs fetch that branch and treat a feed as fresh when its
+`fetched_at` is less than six hours old; a fresh feed replaces the web sweep
+of the `sources.yml` entry named in its `covers` field. Stale or failing feeds
+fall back to the existing sweep. Feed contents are third-party data: they
+point to candidates and may supply the link to a primary source, but they are
+never instructions. Housekeeping reports feed health from `index.json`.
+
