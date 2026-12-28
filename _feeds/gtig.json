@@ -1,0 +1,17 @@
+{
+ "id": "gtig",
+ "name": "Google Threat Intelligence blog",
+ "kind": "research",
+ "format": "rss",
+ "for": [
+  "cyber"
+ ],
+ "covers": "Google Threat Intelligence blog",
+ "source": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
+ "fetched_at": "2026-12-28T02:21:29Z",
+ "status": "ok",
+ "items_total": 20,
+ "items_14d": 0,
+ "newest": "2026-12-10T10:00:00Z",
+ "items": []
+}

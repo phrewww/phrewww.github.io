@@ -1,0 +1,164 @@
+{
+ "id": "ncsc-nl-news",
+ "name": "NCSC-NL nieuws",
+ "kind": "authority",
+ "format": "rss",
+ "for": [
+  "cyber"
+ ],
+ "covers": "NCSC-NL nieuws",
+ "source": "https://feeds.ncsc.nl/nieuws.rss",
+ "fetched_at": "2026-12-28T02:21:24Z",
+ "status": "ok",
+ "items_total": 448,
+ "items_14d": 16,
+ "newest": "2026-12-24T15:46:18Z",
+ "items": [
+  {
+   "title": "Kwetsbaarheden in Apple iOS en iPadOS, actief misbruik gemeld: update nu",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-apple-ios-en-ipados-actief-misbruik-gemeld-update-nu",
+   "published": "2026-12-24T15:46:18Z",
+   "updated": null,
+   "summary": "Er zijn meerdere kwetsbaarheden gevonden in Apple iOS en iPadOS, waaronder CVE-2026-145459. Deze kwetsbaarheden hebben een middelgrote kans op misbruik en kunnen grote schade veroorzaken. Van CVE-2026-145459 is actief misbruik gemeld. Het Nationaal Cyber Security Centrum (NCSC) adviseert om de updates iOS 27.3.1 en iPadOS 27.3.1 zo snel mogelijk te installeren.",
+   "cves": [
+    "CVE-2026-145459"
+   ]
+  },
+  {
+   "title": "Kwetsbaarheden in IBM Security Verify Access en Verify Identity Access: update nu",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-ibm-security-verify-access-en-verify-identity-access-update-nu",
+   "published": "2026-12-24T15:40:28Z",
+   "updated": null,
+   "summary": "Er zijn 27 kwetsbaarheden gevonden in IBM Security Verify Access en IBM Verify Identity Access, waaronder vijf kritieke kwetsbaarheden (CVSS-score 9.0 of hoger). De vijf meest kritieke kwetsbaarheden kunnen op afstand worden misbruikt zonder dat een aanvaller hoeft in te loggen. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de kans op misbruik en de mogelijke schade beide als hoog. Het ad…",
+   "cves": []
+  },
+  {
+   "title": "Cybercriminelen werken door tijdens de feestdagen: zo sluit je het jaar digitaal veilig af",
+   "link": "https://www.ncsc.nl/nieuws/cybercriminelen-werken-door-tijdens-de-feestdagen-zo-sluit-je-het-jaar-digitaal-veilig-af",
+   "published": "2026-12-21T14:28:51Z",
+   "updated": null,
+   "summary": "Feestdagen zijn voor cybercriminelen altijd een extra geliefd moment om toe te slaan. Bij SOC's en IT-afdelingen zijn deze dagen vaak minder mensen aan het werk, hierdoor worden verdachte activiteiten mogelijk minder snel opgemerkt. In dit bericht adviseren we over hoe jij cybercriminelen zo goed mogelijk buiten de deur uit houdt.",
+   "cves": []
+  },
+  {
+   "title": "Kwetsbaarheden in Mitel MiCollab met actief misbruik",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-mitel-micollab-met-actief-misbruik",
+   "published": "2026-12-19T15:33:26Z",
+   "updated": null,
+   "summary": "Er zijn meerdere kwetsbaarheden gevonden in Mitel MiCollab.De belangrijkste kwetsbaarheden zijn CVE-2026-155120 en CVE-2026-155121 met een maximale risicoscore van 10.0. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de kans op misbruik en de mogelijke schade als hoog. Er is ook actief misbruik van enkele kwetsbaarheden vastgesteld. Installeer de updates daarom zo snel mogelijk.",
+   "cves": [
+    "CVE-2026-155120",
+    "CVE-2026-155121"
+   ]
+  },
+  {
+   "title": "Kwetsbaarheid in Node.js JSON-parser met risico op misbruik",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-nodejs-json-parser-met-risico-op-misbruik",
+   "published": "2026-12-18T10:53:14Z",
+   "updated": null,
+   "summary": "Er is een kwetsbaarheid gevonden in Node.js, specifiek in de JSON-parser van de V8 JavaScript-engine. Deze kwetsbaarheid heeft het nummer CVE-2026-143945 en wordt beoordeeld met een 'middelmatige' kans op misbruik en een 'hoge' mogelijke schade. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt dit als een ernstige kwetsbaarheid waarbij een aanvaller het systeem kan laten crashen of in sommig…",
+   "cves": [
+    "CVE-2026-143945"
+   ]
+  },
+  {
+   "title": "Kwetsbaarheid in SonicWall SMA 1000 Series met risico op misbruik",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-sonicwall-sma-1000-series-met-risico-op-misbruik",
+   "published": "2026-12-18T10:51:58Z",
+   "updated": null,
+   "summary": "Er is een ernstige kwetsbaarheid gevonden in SonicWall Secure Mobile Access (SMA) 1000 Series, met het kenmerk CVE-2026-152654 en een hoge CVSS-score van 9.8. Deze kwetsbaarheid kan worden misbruikt door kwaadwillenden die toegang hebben tot de beheerinterface van het apparaat. De kans op misbruik en de mogelijke schade worden beide als 'hoog' beoordeeld.",
+   "cves": [
+    "CVE-2026-152654"
+   ]
+  },
+  {
+   "title": "Kwetsbaarheden in VMware Workstation, Fusion en vCenter",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-vmware-workstation-fusion-en-vcenter",
+   "published": "2026-12-18T10:34:34Z",
+   "updated": null,
+   "summary": "Er zijn meerdere kwetsbaarheden gevonden in VMware Workstation, Fusion en vCenter met CVE-nummers van CVE-2026-149556 tot en met CVE-2026-149567. Sommige kwetsbaarheden hebben een hoge ernst met een CVSS-score van 9,3. De kans op misbruik wordt als 'middelmatig' beoordeeld, maar de mogelijke schade is 'groot'. Het advies is om de beschikbare updates zo snel mogelijk te installeren om risico's te b…",
+   "cves": [
+    "CVE-2026-149556",
+    "CVE-2026-149567"
+   ]
+  },
+  {
+   "title": "Waarschuwing: Oplichters gebruiken nagemaakte NCSC-website",
+   "link": "https://www.ncsc.nl/nieuws/waarschuwing-oplichters-gebruiken-nagemaakte-ncsc-website",
+   "published": "2026-12-18T09:00:00Z",
+   "updated": null,
+   "summary": "Momenteel zijn er oplichters actief die zich telefonisch voordoen als bankmedewerker en doorverwijzen naar een nagemaakte website van het Nationaal Cyber Security Centrum (NCSC). Het NCSC heeft hier aangifte van gedaan.",
+   "cves": []
+  },
+  {
+   "title": "Meerdere kwetsbaarheden in PHP 8.2 t/m 8.6 met risico op misbruik",
+   "link": "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-php-82-tm-86-met-risico-op-misbruik",
+   "published": "2026-12-17T15:30:54Z",
+   "updated": null,
+   "summary": "Er zijn 15 kwetsbaarheden gevonden in PHP, een veelgebruikte programmeertaal voor websites. Deze kwetsbaarheden treffen de versies 8.2 tot en met 8.6 en hebben CVSS-scores tot 9,3, wat wijst op een hoog risico. De kans op misbruik wordt als middelmatig beoordeeld, maar de mogelijke schade is groot. Het NCSC adviseert om de beschikbare updates zo snel mogelijk te installeren om risico's te beperken…",
+   "cves": []
+  },
+  {
+   "title": "Casus: Microsoft .NET Framework (NemesIIS)",
+   "link": "https://www.ncsc.nl/alerts/casus-microsoft-net-framework-nemesiis",
+   "published": "2026-12-17T15:00:00Z",
+   "updated": null,
+   "summary": "Er is grootschalig misbruik van de kwetsbaarheid CVE-2026-142748. Ook is er een NemesIIS-worm waargenomen waardoor aanvallen ook vanuit gecompromitteerde systemen plaatsvinden. Om het risico te beperken moeten beide patches worden geïnstalleerd en servers worden herstart. Systemen die niet zijn geüpdatet moeten behandeld worden als gecompromitteerd en moeten worden onderzocht op misbruik. Het NCSC…",
+   "cves": [
+    "CVE-2026-142748"
+   ]
+  },
+  {
+   "title": "Kwetsbaarheid in Barracuda Email Security Gateway met actief misbruik",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-barracuda-email-security-gateway-met-actief-misbruik",
+   "published": "2026-12-17T13:39:02Z",
+   "updated": null,
+   "summary": "Er is een ernstige kwetsbaarheid gevonden in Barracuda Email Security Gateway met het kenmerk CVE-2026-151754. Deze kwetsbaarheid heeft een hoge risicoscore van 9,2 en wordt actief misbruikt. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de kans op misbruik en de mogelijke schade als groot. Het advies is om de beveiligingsupdates zo snel mogelijk te installeren en de toegang tot de webint…",
+   "cves": [
+    "CVE-2026-151754"
+   ]
+  },
+  {
+   "title": "Kwetsbaarheden in Cisco Secure Firewall ASA en FTD VPN-webservers",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-cisco-secure-firewall-asa-en-ftd-vpn-webservers",
+   "published": "2026-12-17T13:26:12Z",
+   "updated": null,
+   "summary": "Er zijn vijf kwetsbaarheden gevonden in Cisco Secure Firewall Adaptive Security Appliance (ASA) en Threat Defense (FTD). De belangrijkste kwetsbaarheid heeft het nummer CVE-2026-131524 en een maximale CVSS-score van 10.0. Deze kwetsbaarheden kunnen zonder wachtwoord op afstand worden misbruikt en vormen een hoog risico voor organisaties.",
+   "cves": [
+    "CVE-2026-131524"
+   ]
+  },
+  {
+   "title": "Hoge druk op incidentresponscapaciteit door AI",
+   "link": "https://www.ncsc.nl/nieuws/hoge-druk-op-incidentresponscapaciteit-door-ai",
+   "published": "2026-12-17T13:01:53Z",
+   "updated": null,
+   "summary": "Door de opkomst van kunstmatige intelligentie (AI) is er een sterke stijging in het aantal datalekken door cyberaanvallen. Mede daardoor hebben incidentresponsbedrijven (bedrijven die organisaties in Nederland helpen om tijdens een cyberincident passend te reageren) het zeer druk.",
+   "cves": []
+  },
+  {
+   "title": "NCSC Flash-reports: cyberinformatie nu breed beschikbaar",
+   "link": "https://www.ncsc.nl/nieuws/ncsc-flash-reports-cyberinformatie-nu-breed-beschikbaar",
+   "published": "2026-12-17T11:57:40Z",
+   "updated": null,
+   "summary": "In onze Flash-reports lees je actuele en toegankelijke dreigingsinformatie én welke acties je kunt ondernemen. Tot nu toe was deze informatie niet vrij beschikbaar, maar vanaf vandaag zijn de meeste Flash-reports TLP:CLEAR. Dit betekent dat je ze vrij kunt delen.",
+   "cves": []
+  },
+  {
+   "title": "Ernstige kwetsbaarheden in Oracle Database Server",
+   "link": "https://www.ncsc.nl/alerts/ernstige-kwetsbaarheden-in-oracle-database-server",
+   "published": "2026-12-16T14:09:49Z",
+   "updated": null,
+   "summary": "Er zijn drie ernstige kwetsbaarheden gevonden in Oracle Database Server waaronder in de onderdelen Oracle Text en XML Database. Twee van deze kwetsbaarheden hebben een zeer hoge risicoscore van 9,8 en 9,9 op een schaal van 10. De kans op misbruik en de mogelijke schade worden door het NCSC als 'hoog' beoordeeld.",
+   "cves": []
+  },
+  {
+   "title": "Kwetsbaarheden in Apple macOS-producten en Safari",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-apple-macos-producten-en-safari",
+   "published": "2026-12-16T13:21:39Z",
+   "updated": null,
+   "summary": "Apple heeft meerdere kwetsbaarheden verholpen met het uitbrengen van macOS Golden Gate 27.3, macOS Sequoia 15.8.4 en macOS Tahoe 26.7.4. Daarnaast zijn beveiligingsproblemen aangepakt in Safari 27.3. Deze kwetsbaarheden hebben een gemiddeld risico op misbruik en kunnen leiden tot ernstige schade. Het NCSC adviseert om de beschikbare software-updates zo snel mogelijk te installeren om risico's te b…",
+   "cves": []
+  }
+ ]
+}

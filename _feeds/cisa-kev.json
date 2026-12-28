@@ -1,0 +1,408 @@
+{
+ "id": "cisa-kev",
+ "name": "CISA Known Exploited Vulnerabilities catalog",
+ "kind": "authority",
+ "format": "kev",
+ "for": [
+  "cyber",
+  "watch"
+ ],
+ "covers": "CISA Known Exploited Vulnerabilities additions",
+ "source": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+ "fetched_at": "2026-12-28T02:21:23Z",
+ "status": "ok",
+ "catalogVersion": "2026.12.23",
+ "dateReleased": "2026-12-23T17:48:01.4745Z",
+ "items_total": 1867,
+ "items_14d": 43,
+ "newest": "2026-12-23T00:00:00Z",
+ "items": [
+  {
+   "title": "CVE-2026-156442: Quantum CatDV, Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-156442",
+   "published": "2026-12-23T00:00:00Z",
+   "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network. Due date: 2026-12-26. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2026-156442"
+   ]
+  },
+  {
+   "title": "CVE-2026-156441: Quantum CatDV, Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-156441",
+   "published": "2026-12-23T00:00:00Z",
+   "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application. Due date: 2026-12-26. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2026-156441"
+   ]
+  },
+  {
+   "title": "CVE-2026-125615: Six Apart Movable Type, Six Apart Movable Type OS Command Injection Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-125615",
+   "published": "2026-12-23T00:00:00Z",
+   "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request. Due date: 2026-12-26. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2026-125615"
+   ]
+  },
+  {
+   "title": "CVE-2026-144980: Six Apart Movable Type, Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-144980",
+   "published": "2026-12-23T00:00:00Z",
+   "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints. Due date: 2026-12-26. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2026-144980"
+   ]
+  },
+  {
+   "title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform, ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-138442",
+   "published": "2026-12-22T00:00:00Z",
+   "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. Due date: 2026-12-25. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2026-138442"
+   ]
+  },
+  {
+   "title": "CVE-2026-145459: Apple iOS and iPadOS, Apple iOS and iPadOS SQL Injection Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-145459",
+   "published": "2026-12-22T00:00:00Z",
+   "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution. Due date: 2026-12-25. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2026-145459"
+   ]
+  },
+  {
+   "title": "CVE-2026-152070: Acronis Acronis Backup, Acronis Backup Improper Authorization Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-152070",
+   "published": "2026-12-18T00:00:00Z",
+   "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation. Due date: 2027-01-01. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2026-152070"
+   ]
+  },
+  {
+   "title": "CVE-2026-152079: Acronis Acronis Backup, Acronis Backup OS Command Injection Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-152079",
+   "published": "2026-12-18T00:00:00Z",
+   "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation. Due date: 2027-01-01. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2026-152079"
+   ]
+  },
+  {
+   "title": "CVE-2026-146888: Mitel MiCollab, Mitel MiCollab OS Command Injection Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-146888",
+   "published": "2026-12-18T00:00:00Z",
+   "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input. Due date: 2026-12-21. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2026-146888"
+   ]
+  },
+  {
+   "title": "CVE-2026-146879: Mitel MiCollab, Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-146879",
+   "published": "2026-12-18T00:00:00Z",
+   "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of c…",
+   "cves": [
+    "CVE-2026-146879"
+   ]
+  },
+  {
+   "title": "CVE-2026-146868: Mitel MiCollab and MiVoice, Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-146868",
+   "published": "2026-12-18T00:00:00Z",
+   "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context …",
+   "cves": [
+    "CVE-2026-146868"
+   ]
+  },
+  {
+   "title": "CVE-2026-146859: Mitel MiCollab, Mitel MiCollab OS Command Injection Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-146859",
+   "published": "2026-12-18T00:00:00Z",
+   "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the c…",
+   "cves": [
+    "CVE-2026-146859"
+   ]
+  },
+  {
+   "title": "CVE-2026-146857: Mitel MiCollab, Mitel MiCollab SQL Injection Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-146857",
+   "published": "2026-12-18T00:00:00Z",
+   "summary": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentialit…",
+   "cves": [
+    "CVE-2026-146857"
+   ]
+  },
+  {
+   "title": "CVE-2026-155117: Mitel MiCollab, Mitel MiCollab Untrusted Search Path Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-155117",
+   "published": "2026-12-18T00:00:00Z",
+   "summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. Due date: 2026-12-21. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2026-155117"
+   ]
+  },
+  {
+   "title": "CVE-2026-155111: Mitel MiCollab, Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-155111",
+   "published": "2026-12-18T00:00:00Z",
+   "summary": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting i…",
+   "cves": [
+    "CVE-2026-155111"
+   ]
+  },
+  {
+   "title": "CVE-2026-155112: Mitel MiCollab, Mitel MiCollab OS Command Injection Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-155112",
+   "published": "2026-12-18T00:00:00Z",
+   "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and av…",
+   "cves": [
+    "CVE-2026-155112"
+   ]
+  },
+  {
+   "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG), Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-151754",
+   "published": "2026-12-17T00:00:00Z",
+   "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance. Due date: 2026-12-20. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2026-151754"
+   ]
+  },
+  {
+   "title": "CVE-2026-154269: Drupal Core, Drupal Core Missing Authorization Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-154269",
+   "published": "2026-12-17T00:00:00Z",
+   "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted. Due date: 2026-12-20. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2026-154269"
+   ]
+  },
+  {
+   "title": "CVE-2026-133146: Ping Identity PingAM, Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-133146",
+   "published": "2026-12-17T00:00:00Z",
+   "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps. Du…",
+   "cves": [
+    "CVE-2026-133146"
+   ]
+  },
+  {
+   "title": "CVE-2022-32793: Apple Multiple Products, Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2022-32793",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory. Due date: 2026-12-19. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2022-32793"
+   ]
+  },
+  {
+   "title": "CVE-2022-26771: Apple Multiple Products, Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2022-26771",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator. Due date: 2026-12-19. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2022-26771"
+   ]
+  },
+  {
+   "title": "CVE-2024-3157: Google Chromium, Google Chromium Out-of-Bounds Write Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2024-3157",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera. Due date: 2026-12-30. Kn…",
+   "cves": [
+    "CVE-2024-3157"
+   ]
+  },
+  {
+   "title": "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform, SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-120017",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems. Due date: 2026-12-19. Know…",
+   "cves": [
+    "CVE-2026-120017"
+   ]
+  },
+  {
+   "title": "CVE-2025-29927: Vercel Next.js, Vercel Next.js Improper Authorization Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2025-29927",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources. Due date: 2026-12-19. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2025-29927"
+   ]
+  },
+  {
+   "title": "CVE-2026-86934: Claris FileMaker Server, Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-86934",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface. Due date: 2026-12-19. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2026-86934"
+   ]
+  },
+  {
+   "title": "CVE-2026-58072: Veeam Service Provider Console, Veeam Service Provider Console Path Traversal Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-58072",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution. Due date: 2026-12-19. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2026-58072"
+   ]
+  },
+  {
+   "title": "CVE-2026-58073: Veeam Service Provider Console, Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-58073",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials. Due date: 2026-12-19. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2026-58073"
+   ]
+  },
+  {
+   "title": "CVE-2026-41225: F5 BIG-IP, F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-41225",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands. Due date: 2026-12-19. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2026-41225"
+   ]
+  },
+  {
+   "title": "CVE-2025-54249: Adobe Experience Manager, Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2025-54249",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access Due date: 2026-12-30. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2025-54249"
+   ]
+  },
+  {
+   "title": "CVE-2025-4576: Liferay Portal and DXP, Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2025-4576",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser. Due date: 2026-12-19. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2025-4576"
+   ]
+  },
+  {
+   "title": "CVE-2025-4123: Grafana Grafana, Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2025-4123",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized re…",
+   "cves": [
+    "CVE-2025-4123"
+   ]
+  },
+  {
+   "title": "CVE-2025-4388: Liferay Portal and DXP, Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2025-4388",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser. Due date: 2026-12-19. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2025-4388"
+   ]
+  },
+  {
+   "title": "CVE-2025-46337: ADOdb ADOdb, ADOdb SQL Injection Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2025-46337",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method. Due date: 2026-12-19. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2025-46337"
+   ]
+  },
+  {
+   "title": "CVE-2024-38474: Apache HTTP Server, Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2024-38474",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration. Due date: 2026-12-19. Known …",
+   "cves": [
+    "CVE-2024-38474"
+   ]
+  },
+  {
+   "title": "CVE-2024-25608: Liferay Portal and DXP, Liferay Portal and DXP Open Redirect Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2024-25608",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL. Due date: 2026-12-30. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2024-25608"
+   ]
+  },
+  {
+   "title": "CVE-2024-37152: Argo Project Argo CD, Argo Project Argo CD Improper Authentication Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2024-37152",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting. Due date: 2026-12-19. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2024-37152"
+   ]
+  },
+  {
+   "title": "CVE-2023-45648: Apache Tomcat, Apache Tomcat Improper Input Validation Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2023-45648",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy. Due date: 2026-12-19. Known ransomware use:…",
+   "cves": [
+    "CVE-2023-45648"
+   ]
+  },
+  {
+   "title": "CVE-2022-0342: Zyxel Multiple Firewalls, Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2022-0342",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device. Due date: 2026-12-19. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2022-0342"
+   ]
+  },
+  {
+   "title": "CVE-2026-142383: Fortinet FortiWeb, Fortinet FortiWeb Path Traversal Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-142383",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator. Due date: 2026-12-19. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2026-142383"
+   ]
+  },
+  {
+   "title": "CVE-2026-131524: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software, Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-131524",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. Due date: 2026-12-19. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2026-131524"
+   ]
+  },
+  {
+   "title": "CVE-2026-145705: Microsoft Windows, Microsoft Windows Out-of-bounds Read Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-145705",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests. Due date: 2026-12-19. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2026-145705"
+   ]
+  },
+  {
+   "title": "CVE-2026-142119: ONLYOFFICE Workspace, ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-142119",
+   "published": "2026-12-15T00:00:00Z",
+   "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account. Due date: 2026-12-18. Known ransomware use: Unknown.",
+   "cves": [
+    "CVE-2026-142119"
+   ]
+  },
+  {
+   "title": "CVE-2026-123903: Broadcom VMware vCenter Server, Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-123903",
+   "published": "2026-12-15T00:00:00Z",
+   "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information. Due date: 2026-12-…",
+   "cves": [
+    "CVE-2026-123903"
+   ]
+  }
+ ]
+}

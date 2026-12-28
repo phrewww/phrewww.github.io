@@ -1,0 +1,195 @@
+{
+ "id": "zdi",
+ "name": "Zero Day Initiative published advisories",
+ "kind": "research",
+ "format": "rss",
+ "for": [
+  "cyber",
+  "watch"
+ ],
+ "covers": "Zero Day Initiative published advisories",
+ "source": "https://www.zerodayinitiative.com/rss/published/",
+ "fetched_at": "2026-12-28T02:21:31Z",
+ "status": "ok",
+ "items_total": 200,
+ "items_14d": 18,
+ "newest": "2026-12-18T06:00:00Z",
+ "items": [
+  {
+   "title": "ZDI-26-1285: Apache Pinot create Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+   "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1285/",
+   "published": "2026-12-18T06:00:00Z",
+   "updated": null,
+   "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apache Pinot. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.8. The following CVEs are assigned: CVE-2026-138348.",
+   "cves": [
+    "CVE-2026-138348"
+   ]
+  },
+  {
+   "title": "ZDI-26-1284: VMware Workstation vmware-authd Use of Untrusted Environment Variable Local Privilege Escalation Vulnerability",
+   "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1284/",
+   "published": "2026-12-17T06:00:00Z",
+   "updated": null,
+   "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149561.",
+   "cves": [
+    "CVE-2026-149561"
+   ]
+  },
+  {
+   "title": "ZDI-26-1283: VMware Workstation vmware-authd Link Following Local Privilege Escalation Vulnerability",
+   "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1283/",
+   "published": "2026-12-17T06:00:00Z",
+   "updated": null,
+   "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation Pro. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149560.",
+   "cves": [
+    "CVE-2026-149560"
+   ]
+  },
+  {
+   "title": "ZDI-26-1282: VMware Workstation HGFS Link Following Local Privilege Escalation Vulnerability",
+   "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1282/",
+   "published": "2026-12-17T06:00:00Z",
+   "updated": null,
+   "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target guest system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149559.",
+   "cves": [
+    "CVE-2026-149559"
+   ]
+  },
+  {
+   "title": "ZDI-26-1281: Siemens SICAM FSI Manager Hard-Coded Credentials Authentication Bypass Vulnerability",
+   "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1281/",
+   "published": "2026-12-17T06:00:00Z",
+   "updated": null,
+   "summary": "This vulnerability allows remote attackers to bypass authentication on affected installations of Siemens SICAM FSI Manager. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned: CVE-2026-121878.",
+   "cves": [
+    "CVE-2026-121878"
+   ]
+  },
+  {
+   "title": "ZDI-26-1280: Apple macOS USD File Parsing Integer Overflow Remote Code Execution Vulnerability",
+   "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1280/",
+   "published": "2026-12-17T06:00:00Z",
+   "updated": null,
+   "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-132553.",
+   "cves": [
+    "CVE-2026-132553"
+   ]
+  },
+  {
+   "title": "ZDI-26-1279: Apple macOS USD File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+   "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1279/",
+   "published": "2026-12-17T06:00:00Z",
+   "updated": null,
+   "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-132552.",
+   "cves": [
+    "CVE-2026-132552"
+   ]
+  },
+  {
+   "title": "ZDI-26-1278: Apple macOS PTX File Parsing Numeric Conversion Error Remote Code Execution Vulnerability",
+   "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1278/",
+   "published": "2026-12-17T06:00:00Z",
+   "updated": null,
+   "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-132551.",
+   "cves": [
+    "CVE-2026-132551"
+   ]
+  },
+  {
+   "title": "ZDI-26-1277: Clam AntiVirus UPX pefromupx Heap-based Buffer Overflow Remote Code Execution Vulnerability",
+   "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1277/",
+   "published": "2026-12-17T06:00:00Z",
+   "updated": null,
+   "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Clam AntiVirus. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-76430.",
+   "cves": [
+    "CVE-2026-76430"
+   ]
+  },
+  {
+   "title": "ZDI-26-1276: KeePassXC Browser Integration Incorrect Authorization Information Disclosure Vulnerability",
+   "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1276/",
+   "published": "2026-12-17T06:00:00Z",
+   "updated": null,
+   "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of KeePassXC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 6.5. The following CVEs are assigned: CVE-2026-126960.",
+   "cves": [
+    "CVE-2026-126960"
+   ]
+  },
+  {
+   "title": "ZDI-26-1275: (Pwn2Own) LiteLLM GOOGLE_EXTERNAL_ACCOUNT_ALLOW_EXECUTABLES Security Feature Bypass Vulnerability",
+   "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1275/",
+   "published": "2026-12-17T06:00:00Z",
+   "updated": null,
+   "summary": "This vulnerability allows remote attackers to bypass a security control on affected installations of LiteLLM. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 2.7.",
+   "cves": []
+  },
+  {
+   "title": "ZDI-26-1274: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+   "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1274/",
+   "published": "2026-12-17T06:00:00Z",
+   "updated": null,
+   "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135195.",
+   "cves": [
+    "CVE-2026-135195"
+   ]
+  },
+  {
+   "title": "ZDI-26-1273: Dassault Systèmes eDrawings EPRT File Parsing Improper Validation of Array Index Remote Code Execution Vulnerability",
+   "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1273/",
+   "published": "2026-12-17T06:00:00Z",
+   "updated": null,
+   "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135196.",
+   "cves": [
+    "CVE-2026-135196"
+   ]
+  },
+  {
+   "title": "ZDI-26-1272: Dassault Systèmes eDrawings EASM File Parsing Memory Corruption Remote Code Execution Vulnerability",
+   "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1272/",
+   "published": "2026-12-17T06:00:00Z",
+   "updated": null,
+   "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135197.",
+   "cves": [
+    "CVE-2026-135197"
+   ]
+  },
+  {
+   "title": "ZDI-26-1271: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+   "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1271/",
+   "published": "2026-12-17T06:00:00Z",
+   "updated": null,
+   "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135198.",
+   "cves": [
+    "CVE-2026-135198"
+   ]
+  },
+  {
+   "title": "ZDI-26-1270: Cisco Snort file find_and_extract_vba Out-of-Bounds Read Information Disclosure Vulnerability",
+   "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1270/",
+   "published": "2026-12-17T06:00:00Z",
+   "updated": null,
+   "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Cisco Snort. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 3.7.",
+   "cves": []
+  },
+  {
+   "title": "ZDI-26-1269: (0Day) Siemens SICAM FCM Configurator Directory Traversal Remote Code Execution Vulnerability",
+   "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1269/",
+   "published": "2026-12-17T06:00:00Z",
+   "updated": null,
+   "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Siemens SICAM FCM Configurator. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned: CVE-2026-121879.",
+   "cves": [
+    "CVE-2026-121879"
+   ]
+  },
+  {
+   "title": "ZDI-26-1268: Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution Vulnerability",
+   "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1268/",
+   "published": "2026-12-15T06:00:00Z",
+   "updated": null,
+   "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Database. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned: CVE-2026-127507.",
+   "cves": [
+    "CVE-2026-127507"
+   ]
+  }
+ ]
+}

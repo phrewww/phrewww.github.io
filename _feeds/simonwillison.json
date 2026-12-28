@@ -1,0 +1,17 @@
+{
+ "id": "simonwillison",
+ "name": "Simon Willison's weblog (security tag)",
+ "kind": "research",
+ "format": "rss",
+ "for": [
+  "watch"
+ ],
+ "covers": "Simon Willison's weblog",
+ "source": "https://simonwillison.net/tags/security.atom",
+ "fetched_at": "2026-12-28T02:21:37Z",
+ "status": "ok",
+ "items_total": 30,
+ "items_14d": 0,
+ "newest": "2026-12-11T08:30:19Z",
+ "items": []
+}

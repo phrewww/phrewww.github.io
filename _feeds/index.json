@@ -1,0 +1,378 @@
+{
+ "generated_at": "2026-12-28T02:21:23Z",
+ "window_days": 14,
+ "feeds": [
+  {
+   "id": "cisa-kev",
+   "name": "CISA Known Exploited Vulnerabilities catalog",
+   "kind": "authority",
+   "for": [
+    "cyber",
+    "watch"
+   ],
+   "covers": "CISA Known Exploited Vulnerabilities additions",
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:23Z",
+   "items_14d": 43,
+   "newest": "2026-12-23T00:00:00Z"
+  },
+  {
+   "id": "cisa-advisories",
+   "name": "CISA alerts and advisories",
+   "kind": "authority",
+   "for": [
+    "cyber"
+   ],
+   "covers": null,
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:23Z",
+   "items_14d": 30,
+   "newest": "2026-12-23T12:00:00Z"
+  },
+  {
+   "id": "ncsc-nl-advisories",
+   "name": "NCSC-NL beveiligingsadviezen",
+   "kind": "authority",
+   "for": [
+    "cyber",
+    "watch"
+   ],
+   "covers": "NCSC-NL beveiligingsadviezen",
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:23Z",
+   "items_14d": 25,
+   "newest": "2026-12-24T13:05:16Z"
+  },
+  {
+   "id": "ncsc-nl-news",
+   "name": "NCSC-NL nieuws",
+   "kind": "authority",
+   "for": [
+    "cyber"
+   ],
+   "covers": "NCSC-NL nieuws",
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:24Z",
+   "items_14d": 16,
+   "newest": "2026-12-24T15:46:18Z"
+  },
+  {
+   "id": "cert-eu",
+   "name": "CERT-EU security advisories",
+   "kind": "authority",
+   "for": [
+    "cyber"
+   ],
+   "covers": "CERT-EU security advisories",
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:26Z",
+   "items_14d": 2,
+   "newest": "2026-12-21T16:48:57Z"
+  },
+  {
+   "id": "certcc",
+   "name": "CERT/CC vulnerability notes",
+   "kind": "authority",
+   "for": [
+    "cyber"
+   ],
+   "covers": "CERT/CC vulnerability notes",
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:27Z",
+   "items_14d": 4,
+   "newest": "2026-12-16T17:32:48Z"
+  },
+  {
+   "id": "msrc",
+   "name": "Microsoft Security Update Guide",
+   "kind": "vendor",
+   "for": [
+    "cyber"
+   ],
+   "covers": null,
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:27Z",
+   "items_14d": 150,
+   "newest": "2026-12-23T16:00:00Z"
+  },
+  {
+   "id": "cisco",
+   "name": "Cisco security advisories",
+   "kind": "vendor",
+   "for": [
+    "cyber"
+   ],
+   "covers": "Cisco security advisories",
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:27Z",
+   "items_14d": 5,
+   "newest": "2026-12-21T21:31:42Z"
+  },
+  {
+   "id": "fortinet",
+   "name": "Fortinet PSIRT advisories",
+   "kind": "vendor",
+   "for": [
+    "cyber"
+   ],
+   "covers": "Fortinet PSIRT advisories",
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:28Z",
+   "items_14d": 1,
+   "newest": "2026-12-14T07:00:00Z"
+  },
+  {
+   "id": "paloalto",
+   "name": "Palo Alto Networks security advisories",
+   "kind": "vendor",
+   "for": [
+    "cyber"
+   ],
+   "covers": "Palo Alto Networks security advisories",
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:29Z",
+   "items_14d": 9,
+   "newest": "2026-12-24T10:14:00Z"
+  },
+  {
+   "id": "oss-security",
+   "name": "oss-security mailing list",
+   "kind": "research",
+   "for": [
+    "cyber",
+    "watch"
+   ],
+   "covers": "oss-security mailing list",
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:29Z",
+   "items_14d": 15,
+   "newest": "2026-12-28T01:34:55Z"
+  },
+  {
+   "id": "talos",
+   "name": "Cisco Talos blog",
+   "kind": "research",
+   "for": [
+    "cyber"
+   ],
+   "covers": "Cisco Talos blog",
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:29Z",
+   "items_14d": 2,
+   "newest": "2026-12-17T19:00:00Z"
+  },
+  {
+   "id": "gtig",
+   "name": "Google Threat Intelligence blog",
+   "kind": "research",
+   "for": [
+    "cyber"
+   ],
+   "covers": "Google Threat Intelligence blog",
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:29Z",
+   "items_14d": 0,
+   "newest": "2026-12-10T10:00:00Z"
+  },
+  {
+   "id": "mstic",
+   "name": "Microsoft Security blog",
+   "kind": "research",
+   "for": [
+    "cyber",
+    "watch"
+   ],
+   "covers": null,
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:31Z",
+   "items_14d": 10,
+   "newest": "2026-12-23T22:22:29Z"
+  },
+  {
+   "id": "zdi",
+   "name": "Zero Day Initiative published advisories",
+   "kind": "research",
+   "for": [
+    "cyber",
+    "watch"
+   ],
+   "covers": "Zero Day Initiative published advisories",
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:31Z",
+   "items_14d": 18,
+   "newest": "2026-12-18T06:00:00Z"
+  },
+  {
+   "id": "therecord",
+   "name": "The Record",
+   "kind": "news",
+   "for": [
+    "cyber"
+   ],
+   "covers": "The Record",
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:32Z",
+   "items_14d": 5,
+   "newest": "2026-12-24T15:00:00Z"
+  },
+  {
+   "id": "bleepingcomputer",
+   "name": "BleepingComputer",
+   "kind": "news",
+   "for": [
+    "cyber",
+    "watch"
+   ],
+   "covers": null,
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:32Z",
+   "items_14d": 15,
+   "newest": "2026-12-27T16:40:59Z"
+  },
+  {
+   "id": "securityweek",
+   "name": "SecurityWeek",
+   "kind": "news",
+   "for": [
+    "cyber"
+   ],
+   "covers": null,
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:32Z",
+   "items_14d": 10,
+   "newest": "2026-12-25T12:33:46Z"
+  },
+  {
+   "id": "security-nl",
+   "name": "Security.nl",
+   "kind": "news",
+   "for": [
+    "cyber",
+    "watch"
+   ],
+   "covers": null,
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:33Z",
+   "items_14d": 50,
+   "newest": "2026-12-26T15:07:06Z"
+  },
+  {
+   "id": "ghsa-ai",
+   "name": "GitHub advisories for AI packages",
+   "kind": "vendor",
+   "for": [
+    "watch"
+   ],
+   "covers": "GitHub security advisories of major AI projects",
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:33Z",
+   "items_14d": 2,
+   "newest": "2026-12-16T18:30:48Z"
+  },
+  {
+   "id": "ghsa-ai-repos",
+   "name": "Repository advisories of AI projects",
+   "kind": "vendor",
+   "for": [
+    "watch"
+   ],
+   "covers": "GitHub security advisories of major AI projects",
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:34Z",
+   "items_14d": 38,
+   "newest": "2026-12-25T23:50:44Z"
+  },
+  {
+   "id": "arxiv-cscr",
+   "name": "arXiv cs.CR new submissions",
+   "kind": "research",
+   "for": [
+    "watch"
+   ],
+   "covers": "arXiv cs.CR new submissions",
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:37Z",
+   "items_14d": 150,
+   "newest": "2026-12-24T18:51:44Z"
+  },
+  {
+   "id": "trailofbits",
+   "name": "Trail of Bits blog",
+   "kind": "research",
+   "for": [
+    "watch",
+    "cyber"
+   ],
+   "covers": "Trail of Bits blog",
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:37Z",
+   "items_14d": 2,
+   "newest": "2026-12-23T12:00:00Z"
+  },
+  {
+   "id": "simonwillison",
+   "name": "Simon Willison's weblog (security tag)",
+   "kind": "research",
+   "for": [
+    "watch"
+   ],
+   "covers": "Simon Willison's weblog",
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:37Z",
+   "items_14d": 0,
+   "newest": "2026-12-11T08:30:19Z"
+  },
+  {
+   "id": "embracethered",
+   "name": "Embrace The Red",
+   "kind": "research",
+   "for": [
+    "watch"
+   ],
+   "covers": "Embrace The Red",
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:37Z",
+   "items_14d": 0,
+   "newest": "2026-10-13T22:00:40Z"
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI news",
+   "kind": "vendor",
+   "for": [
+    "watch"
+   ],
+   "covers": "OpenAI security news",
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:37Z",
+   "items_14d": 29,
+   "newest": "2026-12-23T00:00:00Z"
+  },
+  {
+   "id": "deepmind",
+   "name": "Google DeepMind blog",
+   "kind": "vendor",
+   "for": [
+    "watch"
+   ],
+   "covers": "Google DeepMind blog",
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:37Z",
+   "items_14d": 7,
+   "newest": "2026-12-27T14:50:31Z"
+  },
+  {
+   "id": "huggingface",
+   "name": "Hugging Face blog",
+   "kind": "vendor",
+   "for": [
+    "watch"
+   ],
+   "covers": "Hugging Face blog",
+   "status": "ok",
+   "fetched_at": "2026-12-28T02:21:38Z",
+   "items_14d": 13,
+   "newest": "2026-12-21T18:12:39Z"
+  }
+ ]
+}

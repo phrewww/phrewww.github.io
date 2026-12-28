@@ -1,0 +1,34 @@
+{
+ "id": "talos",
+ "name": "Cisco Talos blog",
+ "kind": "research",
+ "format": "rss",
+ "for": [
+  "cyber"
+ ],
+ "covers": "Cisco Talos blog",
+ "source": "https://blog.talosintelligence.com/rss/",
+ "fetched_at": "2026-12-28T02:21:29Z",
+ "status": "ok",
+ "items_total": 15,
+ "items_14d": 2,
+ "newest": "2026-12-17T19:00:00Z",
+ "items": [
+  {
+   "title": "Pour one out for our incident response friends",
+   "link": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+   "published": "2026-12-17T19:00:00Z",
+   "updated": null,
+   "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
+   "cves": []
+  },
+  {
+   "title": "Bridging PR and cyber research with Blake Thompson Heuer",
+   "link": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
+   "published": "2026-12-16T11:00:00Z",
+   "updated": null,
+   "summary": "PR Manager Blake Thompson Heuer explores the essential partnership between cybersecurity researchers and PR professionals, with the shared goal of bringing complex discoveries to a wider audience.",
+   "cves": []
+  }
+ ]
+}

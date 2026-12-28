@@ -1,0 +1,322 @@
+{
+ "id": "ghsa-ai-repos",
+ "name": "Repository advisories of AI projects",
+ "kind": "vendor",
+ "format": "ghsa-repo",
+ "for": [
+  "watch"
+ ],
+ "covers": "GitHub security advisories of major AI projects",
+ "source": "vllm-project/vllm, langchain-ai/langchain, ollama/ollama, BerriAI/litellm, ggml-org/llama.cpp, run-llama/llama_index, modelcontextprotocol/servers",
+ "fetched_at": "2026-12-28T02:21:34Z",
+ "status": "ok",
+ "items_total": 112,
+ "items_14d": 38,
+ "newest": "2026-12-25T23:50:44Z",
+ "items": [
+  {
+   "title": "GHSA-wmqp-mjqx-wrvr: git MCP server returns unsanitized git stderr on promisor lazy-fetch errors, leaking username-segment and query/fragment remote URL credentials",
+   "link": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-wmqp-mjqx-wrvr",
+   "published": "2026-12-25T23:50:44Z",
+   "updated": "2026-12-25T23:50:44Z",
+   "summary": "Repository modelcontextprotocol/servers. Severity high. Packages: mcp-server-git. ## Summary In `modelcontextprotocol/servers` (`src/git` / `mcp-server-git`, verified on release `v2.9.0` / `2026.12.18` and live `v2/main` @ `db05e63a1a`), the error-return paths `_git_stderr()` and `reported_to_model()` return raw git / GitPython error strings straight to the MCP tool caller (`isError: true`) withou…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-2rf8-f35p-g6xh: [Scale-out] Unvalidated multimodal kwargs crash EngineCore, including a model-independent `self` argument-binding DoS",
+   "link": "https://github.com/vllm-project/vllm/security/advisories/GHSA-2rf8-f35p-g6xh",
+   "published": "2026-12-25T16:08:22Z",
+   "updated": "2026-12-25T16:08:22Z",
+   "summary": "Repository vllm-project/vllm. Severity medium. Packages: vllm. ### Summary The Python scale-out generate endpoint accepted decoded multimodal features without fully validating them against the active model's input contract before engine admission. Invalid field names, missing required fields, or incompatible tensor layouts could reach shared model execution and terminate EngineCore, interrupting o…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-h27m-wg45-v2gf: Late P2P terminal messages can complete a new generation after kv_request_id reuse",
+   "link": "https://github.com/vllm-project/vllm/security/advisories/GHSA-h27m-wg45-v2gf",
+   "published": "2026-12-25T16:08:07Z",
+   "updated": "2026-12-25T16:08:07Z",
+   "summary": "Repository vllm-project/vllm. Severity medium. Packages: vllm. ### Summary P2P KV-offload load-completion bookkeeping did not consistently preserve ownership of outstanding terminal replies across request-ID reuse. A delayed terminal message for an earlier load could be associated with a later load on the same peer session, causing premature completion or failure. This advisory covers both the ear…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-q476-x8pg-j728: Non-Harmony Responses path renders MCP transport credentials into the model-visible prompt — server-side credential disclosure",
+   "link": "https://github.com/vllm-project/vllm/security/advisories/GHSA-q476-x8pg-j728",
+   "published": "2026-12-24T14:32:24Z",
+   "updated": "2026-12-24T14:32:24Z",
+   "summary": "Repository vllm-project/vllm. Severity high. Packages: vllm. ## Severity - **Severity:** High - **CVSS v3.1:** `CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N` (7.1) - **CWE:** CWE-522 (Insufficiently Protected Credentials), CWE-200 (Exposure of Sensitive Information to an Unauthorized Actor) ## Affected - **Package** `vllm` on PyPI - **Affected versions** `>= 0.11.1, < 0.27.0` - **First patched ver…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-4jj7-2w2g-6q68: Request-controlled no-repeat n-gram parameters in the DeepSeek-OCR logits processor cause superlinear decode-CPU denial of service",
+   "link": "https://github.com/vllm-project/vllm/security/advisories/GHSA-4jj7-2w2g-6q68",
+   "published": "2026-12-24T14:29:24Z",
+   "updated": "2026-12-24T14:29:24Z",
+   "summary": "Repository vllm-project/vllm. Severity medium. Packages: vllm. ## Severity - **Severity:** Moderate - **CVSS v3.1:** `CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H` (6.5) - **CWE:** CWE-400 (Uncontrolled Resource Consumption), CWE-407 (Inefficient Algorithmic Complexity) ## Affected - **Package** `vllm` on PyPI - **Affected versions** `>= 0.11.1, < 0.34.0` - **First patched version** `0.34.0` ## Su…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-wr27-mx79-rg6c: Tokenizer-valid out-of-range allowed_token_ids causes cross-request token allowlist bypass in vLLM Model Runner V2",
+   "link": "https://github.com/vllm-project/vllm/security/advisories/GHSA-wr27-mx79-rg6c",
+   "published": "2026-12-24T14:29:22Z",
+   "updated": "2026-12-24T14:29:22Z",
+   "summary": "Repository vllm-project/vllm. Severity low. Packages: vllm. ## Summary vLLM `0.25.1` validates client-controlled `allowed_token_ids` against the tokenizer length instead of the model's effective generation output vocabulary. Multimodal tokenizers can include input-only tokens that have no corresponding output column. In the CUDA Model Runner V2 sampler, this mismatch could interfere with the token…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-jcv2-h4xr-p9rv: Remote DoS + silent integrity failure in the V2 runner's UVA input path under GPU Confidential Computing",
+   "link": "https://github.com/vllm-project/vllm/security/advisories/GHSA-jcv2-h4xr-p9rv",
+   "published": "2026-12-24T11:20:15Z",
+   "updated": "2026-12-24T11:20:15Z",
+   "summary": "Repository vllm-project/vllm. Severity medium. Packages: vLLM. ## Summary When Model Runner V2 runs with NVIDIA GPU Confidential Computing enabled, it can read stale inputs and silently return incorrect inference results. With asynchronous scheduling enabled, stale inputs can also cause the inference engine to exit. In the reported configuration, a single valid request from an unprivileged remote …",
+   "cves": []
+  },
+  {
+   "title": "GHSA-92r7-2f3m-h55v: MCP gateway /token endpoint redeemed ciphertext from other proxy features as authorization codes",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-92r7-2f3m-h55v",
+   "published": "2026-12-23T22:50:52Z",
+   "updated": "2026-12-23T22:50:52Z",
+   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Summary The MCP gateway issues OAuth authorization codes that are encrypted with the proxy's salt key and redeemed at `POST /token`, which takes no credentials. The endpoint accepted a code after checking only its `llm_gcode_` string prefix and decrypting it with the same cipher the proxy uses for other stored values. Ciphertext pro…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-5vhm-jqff-fx7h: Unauthenticated virtual API key issuance via the /sso/callback CLI session-token short-circuit",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-5vhm-jqff-fx7h",
+   "published": "2026-12-23T21:59:46Z",
+   "updated": "2026-12-23T21:59:46Z",
+   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Summary Before version 1.77.5, the LiteLLM proxy treated any `GET /sso/callback` request whose `state` parameter began with the `litellm-session-token:` prefix as a CLI login, and it minted a virtual API key before any SSO authentication ran. The key's value was taken straight from the attacker-supplied state parameter, so an unauth…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-3vc8-qc33-7g2j: mcp-server-git: git_remote leaks credentials in ext:: remote-helper commands",
+   "link": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3vc8-qc33-7g2j",
+   "published": "2026-12-18T07:27:43Z",
+   "updated": "2026-12-18T07:27:43Z",
+   "summary": "Repository modelcontextprotocol/servers. Severity low. Packages: mcp-server-git. ### Summary `git_remote` runs remote URLs through `redact_url()`, which strips ` ::` prefixes and redacts the remainder as a URL. When a remote uses an `ext::` shell command (for example `ext::sh -c '... --token %S'`), no URL pattern matches, so the full command and any credential arguments are returned in plain text …",
+   "cves": []
+  },
+  {
+   "title": "GHSA-rppc-7pwm-qf4p: server-filesystem: read_text_file with head or tail takes time quadratic in the file size",
+   "link": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-rppc-7pwm-qf4p",
+   "published": "2026-12-18T07:27:24Z",
+   "updated": "2026-12-18T07:27:25Z",
+   "summary": "Repository modelcontextprotocol/servers. Severity low. Packages: @modelcontextprotocol/server-filesystem. ### Summary In `@modelcontextprotocol/server-filesystem` through 2.4.3, `read_text_file` with `head` or `tail` took time quadratic in the size of the file it read. On a file with very long lines, or no line break at all, one call held the server at 100% CPU for tens of seconds to minutes: `hea…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-pr9m-xfj5-j534: Unauthenticated proxy_admin takeover via failed-authentication spend-log query injection",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-pr9m-xfj5-j534",
+   "published": "2026-12-18T07:16:12Z",
+   "updated": "2026-12-18T07:16:12Z",
+   "summary": "Repository BerriAI/litellm. Severity critical. Packages: litellm. ### Summary This advisory is not a separate vulnerability. It covers the unauthenticated path to the issue described in [GHSA-w3rf-r5cc-8jcg](https://github.com/berriAI/litellm/security/advisories/GHSA-w3rf-r5cc-8jcg), where that issue could be reached by a request that failed authentication, with no credentials. We closed off this …",
+   "cves": []
+  },
+  {
+   "title": "GHSA-6g5v-v6mm-qqfv: Mixed-case form Content-Type header lets any virtual key bypass request body checks and read the proxy's credentials",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv",
+   "published": "2026-12-18T07:16:00Z",
+   "updated": "2026-12-18T07:16:00Z",
+   "summary": "Repository BerriAI/litellm. Severity critical. Packages: litellm. ### Private registry This issue was under a two-week embargo, and during that time the fix was available only in LiteLLM images from our [private registry](https://docs.litellm.ai/blog/litellm-private-registry). Deployments running `v1.108.23-lts-enterprise.1`, `v1.112.1-enterprise.1`, or a later private registry image already have …",
+   "cves": []
+  },
+  {
+   "title": "GHSA-w3rf-r5cc-8jcg: Authenticated spend-log query injection yields proxy_admin, and a custom_code guardrail escapes its sandbox to the container",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-w3rf-r5cc-8jcg",
+   "published": "2026-12-18T07:15:47Z",
+   "updated": "2026-12-18T07:15:47Z",
+   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Private registry This issue was under a two-week embargo, and during that time the fix was available only in LiteLLM images from our [private registry](https://docs.litellm.ai/blog/litellm-private-registry). Deployments running `v1.108.23-lts-enterprise.1`, `v1.112.1-enterprise.1`, or a later private registry image already have the …",
+   "cves": []
+  },
+  {
+   "title": "GHSA-9wxp-g93x-vmcv: Unauthenticated requests can add arbitrary spend to the proxy's ledger through a guardrail cost in request metadata",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-9wxp-g93x-vmcv",
+   "published": "2026-12-18T07:15:34Z",
+   "updated": "2026-12-18T07:15:34Z",
+   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Private registry This issue was under a two-week embargo, and during that time the fix was available only in LiteLLM images from our [private registry](https://docs.litellm.ai/blog/litellm-private-registry). Deployments running `v1.108.23-lts-enterprise.1`, `v1.112.1-enterprise.1`, or a later private registry image already have the …",
+   "cves": []
+  },
+  {
+   "title": "GHSA-p8hg-wgxh-3m7x: OAuth endpoints taken from an MCP server's discovery document let unauthenticated callers send proxy requests to internal hosts",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-p8hg-wgxh-3m7x",
+   "published": "2026-12-18T07:15:20Z",
+   "updated": "2026-12-18T07:15:20Z",
+   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Private registry This issue was under a two-week embargo, and during that time the fix was available only in LiteLLM images from our [private registry](https://docs.litellm.ai/blog/litellm-private-registry). Deployments running `v1.108.23-lts-enterprise.1`, `v1.112.1-enterprise.1`, or a later private registry image already have the …",
+   "cves": []
+  },
+  {
+   "title": "GHSA-4qv7-pqh5-76j2: OAuth2 Proxy sign-in lets internal users read other users' spend logs and activity",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-4qv7-pqh5-76j2",
+   "published": "2026-12-16T22:23:45Z",
+   "updated": "2026-12-16T22:23:45Z",
+   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary When `general_settings.enable_oauth2_proxy_auth` is on, the proxy takes the user's identity from the headers set by OAuth2 Proxy. The proxy used the user's role from the database to decide which routes the request could reach, but the request object passed on to the endpoint did not carry that role. The spend, tag, and act…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-c66c-rh2j-r8qc: Organization admins can delete global proxy admin accounts through /user/delete",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-c66c-rh2j-r8qc",
+   "published": "2026-12-16T22:23:37Z",
+   "updated": "2026-12-16T22:23:37Z",
+   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary An organization admin can delete users who belong only to organizations they administer. `POST /user/delete` and bulk user deletion decided this from the target's organization memberships alone and did not look at the target's global role. If a user with the `proxy_admin` or `proxy_admin_viewer` role belonged only to organ…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-4m97-2326-7ghj: x-litellm-mcp-debug header discloses the full upstream URL of MCP servers to unauthorized callers",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-4m97-2326-7ghj",
+   "published": "2026-12-16T22:23:28Z",
+   "updated": "2026-12-16T22:23:28Z",
+   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary When a request to a LiteLLM MCP endpoint carries the header `x-litellm-mcp-debug: true`, the proxy adds diagnostic headers to its response. One of them, `x-mcp-debug-outbound-url`, contained the full configured URL of the upstream MCP server, including its path and query string. The debug headers were built before the prox…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-cj9v-83wf-546w: Onboarding invitation links stay valid until the end of the UTC day they expire on",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-cj9v-83wf-546w",
+   "published": "2026-12-16T22:23:19Z",
+   "updated": "2026-12-16T22:23:19Z",
+   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary An onboarding invitation is stored with an exact expiry time, seven days after it is created. `/onboarding/get_token` and `/onboarding/claim_token` compared only the calendar date of that expiry with the current UTC date, so an invitation was still accepted after its expiry time, until midnight UTC on the same day. A link …",
+   "cves": []
+  },
+  {
+   "title": "GHSA-hpwv-qgxp-c4rw: /v2/user/info shows a team admin every team that a member of their team belongs to",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-hpwv-qgxp-c4rw",
+   "published": "2026-12-16T22:23:11Z",
+   "updated": "2026-12-16T22:23:11Z",
+   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary A team admin can look up a user with `GET /v2/user/info` when that user is a member of a team they administer. The response included the user's full list of team IDs, not only the teams the caller shares with them. A team admin who shared one team with a user could therefore see every other team that user belongs to. For a…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-hhhc-pw35-9c3m: Non-admin users can opt their keys out of default-on guardrails with opted_out_global_guardrails",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-hhhc-pw35-9c3m",
+   "published": "2026-12-16T22:23:02Z",
+   "updated": "2026-12-16T22:23:02Z",
+   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary A guardrail configured with `default_on: true` runs on every request. Key metadata has two settings that can skip such guardrails, `disable_global_guardrails` and `opted_out_global_guardrails`. Only proxy admins could set `disable_global_guardrails`, but that check did not cover `opted_out_global_guardrails`. A non-admin u…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-66f6-xwjj-2w44: Custom auth with custom_auth_run_common_checks does not enforce a key's model list",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-66f6-xwjj-2w44",
+   "published": "2026-12-16T22:22:48Z",
+   "updated": "2026-12-16T22:22:48Z",
+   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary With custom auth, the function you supply returns a `UserAPIKeyAuth` object for each request, and that object can carry a `models` list that limits which models the key may call. Setting `general_settings.custom_auth_run_common_checks: true` is documented as applying the proxy's standard checks to that object, including th…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-j6xq-gq5v-jr64: /models lists every model on the proxy for a personal key created without a model list",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-j6xq-gq5v-jr64",
+   "published": "2026-12-16T22:22:33Z",
+   "updated": "2026-12-16T22:22:33Z",
+   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary An internal user can be limited to a set of models. When such a user created a personal key without a model list, the models endpoints, such as `/models` and `/v1/models`, answered that key with every model configured on the proxy. The listing looked only at the key's and the team's model lists and did not apply the owning…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-jq5f-ffpw-xj7v: Non-admin users can bypass a key's model list by setting the key's config field",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-jq5f-ffpw-xj7v",
+   "published": "2026-12-16T22:22:24Z",
+   "updated": "2026-12-16T22:22:24Z",
+   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary A virtual key can be limited to a list of models. Keys also have a deprecated `config` field, and the proxy skipped the key's model list check whenever that field was not empty. `POST /key/generate`, `POST /key/update`, and `POST /key/regenerate` accepted `config` from any caller allowed to create or edit the key, includin…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-32cr-5g4j-jxgv: /user/info returns a team's encrypted logging callback credentials to any team member",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-32cr-5g4j-jxgv",
+   "published": "2026-12-16T22:22:16Z",
+   "updated": "2026-12-16T22:22:16Z",
+   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary A team can have its own logging callbacks, with credentials stored encrypted in the team's metadata. Reading them through `GET /team/{team_id}/callback` requires more than ordinary team membership. `GET /user/info` returns the caller's teams, and it included each team's metadata as stored, callback settings included. Any m…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-64mg-x7c3-hgj7: Team admins can read back the ciphertext of a chosen value from POST /model/new",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-64mg-x7c3-hgj7",
+   "published": "2026-12-16T22:22:02Z",
+   "updated": "2026-12-16T22:22:02Z",
+   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary On a proxy that stores models in the database, a team admin can add a model for their own team with `POST /model/new`. The proxy encrypts every string in the model's `litellm_params` with its salt key before storing it. The response to a team admin returned the stored row without redacting those values, so a team admin cou…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-9g9p-q4rr-2ch5: Exact response cache returns cached responses to callers on other teams",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-9g9p-q4rr-2ch5",
+   "published": "2026-12-16T22:21:53Z",
+   "updated": "2026-12-16T22:21:53Z",
+   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary When response caching is enabled, the proxy stores each response under a cache key built from the request, such as the model, the messages, and the other request parameters. For the exact cache, that key did not include who made the request. Two callers with different keys, teams, or organizations who sent the same request…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-3r6x-69x7-386g: Project vector store allowlists are accepted but not enforced on requests",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-3r6x-69x7-386g",
+   "published": "2026-12-16T22:21:37Z",
+   "updated": "2026-12-16T22:21:37Z",
+   "summary": "Repository BerriAI/litellm. Severity low. Packages: litellm. ### Summary `/project/new` and `/project/update` accept an `object_permission` for a project, which can list the vector stores that keys in the project may use. The proxy stored this setting, but it did not load it when it authenticated a request. The vector store access check looked only at the key's and the team's permissions, so the p…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-88j6-m55w-9whj: Lakera guardrail ignores Lakera's flagged verdict when category thresholds are set",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-88j6-m55w-9whj",
+   "published": "2026-12-16T22:21:28Z",
+   "updated": "2026-12-16T22:21:28Z",
+   "summary": "Repository BerriAI/litellm. Severity low. Packages: litellm. ### Summary The Lakera guardrail blocks a request when Lakera's response marks it as `flagged`. The guardrail also accepts `category_thresholds`, which let you set your own score threshold for the `jailbreak` and `prompt_injection` categories. Once any threshold was configured, the guardrail only compared those category scores and stoppe…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-grcm-25j3-jhgf: Organization admins can read the audit log of the whole proxy through /audit",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-grcm-25j3-jhgf",
+   "published": "2026-12-16T22:21:20Z",
+   "updated": "2026-12-16T22:21:20Z",
+   "summary": "Repository BerriAI/litellm. Severity low. Packages: litellm. ### Summary `GET /audit` and `GET /audit/{id}` return the proxy's audit log. These routes were reachable by organization admins, a role that is limited to one organization, and the endpoints did not check the caller's role or limit the results to the caller's organization. An organization admin could list and read audit entries for every…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-qrcj-4j5h-p4h3: Approved team-submitted guardrails could read proxy secrets and receive other teams' requests",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-qrcj-4j5h-p4h3",
+   "published": "2026-12-16T22:21:11Z",
+   "updated": "2026-12-16T22:21:11Z",
+   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Summary A team can submit a guardrail with `POST /guardrails/register`, and it becomes active once a proxy admin approves it. Two problems affected these guardrails after approval. First, the proxy resolved `os.environ/NAME` references in the guardrail's `api_key` and `api_base` from its own environment. This lookup is meant for con…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-xxg4-3v2c-w2vc: SAP service key sent as api_key in a request lets callers send proxy requests to arbitrary hosts",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-xxg4-3v2c-w2vc",
+   "published": "2026-12-16T22:21:02Z",
+   "updated": "2026-12-16T22:21:02Z",
+   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Summary The SAP Generative AI Hub provider reads its `api_key` as a JSON SAP service key, which contains the URLs the proxy requests a token from and sends model requests to. The proxy accepted an `api_key` in the request body for `sap/*` models even when `general_settings.allow_client_side_credentials` was off, and it used that val…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-3j2q-w3f4-h3qp: Langfuse pass-through follows redirects to internal hosts when a key or team sets its own Langfuse host",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-3j2q-w3f4-h3qp",
+   "published": "2026-12-16T22:20:21Z",
+   "updated": "2026-12-16T22:20:21Z",
+   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Summary The `/langfuse/*` pass-through route forwards requests to a Langfuse host. A key or team can supply its own host through the `langfuse_host`, `langfuse_public_key`, and `langfuse_secret_key` callback settings. The proxy checked that host before sending the request and refused private and internal addresses, but it then follo…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-f67f-9557-458c: Pass-through endpoints with a non-boolean auth value such as \"true\" accept unauthenticated requests",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-f67f-9557-458c",
+   "published": "2026-12-16T22:20:12Z",
+   "updated": "2026-12-16T22:20:12Z",
+   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Summary A pass-through endpoint defined under `general_settings.pass_through_endpoints` in the config file has an `auth` setting that controls whether callers need a LiteLLM key. The proxy read this setting one way when it registered the route and another way when it handled a request. A value such as `auth: \"true\"`, `auth: \"yes\"`, …",
+   "cves": []
+  },
+  {
+   "title": "GHSA-jf5m-38r6-hv7v: Responses API requests that name a toolset can call tools on MCP servers the key was not granted",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-jf5m-38r6-hv7v",
+   "published": "2026-12-16T22:20:02Z",
+   "updated": "2026-12-16T22:20:02Z",
+   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Summary A virtual key can be granted an MCP toolset, which is a saved group of tools from one or more MCP servers. On `POST /v1/responses`, a request can name the toolsets and MCP servers it wants the model to use. When a request named a toolset the key was granted together with another registered MCP server, the proxy checked the k…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-4gmp-6c2c-jx7g: Stdio MCP servers set to true_passthrough accept tool calls without authentication",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-4gmp-6c2c-jx7g",
+   "published": "2026-12-16T22:19:52Z",
+   "updated": "2026-12-16T22:19:52Z",
+   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Summary Setting `auth_type: true_passthrough` on an MCP server tells the proxy to skip its own authentication and forward the caller's token to the upstream MCP server, which is expected to authenticate the caller. A stdio MCP server is a local command that the proxy runs, so there is no upstream to do that. As a result, requests to…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-4433-x472-8jp4: Non-admin users can create keys owned by other users when the proxy runs in Python's optimized mode",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-4433-x472-8jp4",
+   "published": "2026-12-16T22:19:40Z",
+   "updated": "2026-12-16T22:19:40Z",
+   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Summary When a non-admin user calls `POST /key/generate` with a `user_id`, the proxy checks that the `user_id` is the caller's own. That check was written as a Python `assert` statement, and Python removes `assert` statements when it runs in optimized mode, which is enabled with `python -O` or the `PYTHONOPTIMIZE` environment variab…",
+   "cves": []
+  }
+ ]
+}

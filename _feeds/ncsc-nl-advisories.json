@@ -1,0 +1,241 @@
+{
+ "id": "ncsc-nl-advisories",
+ "name": "NCSC-NL beveiligingsadviezen",
+ "kind": "authority",
+ "format": "rss",
+ "for": [
+  "cyber",
+  "watch"
+ ],
+ "covers": "NCSC-NL beveiligingsadviezen",
+ "source": "https://advisories.ncsc.nl/rss/advisories",
+ "fetched_at": "2026-12-28T02:21:23Z",
+ "status": "ok",
+ "items_total": 25,
+ "items_14d": 25,
+ "newest": "2026-12-24T13:05:16Z",
+ "items": [
+  {
+   "title": "NCSC-2026-0600 [1.00] [M/H] Kwetsbaarheden verholpen in IBM Langflow OSS",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0600",
+   "published": "2026-12-24T13:05:16Z",
+   "updated": null,
+   "summary": "IBM heeft meerdere kwetsbaarheden verholpen in IBM Langflow OSS versies 1.0.0 tot en met 1.13.1. De kwetsbaarheden in IBM Langflow OSS betreffen onder andere: - Command injection door onvoldoende neutralisatie van speciale tekens in commando's, waardoor aanvallers willekeurige OS-commando's kunnen uitvoeren. - Remote code execution (RCE) door onvoldoende controle over het genereren en uitvoeren va…",
+   "cves": []
+  },
+  {
+   "title": "NCSC-2026-0599 [1.00] [M/H] Kwetsbaarheden verholpen in Apple iOS en iPadOS",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0599",
+   "published": "2026-12-24T12:43:11Z",
+   "updated": null,
+   "summary": "Apple heeft kwetsbaarheden verholpen in iOS en iPadOS, specifiek in de MobileBackup feature, certificaatvalidatie en Private Relay functionaliteit. De eerste kwetsbaarheid betreft een SQL-injectie in de MobileBackup feature, waarbij kwaadaardige SQLite databases tijdens back-up processen kunnen leiden tot het uitvoeren van willekeurige code. De tweede kwetsbaarheid betreft een probleem met certifi…",
+   "cves": []
+  },
+  {
+   "title": "NCSC-2026-0598 [1.00] [M/H] Kwetsbaarheden verholpen in Tanium producten",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0598",
+   "published": "2026-12-24T12:32:50Z",
+   "updated": null,
+   "summary": "Tanium heeft meerdere kwetsbaarheden verholpen in verschillende componenten van haar product suite, waaronder Engage, Cloud Workloads, Enforce, Client Management, Tanium Server, Comply, Performance, Investigate, Reveal, Deploy, Provision, Automate en Threat Response. Van de 22 kwetsbaarheden hebben er vijf een CVSS-score van 8.0 tot 8.8. Geen van deze vijf kwetsbaarheden kan zonder authenticatie o…",
+   "cves": []
+  },
+  {
+   "title": "NCSC-2026-0597 [1.00] [H/H] kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0597",
+   "published": "2026-12-24T08:45:19Z",
+   "updated": null,
+   "summary": "IBM heeft 27 kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access. De kwetsbaarheden treffen IBM Security Verify Access versies 10.0 tot en met 10.0.9.4 Interim Fix 001 en IBM Verify Identity Access versies 11.0 tot en met 11.0.3.2 Interim Fix 001. Van de 27 kwetsbaarheden hebben er vijf een CVSS-score van 9.0 of hoger. De CVSS-scores variëren van 2.9 tot 9.8. De vi…",
+   "cves": []
+  },
+  {
+   "title": "NCSC-2026-0596 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Photoshop",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0596",
+   "published": "2026-12-23T12:22:36Z",
+   "updated": null,
+   "summary": "Adobe heeft 2 kwetsbaarheden verholpen in Adobe Photoshop voor Windows en macOS. Het gaat om Adobe Photoshop 2027 28.0 en eerder en Adobe Photoshop 2026 27.11.1 en eerder. De kwetsbaarheden met kenmerk CVE-2026-140227 en CVE-2026-140228 bevinden zich in Adobe Photoshop en betreffen een out-of-bounds write en een stack-based buffer overflow. Een kwaadwillende met lokale toegang tot de onderliggende…",
+   "cves": [
+    "CVE-2026-140227",
+    "CVE-2026-140228"
+   ]
+  },
+  {
+   "title": "NCSC-2026-0595 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Experience Manager en Adobe Experience Manager Forms",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0595",
+   "published": "2026-12-23T12:19:53Z",
+   "updated": null,
+   "summary": "Adobe heeft meerdere kwetsbaarheden verholpen in Adobe Experience Manager en Adobe Experience Manager Forms. Adobe heeft beveiligingsupdates uitgebracht voor Adobe Experience Manager (AEM) en Adobe Experience Manager Forms. In totaal heeft Adobe 44 kwetsbaarheden verholpen. Hiervan zijn drie kwetsbaarheden als kritiek beoordeeld, twee als hoog en 39 als gemiddeld. De kwetsbaarheden kunnen onder an…",
+   "cves": []
+  },
+  {
+   "title": "NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0594",
+   "published": "2026-12-19T14:56:24Z",
+   "updated": null,
+   "summary": "Mitel heeft meerdere kwetsbaarheden verholpen in Mitel MiCollab, specifiek in de componenten: NuPoint Unified Messaging; Audio; Web; Video Conferencing (AWV) en de MiCollab Client Service Van de vijftien kwetsbaarheden in Mitel MiCollab hebben CVE-2026-155120 en CVE-2026-155121 de hoogste CVSS 3.1-score van 10.0. Via beide kwetsbaarheden kan een aanvaller zonder authenticatie of gebruikersinteract…",
+   "cves": [
+    "CVE-2026-155120",
+    "CVE-2026-155121"
+   ]
+  },
+  {
+   "title": "NCSC-2026-0593 [1.00] [M/H] Kwetsbaarheid verholpen in Keycloak",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0593",
+   "published": "2026-12-18T13:11:17Z",
+   "updated": null,
+   "summary": "Red Hat heeft een kwetsbaarheid verholpen in Keycloak. De kwetsbaarheid bevindt zich in de afhandeling van de identity provider broker login flow, waarbij Keycloak niet bijhoudt welke gebruiker de flow heeft afgerond. De kwetsbaarheid treft omgevingen die gebruikmaken van externe identity brokering. Het gaat om upstream Keycloak 26.8.2, Red Hat build of Keycloak 26.4 en 26.6 en Red Hat Single Sign…",
+   "cves": []
+  },
+  {
+   "title": "NCSC-2026-0592 [1.00] [M/H] Kwetsbaarheid verholpen in Node.js",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0592",
+   "published": "2026-12-18T10:36:59Z",
+   "updated": null,
+   "summary": "Node.js Foundation heeft een kwetsbaarheid verholpen in Node.js versies 26.x en 27.x. De kwetsbaarheid betreft een use-after-free in de JSON parser van de V8 JavaScript-engine. Een niet-geauthenticeerde aanvaller kan de kwetsbaarheid op afstand misbruiken door speciaal geprepareerde, ongeldig gevormde JSON-data aan een kwetsbare applicatie aan te bieden. Succesvol misbruik kan leiden tot een crash…",
+   "cves": []
+  },
+  {
+   "title": "NCSC-2026-0591 [1.00] [H/H] Kwetsbaarheid verholpen in SonicWall SMA 1000 Series",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0591",
+   "published": "2026-12-18T10:31:53Z",
+   "updated": null,
+   "summary": "SonicWall heeft een kritieke kwetsbaarheid bekendgemaakt in SonicWall Secure Mobile Access (SMA) 1000 Series. De kwetsbaarheid treft de modellen 6210, 7210 en 8200v met firmwareversie 12.4.3-03670 en oudere 12.4.x-versies. SonicWall meldt vermoedelijke pogingen tot misbruik van de kwetsbaarheid. Voor succesvol misbruik moet de kwaadwillende netwerktoegang hebben tot de beheerinterface. Succesvol m…",
+   "cves": []
+  },
+  {
+   "title": "NCSC-2026-0590 [1.00] [M/H] Kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0590",
+   "published": "2026-12-18T09:03:47Z",
+   "updated": null,
+   "summary": "VMware heeft meerdere kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter. Van de twaalf kwetsbaarheden in de reeks CVE-2026-149556 tot en met CVE-2026-149567 geeft Broadcom er drie de hoogste CVSS 3.1-basisscore van 9.3. Bij elk van deze drie kan een aanvaller met lokale beheerdersrechten in een virtuele machine zonder verdere gebruikersinteractie code uitvoeren op het hostsysteem. …",
+   "cves": [
+    "CVE-2026-149556",
+    "CVE-2026-149567"
+   ]
+  },
+  {
+   "title": "NCSC-2026-0589 [1.00] [M/H] Kwetsbaarheid verholpen in Ping Identity PingAM",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0589",
+   "published": "2026-12-18T08:08:29Z",
+   "updated": null,
+   "summary": "Ping Identity heeft een kwetsbaarheid verholpen in PingAM. De kwetsbaarheid treft standaard, niet-geharde self-hosted omgevingen van PingAM, waaronder standalone PingAM met PingIDM en ForgeOps-omgevingen, als self-service registratie in de top-level realm beschikbaar is gesteld. Het gaat om PingAM 7.0.0 tot en met 8.1.1. De kwetsbaarheid met kenmerk CVE-2026-133146 heeft een CVSS-score van 9.5 en …",
+   "cves": [
+    "CVE-2026-133146"
+   ]
+  },
+  {
+   "title": "NCSC-2026-0588 [1.00] [M/H] Kwetsbaarheden verholpen in PHP",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0588",
+   "published": "2026-12-17T15:08:50Z",
+   "updated": null,
+   "summary": "De PHP-group heeft 15 kwetsbaarheden verholpen in PHP. De kwetsbaarheden treffen verschillende versies van PHP 8.2, 8.3, 8.4, 8.5 en 8.6. Van de 15 kwetsbaarheden heeft het PHP-ontwikkelteam er vijf als kritiek aangemerkt. De kwetsbaarheden hebben CVSS-basisscores variërend van 5.3 tot 9.3. Volgens de CVSS-vectoren kunnen alle 15 kwetsbaarheden via het netwerk worden misbruikt zonder vooraf vereis…",
+   "cves": []
+  },
+  {
+   "title": "NCSC-2026-0585 [1.02] [H/H] Kwetsbaarheden verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0585",
+   "published": "2026-12-17T14:12:53Z",
+   "updated": null,
+   "summary": "Cisco heeft vijf kwetsbaarheden verholpen in Cisco Secure Firewall Adaptive Security Appliance (ASA) en Secure Firewall Threat Defense (FTD). De kwetsbaarheden bevinden zich in de VPN-webserver en de authenticatiefunctionaliteit van Remote Access SSL VPN. Een kwaadwillende kan de kwetsbaarheden misbruiken om willekeurige code met rootrechten uit te voeren, authenticatie te omzeilen, VPN-sessies ov…",
+   "cves": []
+  },
+  {
+   "title": "NCSC-2026-0550 [1.01] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
+   "published": "2026-12-17T14:03:03Z",
+   "updated": null,
+   "summary": "Microsoft heeft kwetsbaarheden verholpen in .NET Framework en in de Windows HTTP.sys component. De kwetsbaarheid met kenmerk CVE-2026-142748 heeft een CVSS-score van 9.8 en betreft code-injectie binnen de dynamische compilatiefunctionaliteit van ASP.NET. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om willekeurige code uit te voeren op een kwetsbare IIS-server…",
+   "cves": [
+    "CVE-2026-142748"
+   ]
+  },
+  {
+   "title": "NCSC-2026-0587 [1.00] [H/H] Kwetsbaarheid verholpen in Barracuda Email Security Gateway",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0587",
+   "published": "2026-12-17T13:01:13Z",
+   "updated": null,
+   "summary": "Barracuda heeft een kritieke kwetsbaarheid verholpen in Barracuda Email Security Gateway (ESG). De kwetsbaarheid treft firmwareversies 9.4.x en ouder. Barracuda heeft succesvol misbruik van de kwetsbaarheid waargenomen op een beperkt aantal ESG-appliances. De kwetsbaarheid met kenmerk CVE-2026-151754, met CVSS-score 9.2, betreft OS-command-injectie in de webinterface van ESG. Een kwaadwillende kan…",
+   "cves": [
+    "CVE-2026-151754"
+   ]
+  },
+  {
+   "title": "NCSC-2026-0586 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Fusion Middleware",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0586",
+   "published": "2026-12-17T07:14:48Z",
+   "updated": null,
+   "summary": "Oracle heeft 62 kwetsbaarheden verholpen in Oracle Fusion Middleware, waarvan er 36 zonder authenticatie op afstand via het netwerk kunnen worden misbruikt. De kwetsbaarheden treffen onder meer Oracle Forms, Oracle Internet Directory, Oracle Managed File Transfer, Service Delivery Platform en Oracle Business Process Management Suite. Van de 62 kwetsbaarheden hebben er elf een CVSS-score van 9.0 of…",
+   "cves": []
+  },
+  {
+   "title": "NCSC-2026-0569 [1.01] [M/H] Kwetsbaarheden verholpen in Apple MacOS",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0569",
+   "published": "2026-12-16T15:39:18Z",
+   "updated": null,
+   "summary": "Apple heeft meerdere kwetsbaarheden verholpen in macOS Golden Gate 27.3, macOS Sequoia 15.8.4 en macOS Tahoe 26.7.4. Daarnaast zijn beveiligingsproblemen aangepakt in Safari 27.3. De beveiligingsupdates verhelpen uiteenlopende kwetsbaarheden in verschillende systeemonderdelen en applicaties, waaronder onvoldoende validatie van symbolische koppelingen, onjuiste autorisatie- en permissiecontroles, o…",
+   "cves": []
+  },
+  {
+   "title": "NCSC-2026-0584 [1.00] [M/H] Kwetsbaarheden verholpen in Apple iOS en iPadOS",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0584",
+   "published": "2026-12-16T15:31:07Z",
+   "updated": null,
+   "summary": "Apple heeft meerdere kwetsbaarheden verholpen in iOS 27.3 en iPadOS 27.3. Daarnaast zijn beveiligingsproblemen aangepakt in iOS 26.7.4 en iPadOS 26.7.4. De beveiligingsupdates verhelpen uiteenlopende kwetsbaarheden in verschillende systeemonderdelen, waaronder autorisatie- en permissieproblemen, out-of-bounds lees- en schrijfbewerkingen, buffer- en stack overflows, integer overflows en underflows,…",
+   "cves": []
+  },
+  {
+   "title": "NCSC-2026-0583 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hospitality Applications",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0583",
+   "published": "2026-12-16T14:57:04Z",
+   "updated": null,
+   "summary": "Oracle heeft 7 kwetsbaarheden verholpen in Oracle Hospitality Applications. Twee daarvan kunnen zonder inloggegevens op afstand worden misbruikt, deze zitten in OPERA 5 Property Services en in Cruise Shipboard Property Management (SPMS). Kwetsbaar zijn OPERA 5 versie 5.6.27.0 tot en met 5.6.28.3 en SPMS versie 23.3.4 tot en met 23.3.6 Van de 7 kwetsbaarheden heeft er 1 een CVSS-score van 9.0 of ho…",
+   "cves": []
+  },
+  {
+   "title": "NCSC-2026-0582 [1.00] [M/H] Kwetsbaarheden verholpen in diverse Oracle producten",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0582",
+   "published": "2026-12-16T14:55:31Z",
+   "updated": null,
+   "summary": "Oracle heeft 6 kwetsbaarheden verholpen in Oracle Autonomous Database Serverless, Oracle Application Testing Suite en Oracle Utilities Applications. Daarvan kunnen 4 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. Het gaat om de volgende producten en versies: - Oracle Autonomous Database Serverless 26.9.4.1-26ai en 26.9.4.2 - Oracle Application Testing Suite 13.3.0…",
+   "cves": []
+  },
+  {
+   "title": "NCSC-2026-0581 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Virtualization",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0581",
+   "published": "2026-12-16T14:16:28Z",
+   "updated": null,
+   "summary": "Oracle heeft 15 kwetsbaarheden verholpen in Oracle Virtualization. Daarvan kunnen 4 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. Alle kwetsbaarheden bevinden zich in de component Core van Oracle VM VirtualBox. Het gaat om Oracle VM VirtualBox 7.2.22. De 4 kwetsbaarheden die zonder authenticatie op afstand misbruikt kunnen worden, zijn CVE-2026-127413, CVE-2026-1…",
+   "cves": [
+    "CVE-2026-127413"
+   ]
+  },
+  {
+   "title": "NCSC-2026-0580 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Siebel CRM",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0580",
+   "published": "2026-12-16T14:13:46Z",
+   "updated": null,
+   "summary": "Oracle heeft 19 kwetsbaarheden verholpen in Oracle Siebel CRM. Daarvan kunnen 12 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. De zwaarste kwetsbaarheden bevinden zich onder meer in Siebel CRM Deployment en Siebel CRM Development. Het gaat om Siebel CRM Deployment en Siebel CRM Development 17.0 tot en met 26.10. Van de 19 kwetsbaarheden hebben er 2 een CVSS-score…",
+   "cves": []
+  },
+  {
+   "title": "NCSC-2026-0579 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle PeopleSoft Enterprise",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0579",
+   "published": "2026-12-16T14:08:07Z",
+   "updated": null,
+   "summary": "Oracle heeft 13 kwetsbaarheden verholpen in Oracle PeopleSoft. Daarvan kunnen 4 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. Het gaat om PeopleSoft Enterprise PeopleTools 8.61 tot en met 8.63. De kwetsbaarheden hebben een CVSS-score van 2.3 tot en met 8.1. De hoogste score is toegekend aan CVE-2026-133949 en CVE-2026-114938. De Oracle-publicatie bevat geen speci…",
+   "cves": [
+    "CVE-2026-114938",
+    "CVE-2026-133949"
+   ]
+  },
+  {
+   "title": "NCSC-2026-0578 [1.00] [M/H] Kwetsbaarheid verholpen in Oracle Financial Services",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0578",
+   "published": "2026-12-16T14:04:03Z",
+   "updated": null,
+   "summary": "Oracle heeft een kwetsbaarheid verholpen in Oracle Financial Services Enterprise Case Management. De kwetsbaarheid treft versie 8.1.2.10 en kan zonder authenticatie op afstand via het netwerk worden misbruikt. De kwetsbaarheid met kenmerk CVE-2026-127510 heeft een CVSS-score van 7.5 en bevindt zich in de Web UI-component. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via …",
+   "cves": [
+    "CVE-2026-127510"
+   ]
+  }
+ ]
+}

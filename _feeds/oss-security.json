@@ -1,0 +1,172 @@
+{
+ "id": "oss-security",
+ "name": "oss-security mailing list",
+ "kind": "research",
+ "format": "rss",
+ "for": [
+  "cyber",
+  "watch"
+ ],
+ "covers": "oss-security mailing list",
+ "source": "https://seclists.org/rss/oss-sec.rss",
+ "fetched_at": "2026-12-28T02:21:29Z",
+ "status": "ok",
+ "items_total": 15,
+ "items_14d": 15,
+ "newest": "2026-12-28T01:34:55Z",
+ "items": [
+  {
+   "title": "CVE-2026-159183: SQL::Abstract versions from 1.69 before 2.000004 for Perl allow SQL injection via a hashref column value in insert and update",
+   "link": "https://seclists.org/oss-sec/2026/q4/1355",
+   "published": "2026-12-28T01:34:55Z",
+   "updated": null,
+   "summary": "Posted by Timothy Legge on Dec 27 ======================================================================== CVE-2026-159183 CPAN Security Group ======================================================================== CVE ID: CVE-2026-159183 Distribution: SQL-Abstract Versions: from 1.69 before 2.000004 MetaCPAN: https://metacpan.org/dist/SQL-Abstract VCS Repo: https://github.com/dbsrgits/sql-abstra…",
+   "cves": [
+    "CVE-2026-159183"
+   ]
+  },
+  {
+   "title": "[vim-security] security advisories for Vim",
+   "link": "https://seclists.org/oss-sec/2026/q4/1354",
+   "published": "2026-12-28T00:00:18Z",
+   "updated": null,
+   "summary": "Posted by Christian Brabandt on Dec 27 Hi, The following vulnerabilities have been fixed in Vim patches 9.2.1606 - 9.2.1611. All of those are of MEDIUM severity, except 9.2.1608 which is HIGH. 9.2.1606: CVE-2026-160590 [MEDIUM] code injection when opening a Ruby file https://github.com/vim/vim/security/advisories/GHSA-7xr8-23mp-36rv 9.2.1607: CVE-2026-160589 [MEDIUM] code injection when opening a …",
+   "cves": [
+    "CVE-2026-160589",
+    "CVE-2026-160590"
+   ]
+  },
+  {
+   "title": "Re: backdoor in upstream anacron since Dec 2025",
+   "link": "https://seclists.org/oss-sec/2026/q4/1353",
+   "published": "2026-12-27T13:31:39Z",
+   "updated": null,
+   "summary": "Posted by Bernd Zeimetz on Dec 27 Just with the difference that Martin is a well known (although MIA) person in the Debian community and I would sign his key without even looking at some documents. And you can search for him and find his phd and photos and more than enough ways to prove who he is. The DM who \"maintains\" anacron is rather unknown compared to that. https://nm.debian.org/person/lance…",
+   "cves": []
+  },
+  {
+   "title": "Email-MIME versions before 1.955 for Perl (11 CVEs)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1352",
+   "published": "2026-12-26T23:06:59Z",
+   "updated": null,
+   "summary": "Posted by Robert Rothenberg on Dec 26 CVE-2026-120363 Email::MIME versions from 1.943 before 1.955 for Perl return extra addresses from header_str for an encoded display name that contains \"=?\" CVE-2026-120603 Email::MIME versions before 1.955 for Perl collapse whitespace in folded Content-Type and Content-Disposition headers, hiding message parts from filters CVE-2026-120604 Email::MIME versions …",
+   "cves": [
+    "CVE-2026-120363",
+    "CVE-2026-120603",
+    "CVE-2026-120604"
+   ]
+  },
+  {
+   "title": "Email-MIME-ContentType versions before 1.029 for Perl (2 CVEs)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1351",
+   "published": "2026-12-26T23:05:09Z",
+   "updated": null,
+   "summary": "Posted by Robert Rothenberg on Dec 26 CVE-2026-120614 Email::MIME::ContentType versions from 1.023 before 1.029 for Perl allow CPU exhaustion via long parameter values when building headers CVE-2026-120617 Email::MIME::ContentType versions before 1.029 for Perl allow CPU exhaustion via headers with many parameters ======================================================================== CVE-2026-12…",
+   "cves": [
+    "CVE-2026-120614",
+    "CVE-2026-120617"
+   ]
+  },
+  {
+   "title": "MooX-Cmd for Perl (2 CVEs)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1350",
+   "published": "2026-12-26T23:03:15Z",
+   "updated": null,
+   "summary": "Posted by Robert Rothenberg on Dec 26 CVE-2026-160349 MooX::Cmd versions before 1.002 for Perl drop empty command line arguments, so an option given an empty value takes the next argument as its value CVE-2026-160350 MooX::Cmd versions before 0.009 for Perl allow argument injection via white space in a command line argument ======================================================================== C…",
+   "cves": [
+    "CVE-2026-160349",
+    "CVE-2026-160350"
+   ]
+  },
+  {
+   "title": "Re: backdoor in upstream anacron since Dec 2025",
+   "link": "https://seclists.org/oss-sec/2026/q4/1349",
+   "published": "2026-12-26T23:01:17Z",
+   "updated": null,
+   "summary": "Posted by Jeffrey Walton on Dec 26 On Sat, Dec 26, 2026 at 11:26 AM Michal Zalewski <lcamtuf () coredump cx> wrote: Small nit: in general, law enforcement does not use fake ids. The law has an exception carved out for the scenario. Law enforcement invents a persona for an investigation, and then visits an issuing agency, like a Department of Motor Vehicles, and gets a real id issued. The individua…",
+   "cves": []
+  },
+  {
+   "title": "CVE-2026-147699: Apache MINA SSHD: Improper client-side authentication",
+   "link": "https://seclists.org/oss-sec/2026/q4/1348",
+   "published": "2026-12-26T16:43:42Z",
+   "updated": null,
+   "summary": "Posted by Thomas Wolf on Dec 26 Severity: moderate CVSS 3.1: 5.9 (medium) CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N Affected versions: - Apache MINA SSHD before 2.21.0 - Apache MINA SSHD 3.0.0-M1 before 3.0.0-M8 Description: A bug in the client-side implementation in sshd-core in Apache MINA SSHD, versions < 2.21.0 and 3.0.0-M1 to 3.0.0-M7, can enable a man-in-the-middle attacker to trick the c…",
+   "cves": [
+    "CVE-2026-147699"
+   ]
+  },
+  {
+   "title": "CVE-2026-145781: Apache MINA SSHD: Server accepts multiple service requests for the same service",
+   "link": "https://seclists.org/oss-sec/2026/q4/1347",
+   "published": "2026-12-26T16:41:43Z",
+   "updated": null,
+   "summary": "Posted by Thomas Wolf on Dec 26 Severity: important CVSS 3.1: 8.1 (high) CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N Affected versions: - Apache MINA SSHD before 2.21.0 - Apache MINA SSHD 3.0.0-M1 before 3.0.0-M8 Description: Improper workflow enforcement in component sshd-core in Apache MINA SSHD, versions <= 2.20.1 and 3.0.0-M1 to 3.0.0-M7 can lead to an SSH server accepting multiple SSH_MSG_SE…",
+   "cves": [
+    "CVE-2026-145781"
+   ]
+  },
+  {
+   "title": "CVE-2026-133125: Apache MINA SSHD: Pre-auth OOM",
+   "link": "https://seclists.org/oss-sec/2026/q4/1346",
+   "published": "2026-12-26T16:39:55Z",
+   "updated": null,
+   "summary": "Posted by Thomas Wolf on Dec 26 Severity: important CVSS 3.1: 7.5 (high) CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H Affected versions: - Apache MINA SSHD before 2.21.0 - Apache MINA SSHD 3.0.0-M1 before 3.0.0-M8 Description: An out-of-memory condition in component sshd-core of Apache MINA SSHD, versions < 2.21.0 and 3.0.0-M1 to 3.0.0-M7, may lead to pre-auth DoS in SSH servers implemented using …",
+   "cves": [
+    "CVE-2026-133125"
+   ]
+  },
+  {
+   "title": "CVE-2026-124322: Apache MINA SSHD: Possible memory exhaustion in server-side SCP with WinSCP clients",
+   "link": "https://seclists.org/oss-sec/2026/q4/1345",
+   "published": "2026-12-26T16:38:06Z",
+   "updated": null,
+   "summary": "Posted by Thomas Wolf on Dec 26 Severity: moderate CVSS 3.1: 6.5 (medium) CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H Affected versions: - Apache MINA SSHD 2.5.0 before 2.21.0 - Apache MINA SSHD 3.0.0-M1 before 3.0.0-M8 Description: Possible memory exhaustion in sshd-scp in Apache MINA SSHD, versions 2.5.0 to 2.20.1 and 3.0.0-M1 to 3.0.0-M7 with WinSCP clients. Apache MINA SSHD is a library for c…",
+   "cves": [
+    "CVE-2026-124322"
+   ]
+  },
+  {
+   "title": "CVE-2026-120321: Apache MINA SSHD: File handle leak on error path in SFTP",
+   "link": "https://seclists.org/oss-sec/2026/q4/1344",
+   "published": "2026-12-26T16:36:18Z",
+   "updated": null,
+   "summary": "Posted by Thomas Wolf on Dec 26 Severity: moderate CVSS 3.1: 6.5 (medium) CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H Affected versions: - Apache MINA SSHD 1.0.0 before 2.21.0 - Apache MINA SSHD 3.0.0-M1 before 3.0.0-M8 Description: File handle leak on an error path in component sshd-sftp in Apache MINA SSHD versions 1.0.0 to 2.20.1 and 3.0.0-M1 to 3.0.0-M7 can lead to a OS file handle exhaustion…",
+   "cves": [
+    "CVE-2026-120321"
+   ]
+  },
+  {
+   "title": "CVE-2026-113878: Apache MINA SSHD: Missing critical step in gssapi-with-mic SSH authentication",
+   "link": "https://seclists.org/oss-sec/2026/q4/1343",
+   "published": "2026-12-26T16:34:27Z",
+   "updated": null,
+   "summary": "Posted by Thomas Wolf on Dec 26 Severity: important CVSS 3.1: 8.1 (high) CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N Affected versions: - Apache MINA SSHD 0.6.0 before 2.21.0 - Apache MINA SSHD 3.0.0-M1 before 3.0.0-M8 Description: Missing critical step in gssapi-with-mic SSH authentication in sshd-core in Apache MINA SSHD, versions 0.6.0 to 2.20.1 and 3.0.0-M1 to 3.0.0-M7. Apache MINA SSHD is a …",
+   "cves": [
+    "CVE-2026-113878"
+   ]
+  },
+  {
+   "title": "MIME-Lite versions before 3.039 for Perl (4 CVEs)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1342",
+   "published": "2026-12-26T16:32:34Z",
+   "updated": null,
+   "summary": "Posted by Robert Rothenberg on Dec 26 CVE-2026-118506 MIME::Lite versions before 3.039 for Perl allow text in a message part to add MIME parts via a predictable multipart boundary CVE-2026-118507 MIME::Lite versions before 3.039 for Perl allow header injection via line breaks in MIME attributes such as Filename and Type CVE-2026-118508 MIME::Lite versions before 3.039 for Perl allow CPU exhaustion…",
+   "cves": [
+    "CVE-2026-118506",
+    "CVE-2026-118507",
+    "CVE-2026-118508"
+   ]
+  },
+  {
+   "title": "CVE-2026-160301: Catalyst::Plugin::CSRFToken versions from 1.001 before 1.100 for Perl expose a stable CSRF token to a BREACH compression oracle",
+   "link": "https://seclists.org/oss-sec/2026/q4/1341",
+   "published": "2026-12-26T16:30:42Z",
+   "updated": null,
+   "summary": "Posted by Robert Rothenberg on Dec 26 ======================================================================== CVE-2026-160301 CPAN Security Group ======================================================================== CVE ID: CVE-2026-160301 Distribution: Catalyst-Plugin-CSRFToken Versions: from 1.001 before 1.100 MetaCPAN: https://metacpan.org/dist/Catalyst-Plugin-CSRFToken ...",
+   "cves": [
+    "CVE-2026-160301"
+   ]
+  }
+ ]
+}

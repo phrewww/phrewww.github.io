@@ -1,0 +1,1218 @@
+{
+ "id": "arxiv-cscr",
+ "name": "arXiv cs.CR new submissions",
+ "kind": "research",
+ "format": "rss",
+ "for": [
+  "watch"
+ ],
+ "covers": "arXiv cs.CR new submissions",
+ "source": "https://export.arxiv.org/api/query?search_query=cat:cs.CR&sortBy=submittedDate&sortOrder=descending&max_results=200",
+ "fetched_at": "2026-12-28T02:21:37Z",
+ "status": "ok",
+ "items_total": 200,
+ "items_14d": 150,
+ "newest": "2026-12-24T18:51:44Z",
+ "items": [
+  {
+   "title": "Classical Obfuscation of Quantum Channels",
+   "link": "https://arxiv.org/abs/2612.41419v1",
+   "published": "2026-12-24T18:51:44Z",
+   "updated": null,
+   "summary": "We construct a reusable, non-interactive classical obfuscator for all polynomial-size quantum circuits in the classical oracle model, assuming post-quantum one-way functions. An obfuscated program consists of a public string and hidden classical functions queried in superposition. Evaluation applies the circuit's channel with exponentially small error, even on entangled inputs, and needs no quantu…",
+   "cves": []
+  },
+  {
+   "title": "A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure Authentication in Open Banking",
+   "link": "https://arxiv.org/abs/2612.41413v1",
+   "published": "2026-12-24T18:46:06Z",
+   "updated": null,
+   "summary": "Open Banking exposes customer-permissioned accounts to licensed third parties through application programming interfaces (APIs), yet customers often authenticate with stored passwords or bearer artifacts that impersonate their holder when stolen. NIPoK-SE is a privacy-preserving framework that removes this class of credential: the customer proves knowledge of a long-term secret with a Schnorr non-…",
+   "cves": []
+  },
+  {
+   "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+   "link": "https://arxiv.org/abs/2612.41397v1",
+   "published": "2026-12-24T18:37:23Z",
+   "updated": null,
+   "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carriers each pass their own secu…",
+   "cves": []
+  },
+  {
+   "title": "Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era",
+   "link": "https://arxiv.org/abs/2612.41280v1",
+   "published": "2026-12-24T17:14:37Z",
+   "updated": null,
+   "summary": "AI agents are being given direct access to enterprise data, and one compromised identity can then take everything its role can reach, as the 2024 Snowflake and 2025 Salesloft Drift campaigns showed. Identity management and Zero Trust decide who may ask; neither bounds how much a permitted identity can extract. This paper describes headless, ontology-driven data mediation. A thin control plane bind…",
+   "cves": []
+  },
+  {
+   "title": "Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration",
+   "link": "https://arxiv.org/abs/2612.41260v1",
+   "published": "2026-12-24T17:04:47Z",
+   "updated": null,
+   "summary": "In edge-cloud systems, sharing private edge knowledge with cloud large language models (LLMs) requires balancing utility, privacy, and communication. We propose DUPLEX, a differentially private framework for edge-to-cloud knowledge sharing. Each client distills knowledge from its local small language model (SLM) into a lightweight proxy using a dynamic subspace selection algorithm. The algorithm b…",
+   "cves": []
+  },
+  {
+   "title": "Post-quantum migration of a deployed quantum-computing web platform: key-storage repair, ML-DSA attestation and remote readiness measurement",
+   "link": "https://arxiv.org/abs/2612.41225v1",
+   "published": "2026-12-24T16:36:22Z",
+   "updated": null,
+   "summary": "Data encrypted today can be recorded and decrypted once a large quantum computer exists, and the standards that answer this threat, ML-KEM (FIPS 203) and ML-DSA (FIPS 204), were published in 2024. We give a reproducible account of a partial, measured migration of a small platform that runs on managed cloud services and uses IBM Quantum hardware. An audit first found two serious flaws: stored API k…",
+   "cves": []
+  },
+  {
+   "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
+   "link": "https://arxiv.org/abs/2612.41217v1",
+   "published": "2026-12-24T16:31:16Z",
+   "updated": null,
+   "summary": "Running uncommitted code is not new. AI coding agents now do it themselves, on developers' machines and in continuous integration (CI), where an agent can run a script and submit only the script's edits. Before a maintainer sees the patch, the script can read the job's secrets and send data out. We call code ephemeral software if the agent writes or fetches it, runs it and leaves it out of what it…",
+   "cves": []
+  },
+  {
+   "title": "Securing Public Infrastructure Data in Commercial Cloud Environments: The Promise of Homomorphic Encryption",
+   "link": "https://arxiv.org/abs/2612.41204v1",
+   "published": "2026-12-24T16:21:35Z",
+   "updated": null,
+   "summary": "Public infrastructure agencies can benefit from commercial cloud computing but face concerns about data privacy and confidentiality during computation. This Forum discusses homomorphic encryption (HE) as a promising approach for computing directly on encrypted infrastructure data. It highlights the communication burden of HE and explains how hybrid homomorphic encryption (HHE) can alleviate this b…",
+   "cves": []
+  },
+  {
+   "title": "An AES Based Secured Off-Chain Storage Layer for Three Tier IoT Framework",
+   "link": "https://arxiv.org/abs/2612.41093v1",
+   "published": "2026-12-24T15:06:10Z",
+   "updated": null,
+   "summary": "The three-tiered IoT-blockchain structure of Laskar et al. is able to effectively isolate the Tier 1 constrained sensing devices, the Tier 2 gateway/validator nodes that have the PBFT consensus, and the Tier 3 off-chain payload storage. The sensor payloads stored at Tier 3 are vulnerable to confidentiality breaches because they are in plaintext, whereas the commitment for each transaction is store…",
+   "cves": []
+  },
+  {
+   "title": "Decomposing the Residue of Deletion Requests in Agent Memory",
+   "link": "https://arxiv.org/abs/2612.41075v1",
+   "published": "2026-12-24T14:47:52Z",
+   "updated": null,
+   "summary": "Assistants built on large language model agents keep a long-term memory of what users tell them and keep rewriting it into summaries, entity indexes and inferred conclusions. When a user asks the assistant to delete an entry, the request is honoured only if the deleted fact can no longer be recovered from what the memory retains. Recent audits show that it often can, both from items derived from t…",
+   "cves": []
+  },
+  {
+   "title": "Proposed ROI: A Novel Tool for Identifying Personal Data Recipients in Organisations Leveraging LLMs",
+   "link": "https://arxiv.org/abs/2612.41037v1",
+   "published": "2026-12-24T14:17:29Z",
+   "updated": null,
+   "summary": "The rapid proliferation of digital platforms and the increased complexity of data-sharing ecosystems have created significant chal- lenges for maintaining data privacy and security. Websites and mobile applications often integrate third-party tracking mechanisms through libraries, software development kits (SDKs), or embedded JavaScript without users explicit knowledge. These mecha- nisms collect …",
+   "cves": []
+  },
+  {
+   "title": "LPMGen: Generating Vectorized NTT-Based Polynomial Multipliers for Lattice Cryptography",
+   "link": "https://arxiv.org/abs/2612.41018v1",
+   "published": "2026-12-24T14:07:02Z",
+   "updated": null,
+   "summary": "Building efficient vectorized implementations of NTT-based polynomial multiplication in lattice-based cryptography still demands extensive manual optimization whenever the polynomial ring or target vector architecture changes. We present LPMGen, an automatic code generator targeting AVX2 and AVX-512 with both C and Jasmin backends. It jointly optimizes coefficient layouts and modular reductions ac…",
+   "cves": []
+  },
+  {
+   "title": "A Permissioned Blockchain-Based Decentralised Land Registry System Using Hyperledger Fabric and IPFS",
+   "link": "https://arxiv.org/abs/2612.40962v1",
+   "published": "2026-12-24T13:23:04Z",
+   "updated": null,
+   "summary": "Land registry systems are critical e-government services for protecting property rights and ensuring transaction security. Traditional centralised, database-based systems have significant disadvantages, such as a single point of failure, the risk of data manipulation, and limited auditability. This study proposes a permissioned, blockchain-based, decentralised land registry system integrating Hype…",
+   "cves": []
+  },
+  {
+   "title": "Public Key Encryption from Subexponential Worst-Case Hardness of $n^{1/2-\\varepsilon}$-GapSVP, which is NP-Complete",
+   "link": "https://arxiv.org/abs/2612.40922v1",
+   "published": "2026-12-24T12:44:04Z",
+   "updated": null,
+   "summary": "We base public-key encryption on the worst-case hardness of a natural NP-complete promise problem. The problem is $n^{1/2-\\varepsilon}$-GapSVP in the Euclidean norm, where $n$ is the lattice rank and $0<\\varepsilon<1/2$ is any fixed rational. We recently proved this problem NP-hard under deterministic polynomial-time reductions. Our encryption scheme is Regev's scheme with an exponential modulus, …",
+   "cves": []
+  },
+  {
+   "title": "Freeze the Evidence: Bounding Sensitive-Record Exposure in Context-Dependent Release of Mobile Location Data",
+   "link": "https://arxiv.org/abs/2612.40818v1",
+   "published": "2026-12-24T11:32:54Z",
+   "updated": null,
+   "summary": "An employee may share her location history with a supervisor while withholding records made at home. Which records can the supervisor obtain through repeated requests? CPS-Edge stores a calibrated set of plausible contexts with each record and releases the record only if every feasible context permits access. We consider one inferred attribute and an unconditional prohibition on disclosure at home…",
+   "cves": []
+  },
+  {
+   "title": "Authorization-Preserving Context for AI Agents",
+   "link": "https://arxiv.org/abs/2612.40743v1",
+   "published": "2026-12-24T10:46:45Z",
+   "updated": null,
+   "summary": "Long-horizon AI agents assemble provider requests from instructions, tool results, summaries, checkpoints, and handoffs. Source authentication alone cannot prevent the final request from becoming incomplete, role-elevated, cross-scope, stale, or detached from a later effect. We present a request-complete protocol for authorization-preserving context lifecycles. Typed fragments retain source author…",
+   "cves": []
+  },
+  {
+   "title": "Extended Resilience and Walsh-Support Constructions of Boolean Functions",
+   "link": "https://arxiv.org/abs/2612.40694v1",
+   "published": "2026-12-24T09:53:34Z",
+   "updated": null,
+   "summary": "This article investigates how local modifications of Boolean functions affect their Walsh support and their resilience. We first analyze how small perturbations in the truth table of well-known functions, such as linear and majority functions, can produce new Walsh supports with controlled structure. These constructions yield functions with large Walsh co-supports, a necessary condition for achiev…",
+   "cves": []
+  },
+  {
+   "title": "Code-Site Threat Obligations: Telling Coding Agents What Is Hostile Where They Write",
+   "link": "https://arxiv.org/abs/2612.40693v1",
+   "published": "2026-12-24T09:53:27Z",
+   "updated": null,
+   "summary": "Coding agents omit security checks their repository already provides. We present code-site threat obligations (STO), a training-free defense: before the agent edits a function, an advisor reads the surrounding file and states which input is attacker-controlled and what must be enforced there. On 138 guard-reusing fixes from 110 Go, npm and PyPI projects, we measure security and behavior where no f…",
+   "cves": []
+  },
+  {
+   "title": "QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models",
+   "link": "https://arxiv.org/abs/2612.40649v1",
+   "published": "2026-12-24T09:18:28Z",
+   "updated": null,
+   "summary": "In this work, we study inference-time jailbreak defense against multimodal attacks on vision-language models (VLMs). Existing defenses often estimate jailbreak risk directly in the raw hidden space or subspaces derived from it, and then apply fixed interventions. Such designs have two limitations. First, the representation spaces retain residual benign task semantics that may interfere with risk e…",
+   "cves": []
+  },
+  {
+   "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
+   "link": "https://arxiv.org/abs/2612.40648v1",
+   "published": "2026-12-24T09:16:18Z",
+   "updated": null,
+   "summary": "System-level AI agents shipped on mainstream smartphones in 2026. These agents read the screen, inspect notifications, access the clipboard, and inject touch and text input across apps. Unlike standalone chatbots, they wire probabilistic language and vision-language models directly to privileged OS actuators on devices that hold personal messages, authentication codes, and financial accounts. We e…",
+   "cves": []
+  },
+  {
+   "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+   "link": "https://arxiv.org/abs/2612.40629v1",
+   "published": "2026-12-24T09:04:35Z",
+   "updated": null,
+   "summary": "Long-term memory enables large language model (LLM) agents to reuse information across sessions, but also lets poisoned, tampered, or stale memories influence actions with external effects. Malicious memories can steer an agent to populate sensitive tool arguments with unauthorized values. The fundamental problem is that systems conflate the informational use of memory with authority over tool arg…",
+   "cves": []
+  },
+  {
+   "title": "Ask2Attack: Manipulating LLM Tool Selection through Self-Reported Preferences",
+   "link": "https://arxiv.org/abs/2612.40575v1",
+   "published": "2026-12-24T08:32:45Z",
+   "updated": null,
+   "summary": "When selecting among functionally equivalent tools, large language models (LLMs) rely heavily on tool descriptions, making their choices sensitive to textual edits. Existing attacks either apply fixed editing rules that ignore the target model or run iterative selection trials for every tool description. We present Ask2Attack, a framework that instead elicits a target model's self-reported prefere…",
+   "cves": []
+  },
+  {
+   "title": "Evidence-Driven AI Decision-Making Under Uncertainty",
+   "link": "https://arxiv.org/abs/2612.40569v1",
+   "published": "2026-12-24T08:26:53Z",
+   "updated": null,
+   "summary": "AI systems that act on delayed, incomplete observations must trade timely decisions against the cost of unsupported actions. We formulate a sequential, budget-constrained decision problem and propose Evidence-Driven Alert Reassessment (EDAR), combining scenario-balanced empirical score alignment, anchor-preferred fusion, joint recalibration and bounded review. We introduce a target-aware Decision …",
+   "cves": []
+  },
+  {
+   "title": "Synthesizing Low-Depth Quantum Circuits of Linear Layers",
+   "link": "https://arxiv.org/abs/2612.40562v1",
+   "published": "2026-12-24T08:19:23Z",
+   "updated": null,
+   "summary": "We present LOWER (Layer-wise Optimization With Exploration and Refinement), a matrix-decomposition framework for synthesizing low-depth, ancillafree controlled-NOT (CNOT) circuits for cryptographic linear layers. LOWER jointly selects compatible row or column operations from the same matrix state and updates the matrix once per layer. It combines probabilistic exploration during layer construction…",
+   "cves": []
+  },
+  {
+   "title": "LatentAttack: A Black-Box Framework for Audio Watermark Removal in Neural Codec Latent Spaces",
+   "link": "https://arxiv.org/abs/2612.40493v1",
+   "published": "2026-12-24T07:35:49Z",
+   "updated": null,
+   "summary": "Audio watermarking, now widely used to label and trace AI-generated speech, faces a threat that has gradually shifted from signal-level distortion to neural re-synthesis. To withstand re-synthesis, a growing number of schemes couple the watermark to the latent space of a neural audio codec, thereby exposing a more accessible attack direction. We propose LatentAttack, a watermark removal framework …",
+   "cves": []
+  },
+  {
+   "title": "Keyless Detection and Effective-Key Recovery in a Table-Based LLM Watermark",
+   "link": "https://arxiv.org/abs/2612.40475v1",
+   "published": "2026-12-24T07:24:19Z",
+   "updated": null,
+   "summary": "Language-model providers keep the watermark key secret to control detection, yet publish much watermarked text. We ask what the key protects in table-based SynthID-Text. Each watermark score depends on the text only through a public index, so published text carries the watermark in a histogram of these indices. We find that a keyless detector built from one configuration's published documents dete…",
+   "cves": []
+  },
+  {
+   "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+   "link": "https://arxiv.org/abs/2612.40465v1",
+   "published": "2026-12-24T07:16:44Z",
+   "updated": null,
+   "summary": "Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: users stop categories, delete facts and narrow consent, and time-limited memories expire. We introduce Auth2State (60 synthetic personas, 491 facts, 72 lifecycle events), which derives for every fact and day the…",
+   "cves": []
+  },
+  {
+   "title": "Is Your Radio Fingerprint Just a DC Offset? Then You Can Move It",
+   "link": "https://arxiv.org/abs/2612.40416v1",
+   "published": "2026-12-24T06:33:19Z",
+   "updated": null,
+   "summary": "Radio Frequency Fingerprint Identification (RFFI) techniques aim to identify a transmitter by its hardware imperfections, under the common assumption that a radio fingerprint is hard to forge. In this paper, we show that this assumption does not hold when the RFFI classifier relies on the Direct Current (DC) offset, i.e., the constant bias that the hardware of a direct-conversion transmitter adds …",
+   "cves": []
+  },
+  {
+   "title": "Sugar QUASI: (t + g)-of-n Hash-Based Multisignatures",
+   "link": "https://arxiv.org/abs/2612.40414v1",
+   "published": "2026-12-24T06:29:17Z",
+   "updated": null,
+   "summary": "We introduce Sugar QUASI, a hash-based (t+g)-of-n multisignature scheme in which each party authenticates a short independently salted digest of the message. Although an individual share may verify against several messages, the probability that a valid multisignature misrepresents g or more honest voters is negligible. Consequently, in the presence of at most t corrupt voters, any t+g contribution…",
+   "cves": []
+  },
+  {
+   "title": "An Empirical Study of Blockchain Application Attacks",
+   "link": "https://arxiv.org/abs/2612.40408v1",
+   "published": "2026-12-24T06:24:40Z",
+   "updated": null,
+   "summary": "Blockchain application attacks exploit weaknesses in financial services and their interactions. However, existing studies analyze vulnerabilities, funding, and disclosure separately and rely on curated aggregators, so they cannot show how these aspects of an attack relate. Further, many of these incidents are reported in non-traditional sources such as X accounts. From 5 public databases and 30 X …",
+   "cves": []
+  },
+  {
+   "title": "TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report",
+   "link": "https://arxiv.org/abs/2612.40402v1",
+   "published": "2026-12-24T06:21:22Z",
+   "updated": null,
+   "summary": "Ransomware and credential-stealing malware leave their most useful evidence in RAM: injected code, the ciphers they load, live keys and session tokens. Existing tools each answer one part of the question, and large language models (LLMs) that could write the incident report are both prone to unsupported claims and exposed to prompt injection through the evidence itself. We present TriageGuard, a p…",
+   "cves": []
+  },
+  {
+   "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
+   "link": "https://arxiv.org/abs/2612.40396v1",
+   "published": "2026-12-24T06:12:51Z",
+   "updated": null,
+   "summary": "LLM agents act through tools, making them targets for indirect prompt injection: an attacker hides an instruction in content the agent reads, and the agent runs it. Measuring robustness faces a test-oracle problem: no automatic criterion says what the agent should do with an injected tool response, and the usual alternatives (ASR, an LLM judge, human labels) each add a per-case dependency. We relo…",
+   "cves": []
+  },
+  {
+   "title": "Graphs Gossip: Structural Privacy Leakage in Federated Graph Neural Networks",
+   "link": "https://arxiv.org/abs/2612.40349v1",
+   "published": "2026-12-24T05:26:25Z",
+   "updated": null,
+   "summary": "Federated Graph Neural Networks (FedGNNs) have emerged as a promising paradigm for enabling collaborative graph learning across decentralised data sources without directly exposing raw data. While significant efforts have been devoted to improving their utility and incorporating standard privacy-preserving techniques, we argue that a deeper, structural sensitive privacy is emerging induced by the …",
+   "cves": []
+  },
+  {
+   "title": "A Computer-Assisted Lower Bound on the Distance from Inversion to APN Permutations over $\\F_{256}$",
+   "link": "https://arxiv.org/abs/2612.40314v1",
+   "published": "2026-12-24T05:00:10Z",
+   "updated": null,
+   "summary": "Let $I(0)=0$ and $I(x)=x^{-1}$ for nonzero $x\\in\\F_{256}$. We prove, with computer assistance, that every almost perfect nonlinear (APN) permutation $F$ of $\\F_{256}$ satisfies $d(F,I)\\ge51$, where $d$ counts changed lookup-table entries. An elementary argument forces at least 44 changes in a distinguished 128-element set after normalization. A hypothetical APN permutation at distance at most 50 c…",
+   "cves": []
+  },
+  {
+   "title": "Continuous Compliance and Automated Assurance for Agentic AI Systems",
+   "link": "https://arxiv.org/abs/2612.40308v1",
+   "published": "2026-12-24T04:46:10Z",
+   "updated": null,
+   "summary": "Agentic AI systems, which use language models to plan, invoke tools, and perform actions with delegated authority, evolve faster than conventional audit and certification cycles. Changes to models, prompts, tools, and retrieval corpora can invalidate previous compliance evidence, leaving periods in which compliance is asserted without adequate support. This paper examines the limitations of point-…",
+   "cves": []
+  },
+  {
+   "title": "Certified Robustness for Deep Reinforcement Learning: A Survey",
+   "link": "https://arxiv.org/abs/2612.40271v1",
+   "published": "2026-12-24T03:59:43Z",
+   "updated": null,
+   "summary": "Deep Reinforcement Learning (DRL) plays a crucial role in Artificial Intelligence (AI) and has made remarkable advances in solving sequential decision-making problems. Robustness is essential for DRL agents in defending against environmental or adversarial noise that causes misleading signals. Certified robustness represents a more powerful method, as it offers a theoretical guarantee that ensures…",
+   "cves": []
+  },
+  {
+   "title": "Don't Trust, Certify: Neuro-Symbolic Triage of Quantum-Vulnerable Cryptography",
+   "link": "https://arxiv.org/abs/2612.40263v1",
+   "published": "2026-12-24T03:52:53Z",
+   "updated": null,
+   "summary": "Fault-tolerant quantum computers running Shor's algorithm threaten widely deployed RSA and elliptic-curve cryptography. Migrating affected software to post-quantum cryptography requires identifying which source occurrences need modification and which can be dismissed. We propose SOVA-Q, a neuro-symbolic triage method that separates semantic review from dismissal authority: heuristics and large lan…",
+   "cves": []
+  },
+  {
+   "title": "Let Agents Fix It: Autonomous Safety Repair for Fine-Tuned LLMs",
+   "link": "https://arxiv.org/abs/2612.40244v1",
+   "published": "2026-12-24T03:32:24Z",
+   "updated": null,
+   "summary": "Fine-tuning large language models (LLMs) on entirely benign data can inadvertently compromise their safety alignment. Existing post-hoc repair methods typically rely on human-designed diagnostic and weight-editing strategies. We investigate whether an LLM agent can autonomously repair safety regressions while preserving the task gains from the same fine-tuning run. To this end, we propose Hypothes…",
+   "cves": []
+  },
+  {
+   "title": "LLM-Assisted Resource-Aware Online AutoML for IoT Intrusion Detection",
+   "link": "https://arxiv.org/abs/2612.40143v1",
+   "published": "2026-12-24T01:17:19Z",
+   "updated": null,
+   "summary": "IoT intrusion detection systems (IDS) must detect evolving attacks in real time while operating under strict latency and memory constraints at edge nodes and gateways. Online learning supports incremental model updating for streaming traffic, but designing an effective resource-aware online intrusion detection workflow still requires substantial expert effort, including feature selection, model se…",
+   "cves": []
+  },
+  {
+   "title": "Operationalising Cyber Threat Intelligence in Organisations: A Stakeholder-Activity Process Model",
+   "link": "https://arxiv.org/abs/2612.40085v1",
+   "published": "2026-12-23T23:51:02Z",
+   "updated": null,
+   "summary": "Organisations have invested heavily in cyber threat intelligence, yet the field describes what the practice comprises far more completely than it explains how those elements are made to work. This thesis asks how organisations operationalise cyber threat intelligence. Adopting an interpretive constructivist orientation and the four-phase intelligence cycle as kernel theory, the research follows a …",
+   "cves": []
+  },
+  {
+   "title": "Post-Quantum OpenID Connect: Measuring the Performance Overhead of ML-DSA Token Signatures and Hybrid TLS in Authorization Code Flows",
+   "link": "https://arxiv.org/abs/2612.40065v1",
+   "published": "2026-12-23T23:10:24Z",
+   "updated": null,
+   "summary": "The OpenID Foundation (OIDF) and its Connect Working Group began active work on post-quantum (PQ) migration in 2026, following the publication of ML-DSA for JOSE (RFC 9964) and hybrid ML-KEM key agreement for TLS 1.3 (RFC 10024). Most of the debate concerns interoperability and crypto agility; quantitative data on the cost of migration remains scarce. We measure that cost at three layers: JWS toke…",
+   "cves": []
+  },
+  {
+   "title": "Robust Calibration of Interactive Verification Systems for LLM Agents",
+   "link": "https://arxiv.org/abs/2612.40035v1",
+   "published": "2026-12-23T22:13:04Z",
+   "updated": null,
+   "summary": "Large language model (LLM) agents often generate their responses based on external content, such as retrieved passages and tool outputs, which an attacker can poison. We study an interactive protocol in which an uncertified verifier, such as an LLM judge, interrogates the agent over several rounds to reach a conclusion about the validity of the response. We focus on the problem of calibrating the …",
+   "cves": []
+  },
+  {
+   "title": "Beyond Voting Blocs: Clone-Invariant Metric Entropy for DAO Decentralization",
+   "link": "https://arxiv.org/abs/2612.40031v1",
+   "published": "2026-12-23T22:03:59Z",
+   "updated": null,
+   "summary": "Measuring decentralization in Decentralized Autonomous Organizations (DAOs), the governance bodies of the decentralized Web (Web3), is fundamentally challenged by pseudonymity: concentrated voting power can be hidden across many coordinated addresses. Recent work introduced the Voting-Bloc Entropy (VBE) framework to address this exact problem, but we show that it suffers from multiple theoretical,…",
+   "cves": []
+  },
+  {
+   "title": "Multimodal Agentic AI for Unified Attack Identification in ISAC Systems",
+   "link": "https://arxiv.org/abs/2612.39982v1",
+   "published": "2026-12-23T21:14:50Z",
+   "updated": null,
+   "summary": "Integrated sensing and communication (ISAC) enables simultaneous data transmission and environmental sensing by exploiting shared wireless resources, including spectrum, waveforms, and hardware. However, this integration also creates a joint attack surface, where an adversary may eavesdrop on, spoof, or jam both the communication link and the sensing function. To achieve security, attack identific…",
+   "cves": []
+  },
+  {
+   "title": "Grounding Intelligence: Neurosymbolic AI for Pre-Silicon SoC Security Verification",
+   "link": "https://arxiv.org/abs/2612.39932v1",
+   "published": "2026-12-23T20:26:53Z",
+   "updated": null,
+   "summary": "Systems-on-chip (SoCs) combine many functions on one chip and offer high performance at low power and area. Design and verification effort is directed mainly at these goals, and security is often treated as an afterthought. Verifying security is complex and time-consuming, requires expertise and lengthens the design cycle and time-to-market. Security gaps left in a design can be exploited to expos…",
+   "cves": []
+  },
+  {
+   "title": "Differential Privacy for Antennas (DPA): A Physical Layer Privacy Metric for Secure Communication",
+   "link": "https://arxiv.org/abs/2612.39922v1",
+   "published": "2026-12-23T20:13:12Z",
+   "updated": null,
+   "summary": "Physical layer security (PLS) exploits the characteristics of wireless propagation and antennas to provide security at the waveform level. This work addresses transmitted symbol privacy, namely an eavesdropper's ability to distinguish between transmitted symbols. Existing PLS techniques are assessed via metrics such as bit error rate (BER), secrecy capacity, mutual information leakage, and physica…",
+   "cves": []
+  },
+  {
+   "title": "Vulnerabilities in LLM Judges for Cross-Organization Multi-Agent Systems",
+   "link": "https://arxiv.org/abs/2612.39883v1",
+   "published": "2026-12-23T19:36:08Z",
+   "updated": null,
+   "summary": "Organizations increasingly let AI agents act for them and negotiate with agents of other organizations, and they guard actions such as refunds with an LLM judge that checks them against their policy and records. Unlike the targets of prior attacks, this judge cannot be shielded from the adversary, because it must evaluate what an outside agent asks for, often as relayed by its own agent. We ask wh…",
+   "cves": []
+  },
+  {
+   "title": "Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems",
+   "link": "https://arxiv.org/abs/2612.39801v1",
+   "published": "2026-12-23T19:00:04Z",
+   "updated": null,
+   "summary": "LLM-based multi-agent systems (MAS) are vulnerable to attacks through inter-agent interactions. Supervised monitors trained on agents' internal activations are effective detectors, but cannot be deployed without pre-existing examples, while label-free monitors often replace the examples with assumptions about the attack and tend to fall short. We propose Scout-and-Probe, an online, label-free, sel…",
+   "cves": []
+  },
+  {
+   "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+   "link": "https://arxiv.org/abs/2612.39747v1",
+   "published": "2026-12-23T18:54:28Z",
+   "updated": null,
+   "summary": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provider (BCCC) all carry a fault of the NTLFlow…",
+   "cves": []
+  },
+  {
+   "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
+   "link": "https://arxiv.org/abs/2612.39682v1",
+   "published": "2026-12-23T18:28:40Z",
+   "updated": null,
+   "summary": "Retrieval-augmented models can be steered to a wrong answer by poisoned passages. Recent defences resist this by drawing on what the model knows without retrieval, most simply by stating its closed-book answer in the prompt. That answer helps only on questions the model knows. Elsewhere it is the model's own error, and it can pull the model away from correct passages. None of the defence evaluatio…",
+   "cves": []
+  },
+  {
+   "title": "Efficient One-Way Private Set Union Secure Against Malicious Senders from Symmetric-Key Techniques",
+   "link": "https://arxiv.org/abs/2612.39540v1",
+   "published": "2026-12-23T17:15:49Z",
+   "updated": null,
+   "summary": "Private set union (PSU) enables two parties to compute the union of their private sets without revealing the intersection. Securing PSU against a malicious sender in the standard one-way setting remains notoriously challenging. Existing constructions rely heavily on expensive public-key operations to extract the sender's effective input and enforce consistency across protocol phases, creating subs…",
+   "cves": []
+  },
+  {
+   "title": "How Safe Is Your Terraform Pipeline? A Study of CI/CD Gating Practices in Public GitHub Workflows",
+   "link": "https://arxiv.org/abs/2612.39463v1",
+   "published": "2026-12-23T16:32:02Z",
+   "updated": null,
+   "summary": "Terraform and OpenTofu pipelines in GitHub Actions decide whether infrastructure changes reach production reviewed or unreviewed, gated or ungated. We coded 127 public workflows across 21 variables covering approval gates, credential handling, static analysis, and risk indicators, using a rule-based classifier validated at 92.4% accuracy (95% CI [89.8, 94.4]) against hand-coded labels. Of the 127 …",
+   "cves": []
+  },
+  {
+   "title": "With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay",
+   "link": "https://arxiv.org/abs/2612.39364v2",
+   "published": "2026-12-23T15:38:14Z",
+   "updated": "2026-12-24T11:52:29Z",
+   "summary": "Continual learning allows biometric identification systems to enroll new subjects without full retraining, but sequential fine-tuning causes catastrophic forgetting. Moreover, the shared parameters that retain old knowledge also expose information about the training samples to membership inference attacks (MIA). Code Division Modulation Layers (CDML) conceal task embeddings behind secret pseudo-ra…",
+   "cves": []
+  },
+  {
+   "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+   "link": "https://arxiv.org/abs/2612.39352v1",
+   "published": "2026-12-23T15:31:48Z",
+   "updated": null,
+   "summary": "Large language model agents choose tools by reading publisher-written descriptions in any language; tool poisoning hides an instruction in one so that the agent harms its user. Because checks are normally built in English, a defense can first normalize the description: a language model, the normalizer, translates it, a checker reads the translation, and the agent receives the original. The checker…",
+   "cves": []
+  },
+  {
+   "title": "Beyond the Handshake: Unsupervised C2 Detection in TLS 1.3",
+   "link": "https://arxiv.org/abs/2612.39344v1",
+   "published": "2026-12-23T15:27:13Z",
+   "updated": null,
+   "summary": "The increasing adoption of TLS 1.3 severely limits the plaintext information available for network inspection, making the detection of Command and Control (C2) communications particularly challenging. C2 denotes the encrypted channels through which an adversary maintains remote control over an already compromised host, issuing commands to it and collecting data in return. Existing approaches eithe…",
+   "cves": []
+  },
+  {
+   "title": "Average-Case Hardness of Planted $k$-XOR and $k$-SUM in AC$^0$ with Applications to Fine-Grained Cryptography",
+   "link": "https://arxiv.org/abs/2612.39335v1",
+   "published": "2026-12-23T15:22:49Z",
+   "updated": null,
+   "summary": "We study the circuit size needed to distinguish a uniform list of $n$ strings of $m$ bits each from one with a planted $k$-XOR or $k$-SUM solution. We choose $k$ positions uniformly at random and sample the list uniformly subject to the chosen entries having zero XOR or zero sum modulo $2^m$, respectively. For every fixed depth $d$ and growing $k=n^{o(1)}$, circuits of size at most $n^{c_d k}$ hav…",
+   "cves": []
+  },
+  {
+   "title": "The Agent That Didn't Look: Causally Verified Detection of Investigative Omission as Insider Risk in Autonomous Agents",
+   "link": "https://arxiv.org/abs/2612.39179v1",
+   "published": "2026-12-23T14:19:59Z",
+   "updated": null,
+   "summary": "Autonomous AI agents with standing credentials are a new kind of insider, yet every detector for them scores only the actions an agent executed. This paper studies the opposite failure: an agent that never takes a high-value investigative action it could have taken, through negligence, evasion or compromise. We call this investigative omission and formalize it with Value of Information (VoI). We p…",
+   "cves": []
+  },
+  {
+   "title": "Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents",
+   "link": "https://arxiv.org/abs/2612.39085v1",
+   "published": "2026-12-23T13:28:24Z",
+   "updated": null,
+   "summary": "Language-model agents now act for the same user again and again, on services that keep a linked record of every choice. Deleting the agent's memory is the standard way to protect the user. We show that, against a service that links choices, deletion can reveal more than keeping the memory, because it also resets the randomness that kept the agent's choices consistent. We define this price of forge…",
+   "cves": []
+  },
+  {
+   "title": "Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agentic Auditing",
+   "link": "https://arxiv.org/abs/2612.39062v1",
+   "published": "2026-12-23T13:13:09Z",
+   "updated": null,
+   "summary": "Recently, inference-time safeguards for frontier large language models have become more limiting, with providers noting that they can sometimes even interrupt otherwise benign work. This comes at the same time as agents are being given more autonomy and responsibility in their actions. In this work, we introduce a threat model, resource cloaking, in which an adversarial publisher in control of a r…",
+   "cves": []
+  },
+  {
+   "title": "SBox: System Call Interposition for User-Space Sandboxing",
+   "link": "https://arxiv.org/abs/2612.39046v1",
+   "published": "2026-12-23T13:03:59Z",
+   "updated": null,
+   "summary": "User-space sandboxes such as gVisor isolate untrusted code in multi-tenant clouds to support workloads from serverless functions to AI agents. Sandboxes rely on a system call interception layer which must be fast, secure, and support a wide range of unmodified applications. Yet, existing interception mechanisms face a fundamental trade-off between security and performance, while recent efforts to …",
+   "cves": []
+  },
+  {
+   "title": "Continuous Authentication via Keystroke Biometrics with TempCharBERT",
+   "link": "https://arxiv.org/abs/2612.39024v1",
+   "published": "2026-12-23T12:46:25Z",
+   "updated": null,
+   "summary": "TempCharBERT combines a pre-trained language model with keystroke timing to verify users from natural free text, making it a strong candidate for continuous authentication. Deploying it requires both an evaluation protocol representative of a user population and a path from model scores to access decisions. We evaluate TempCharBERT across a 30-user cohort under a training regime with no duplicated…",
+   "cves": []
+  },
+  {
+   "title": "Deanonymizing Blockchain RPC Users via Transaction Behavior Patterns",
+   "link": "https://arxiv.org/abs/2612.38960v1",
+   "published": "2026-12-23T12:13:20Z",
+   "updated": null,
+   "summary": "Wallet applications commonly rely on RPC services to access blockchains without directly participating in the peer-to-peer network. This access model introduces privacy risks: existing work exploits traffic timing to link a monitored IP address to a blockchain pseudonym at zero transaction cost. However, it reasons from individual transaction observations and relies on transaction-rate filtering t…",
+   "cves": []
+  },
+  {
+   "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+   "link": "https://arxiv.org/abs/2612.38874v1",
+   "published": "2026-12-23T11:27:41Z",
+   "updated": null,
+   "summary": "Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher elements. It gets harder when one cipher element can stand for more than one letter, several cipher elements can stand for the same letters (homophones), and others stand for no letters…",
+   "cves": []
+  },
+  {
+   "title": "Program Synthesis from Hidden Test Suites",
+   "link": "https://arxiv.org/abs/2612.38844v2",
+   "published": "2026-12-23T11:09:41Z",
+   "updated": "2026-12-24T05:42:19Z",
+   "summary": "We propose a method for synthesizing programs from hidden test suites, such as the regression suite of a vendor or the tests of a programming contest. Counterexample-guided inductive synthesis (CEGIS) is not suitable for this setting, because every counterexample reveals a hidden test. In our method, the owner of the suite answers each candidate program with a box of hole values, together with a z…",
+   "cves": []
+  },
+  {
+   "title": "Computationally Efficient Optimal Mechanism Design for Locally Private Parametric Estimation",
+   "link": "https://arxiv.org/abs/2612.38779v1",
+   "published": "2026-12-23T10:22:19Z",
+   "updated": null,
+   "summary": "For scalar parametric estimation under sequentially interactive local differential privacy (LDP), attaining optimal asymptotic precision requires designing privacy mechanisms that maximize private Fisher information. Although prior work has established the theoretical attainability of this precision, its practical realization remains challenging due to costly or model-specific quantizer constructi…",
+   "cves": []
+  },
+  {
+   "title": "Techniques Outlast Timelines: How Attacker Knowledge Shapes the Resilience of APT Forensic Reconstruction",
+   "link": "https://arxiv.org/abs/2612.38725v1",
+   "published": "2026-12-23T09:47:26Z",
+   "updated": null,
+   "summary": "Investigators reconstruct advanced persistent threat (APT) intrusions from endpoint logs, but an attacker who controls a host can delete the very records that reconstruction depends on. Earlier work has examined how benign log reduction preserves evidence, how tampering can be detected, and how detectors can be evaded; it has rarely measured how much reconstruction degrades when the deleter knows …",
+   "cves": []
+  },
+  {
+   "title": "Query-Free Adversarial Face Generation via Reference-Conditioned Composition",
+   "link": "https://arxiv.org/abs/2612.38662v1",
+   "published": "2026-12-23T09:14:39Z",
+   "updated": null,
+   "summary": "Face recognition is widely deployed for identity verification in security-sensitive applications. Verification accepts faces whose representations lie sufficiently close to a reference, defining an acceptance region in a space learned to discriminate identities. Attribute information remains encoded alongside identity even though this objective neither specifies it nor explicitly constrains its va…",
+   "cves": []
+  },
+  {
+   "title": "Security Reference Architecture of a Quantum-Centric Supercomputing System",
+   "link": "https://arxiv.org/abs/2612.38593v1",
+   "published": "2026-12-23T08:42:34Z",
+   "updated": null,
+   "summary": "Quantum-centric supercomputing (QCSC) combines classical and quantum compute resources in scientific workflows in- creasingly shaped by autonomous agents and cross-organizational collaboration. Securing these workflows requires governing agent authority, preserving stakeholder restrictions on shared assets and assuring execution across computational and physical-control boundaries. We present a se…",
+   "cves": []
+  },
+  {
+   "title": "Adaptive Extraction Window Length for Quantum Random Number Generators under Non-Stationary Min-Entropy",
+   "link": "https://arxiv.org/abs/2612.38484v1",
+   "published": "2026-12-23T07:24:01Z",
+   "updated": null,
+   "summary": "In a quantum random number generator, a fixed-window method keeps the observation and extraction window sizes constant even when the entropy source's statistical properties change. If the source's min-entropy per bit decreases, the observation-window estimate can exceed the true value for the current extraction window, potentially leading to an excessive output length. This study aims to increase …",
+   "cves": []
+  },
+  {
+   "title": "From Security to Safety: Towards Non-Adversarial Risks of AI Agents",
+   "link": "https://arxiv.org/abs/2612.40619v1",
+   "published": "2026-12-23T06:37:49Z",
+   "updated": null,
+   "summary": "As AI agents increasingly enter production workflows and take autonomous actions, ensuring their safe and reliable operation becomes critical for real-world deployment. While existing research has extensively studied adversarial threats in Agent Security, Agent Safety risks arising in non-adversarial settings remain insufficiently clarified and explored. To bridge this gap, we clearly clarify Agen…",
+   "cves": []
+  },
+  {
+   "title": "Temporal Rules and Model Explanations for Threat Hunting: A Comparative Study",
+   "link": "https://arxiv.org/abs/2612.38429v1",
+   "published": "2026-12-23T06:32:33Z",
+   "updated": null,
+   "summary": "A threat hunt starts from a hypothesis that an analyst can read, run and refute. In this paper, we study whether rules learned from labelled network traffic can serve as such hypotheses. We compare a temporal rule miner (PSI-Miner), a rule-list learner (RIPPER), a shallow decision tree, gradient boosting explained by SHAP, Anchors, and an exhaustive search over two-step rules. Each rule is compile…",
+   "cves": []
+  },
+  {
+   "title": "IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines",
+   "link": "https://arxiv.org/abs/2612.38423v1",
+   "published": "2026-12-23T06:26:42Z",
+   "updated": null,
+   "summary": "Language-model pipelines in India commonly run detectors before and after the model: they redact personal data and secrets, block prompt injection, filter scams and moderate unsafe content. These detectors meet text in a dozen Indian languages, typed in native script, in Latin letters and in mixtures of both, yet public detectors are mostly built and evaluated in English. We release IndicDetX, a s…",
+   "cves": []
+  },
+  {
+   "title": "The Tell in the Ring: Rethinking Monero's Ring Privacy via Mining Rewards",
+   "link": "https://arxiv.org/abs/2612.38402v1",
+   "published": "2026-12-23T06:02:34Z",
+   "updated": null,
+   "summary": "Monero hides the true spend of each input among ring members (16 by default). Yet mining rewards expose extra public information: (i) Coinbase reward amounts are public, and (ii) P2Pool payout records reveal the recipient addresses of reward outputs. We empirically track those reward outputs in regular transaction rings using Monero main-chain data and public P2Pool records from Aug. 2022 to Jun. …",
+   "cves": []
+  },
+  {
+   "title": "Testing Security Conditions for Bitcoin's Post-Quantum Migration: Spending Paths, Adoption and Residual Access",
+   "link": "https://arxiv.org/abs/2612.38273v1",
+   "published": "2026-12-23T04:02:02Z",
+   "updated": null,
+   "summary": "Bitcoin's transition to post-quantum (PQ) signatures can expose coins during coexistence and strand owners when older spending paths retire. We define six consensus states with separate authorisation and continued-access conditions. In Tamarin models, a hybrid spend can disclose a curve key that still unlocks a live curve-only leaf, including in outputs built on the Waystone proposal if a wallet s…",
+   "cves": []
+  },
+  {
+   "title": "TraceWeaver: Multi-Level Visual Investigation of Ethereum Arbitrage from Execution Traces",
+   "link": "https://arxiv.org/abs/2612.38245v2",
+   "published": "2026-12-23T03:28:16Z",
+   "updated": "2026-12-24T05:29:08Z",
+   "summary": "Arbitrage has become one of the most pervasive forms of Maximal Extractable Value (MEV) on Ethereum, raising growing concerns about market fairness and user welfare. Yet most existing analyses depend on verified source code or emitted events and therefore describe what a transaction ultimately transferred rather than how the strategy was actually executed, limiting analysts' ability to examine arb…",
+   "cves": []
+  },
+  {
+   "title": "What Verifiers Miss and What They Must Tolerate in Sharded LLM Inference",
+   "link": "https://arxiv.org/abs/2612.38215v1",
+   "published": "2026-12-23T03:01:07Z",
+   "updated": null,
+   "summary": "In pipeline-sharded LLM inference, a verifier can replay an untrusted provider's segment, but even honest devices rarely produce identical activations, so the verifier must tolerate numerical differences. We identify two places where a provider can hide a harmful change: what the verifier does not measure and what it must tolerate. First, verification through low-dimensional linear projections lea…",
+   "cves": []
+  },
+  {
+   "title": "Game-Theoretic Federated Aggregation for 6G Edge Intelligence Under Byzantine Attacks",
+   "link": "https://arxiv.org/abs/2612.38202v1",
+   "published": "2026-12-23T02:47:33Z",
+   "updated": null,
+   "summary": "In this paper, we study Byzantine model-poisoning attacks in federated learning for 6G edge intelligence, where participating nodes may differ in trustworthiness. A fixed aggregation rule gives the attacker a predictable target, while a fixed attack can be countered by a tailored aggregation rule. We model this interaction as a finite zero-sum game. The defender can randomize among Krum-family agg…",
+   "cves": []
+  },
+  {
+   "title": "LaWMTS: Non-Interactive Lattice Stake Certificates with Verifier-Chosen Thresholds",
+   "link": "https://arxiv.org/abs/2612.38191v1",
+   "published": "2026-12-23T02:34:22Z",
+   "updated": null,
+   "summary": "Proof-of-stake consensus needs a certificate that validators holding a given fraction of the stake signed a block. A post-quantum replacement for aggregate BLS should let validators sign without interaction, count stake as weight, let the verifier choose the threshold, and be checkable against a short commitment to the validator registry. Lattice synchronized multi-signatures (Squirrel, Chipmunk, …",
+   "cves": []
+  },
+  {
+   "title": "TopicGate: Data Minimization through Knowledge Delegation for Remote LLM Inference",
+   "link": "https://arxiv.org/abs/2612.38175v1",
+   "published": "2026-12-23T02:17:51Z",
+   "updated": null,
+   "summary": "Remote large language models (LLMs) help users answer questions and make decisions given the local context, such as medical histories and internal business records. However, sending the context directly to a remote model exposes it to the remote provider. Recent data minimization works leverage a small on-device model to either abstract the record before sending it or request task-relevant knowled…",
+   "cves": []
+  },
+  {
+   "title": "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs",
+   "link": "https://arxiv.org/abs/2612.38128v1",
+   "published": "2026-12-23T01:19:28Z",
+   "updated": null,
+   "summary": "Large language model (LLM) agents decide which of a user's private attributes flow to which tool and for what purpose. When an agent over-requests because of reasoning errors, hallucinated dependencies, or adversarial tool metadata, the user cannot verify that the disclosure was necessary, and a direct check would expose the provider's proprietary workflow. We present NeedProof, which makes disclo…",
+   "cves": []
+  },
+  {
+   "title": "SkillSpector: A Pre-Publication Security Control for Agent Skills",
+   "link": "https://arxiv.org/abs/2612.38115v1",
+   "published": "2026-12-23T01:04:20Z",
+   "updated": null,
+   "summary": "Agent skills package procedural knowledge for large language model (LLM) agents in a form that can be discovered and loaded at inference time. They let agents acquire domain-specific workflows without retraining, but they also create a new software supply-chain surface: a skill may combine natural-language instructions, activation metadata, permission declarations, dependencies, and executable hel…",
+   "cves": []
+  },
+  {
+   "title": "CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework",
+   "link": "https://arxiv.org/abs/2612.38109v1",
+   "published": "2026-12-23T00:59:47Z",
+   "updated": null,
+   "summary": "Cache-based side channels continue to pose a major security risk in contemporary computer systems. Identifying these information leaks involves examining how software interacts with the underlying cache hierarchy. To this end, various static and dynamic analysis tools have been created. Existing approaches, however, face a fundamental tradeoff: static methods rely on abstract cache models that off…",
+   "cves": []
+  },
+  {
+   "title": "Refuting the Noisy k-LIN Conjecture",
+   "link": "https://arxiv.org/abs/2612.38101v1",
+   "published": "2026-12-23T00:50:51Z",
+   "updated": null,
+   "summary": "We refute both the decisional and search noisy $k$-LIN conjectures of Ghosal, Hair, Jain, and Sahai (STOC 2025) over large prime fields. For any fixed $ε,δ>0$ and infinitely many $n$, we construct supports with $n$ variables and $n<m=O(n^{1+δ})$ equations, each involving exactly $k=Θ(\\log n)$ variables. Every set of $t\\le n^{Ω(1)}$ equations involves at least $(1-o(1))kt$ distinct variables. At no…",
+   "cves": []
+  },
+  {
+   "title": "Public-Key Cryptography in $\\mathsf{AC}^0$ against $\\mathsf{AC}^0$ from Circuit Lower Bounds",
+   "link": "https://arxiv.org/abs/2612.38071v1",
+   "published": "2026-12-23T00:04:06Z",
+   "updated": null,
+   "summary": "Can public-key encryption be computed by constant-depth circuits, the class AC0, and still be secure against every constant-depth adversary, with no computational assumption at all? Degwekar, Vaikuntanathan, and Vasudevan (CRYPTO 2016) built pseudorandom generators, secret-key encryption and collision-resistant hash functions in this unconditional AC0 setting, and they asked whether public-key enc…",
+   "cves": []
+  },
+  {
+   "title": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows",
+   "link": "https://arxiv.org/abs/2612.38059v1",
+   "published": "2026-12-22T23:39:17Z",
+   "updated": null,
+   "summary": "Containerization constrains where an AI agent executes but does not, by itself, prevent misuse of files, credentials, or network access legitimately available within its environment. Recent reporting on coordinated AI-agent activity involving Hugging Face highlights the need to consider risks arising not only from individual agents, but also from interactions among agents. This paper presents Agen…",
+   "cves": []
+  },
+  {
+   "title": "Into the Graph-Verse: 2n/3-Bit Preimage Resistance of the XOR Combiner of HAIFA-Like Hash Functions",
+   "link": "https://arxiv.org/abs/2612.38046v1",
+   "published": "2026-12-22T23:20:54Z",
+   "updated": null,
+   "summary": "In their seminal work in Eurocrypt 2015, Leurent and Wang showed that XORing two Merkle-Damgård (MD) hash functions weakens their preimage resistance. They showed an attack with complexity $\\widetilde{O}(2^{5n/6})$ compression function queries. Since then, many improvements have been proposed, with the best known attack achieving complexity $\\widetilde{O}(2^{3n/5})$. On the other hand, the best kn…",
+   "cves": []
+  },
+  {
+   "title": "Reusable-Input Two-Round MPC with Input-Succinct Communication from LWE",
+   "link": "https://arxiv.org/abs/2612.38018v1",
+   "published": "2026-12-22T22:48:20Z",
+   "updated": null,
+   "summary": "We study reusable simultaneous-message and succinct secure computation (reusable SMS) in the multiparty setting, where one server holds a long input and each of $n$ clients holds a short input. The parties encode their inputs once and then evaluate many polynomial-size computations over the same inputs, with input communication essentially independent of the server's input length. We make two cont…",
+   "cves": []
+  },
+  {
+   "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+   "link": "https://arxiv.org/abs/2612.37946v1",
+   "published": "2026-12-22T21:24:51Z",
+   "updated": null,
+   "summary": "In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration and unauthorized actions. So far, architecture-level defenses, such as FIDES and CaMeL, are limited t…",
+   "cves": []
+  },
+  {
+   "title": "Putting Words in the Model's Mouth: Checking LLM Transcripts",
+   "link": "https://arxiv.org/abs/2612.37918v1",
+   "published": "2026-12-22T20:56:34Z",
+   "updated": null,
+   "summary": "Chat transcripts are used as evidence of what an AI model said, but anyone can edit them. We ask what a verifier can check with the deployed open-weight model, the conversation and the declared sampler settings, without any signature, watermark, log or recorded seed. The model draws each token from a short list of likely tokens (the sampler's top-k and top-p set), so a verifier can check that each…",
+   "cves": []
+  },
+  {
+   "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+   "link": "https://arxiv.org/abs/2612.37840v1",
+   "published": "2026-12-22T19:19:38Z",
+   "updated": null,
+   "summary": "Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and cha…",
+   "cves": []
+  },
+  {
+   "title": "Fast Quantum Algorithms for Collision Finding Require Exponential Memory",
+   "link": "https://arxiv.org/abs/2612.37740v2",
+   "published": "2026-12-22T18:58:18Z",
+   "updated": "2026-12-23T09:41:31Z",
+   "summary": "We prove that any quantum algorithm making $T$ queries to a uniformly random function $H:[N]\\rightarrow[N]$ and using $S$ qubits of workspace finds a collision with probability at most $O(T^{5/2}S/N)$. From a standard reduction, this also gives a quantum time-space lower bound of $T^{5/2}S=Ω(M^2)$ for solving the element distinctness search problem with constant probability on functions $f:[M]\\rig…",
+   "cves": []
+  },
+  {
+   "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+   "link": "https://arxiv.org/abs/2612.37731v2",
+   "published": "2026-12-22T18:56:53Z",
+   "updated": "2026-12-23T17:11:23Z",
+   "summary": "LLM coding agents can assist in compiler wrong-code testing, where a deterministic C program without undefined behavior prints different outputs at -O0 and -O3. Yet naive CPU offloading exposes a sharp throughput paradox: it cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone Claude Code because validity collapses from 68% to 22%. We …",
+   "cves": []
+  },
+  {
+   "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+   "link": "https://arxiv.org/abs/2612.37651v1",
+   "published": "2026-12-22T18:21:19Z",
+   "updated": null,
+   "summary": "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget. In this paper, we introduce PurpAgent Harness, the first scaffold that seamlessly integrates security re…",
+   "cves": []
+  },
+  {
+   "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+   "link": "https://arxiv.org/abs/2612.37647v1",
+   "published": "2026-12-22T18:20:12Z",
+   "updated": null,
+   "summary": "Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people conversational third parties (CTPs). To enable the systematic study of how and why CTPs are referenced in messages to CAs, we introduce DRIP, a taxonomy that categorises CTP-related messages along four d…",
+   "cves": []
+  },
+  {
+   "title": "A Security Monitoring and Analysis Architecture for IoT",
+   "link": "https://arxiv.org/abs/2612.37590v1",
+   "published": "2026-12-22T17:53:13Z",
+   "updated": null,
+   "summary": "This work proposes a software architecture for cybersecurity monitoring and analysis of Internet of Things (IoT) systems. Alongside the architectural design, we developed a Python reference implementation to validate the proposed model. Moniots, as it was named, enables greater visibility and control over security in IoT networks by facilitating vulnerability detection. The architecture aggregates…",
+   "cves": []
+  },
+  {
+   "title": "Architecture-Driven Medical Device Threat Modeling Using the Ten-Layer Rubric",
+   "link": "https://arxiv.org/abs/2612.37489v1",
+   "published": "2026-12-22T17:03:46Z",
+   "updated": null,
+   "summary": "The Ten-Layer Rubric (10LR) provides a systems engineering methodology for decomposing complex information systems spanning multiple enterprise boundaries. This paper extends the 10LR to architecture-driven threat modeling for connected medical device ecosystems. Building upon published research, the proposed approach addresses all four fundamental threat-modeling questions while complementing est…",
+   "cves": []
+  },
+  {
+   "title": "Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?",
+   "link": "https://arxiv.org/abs/2612.37432v1",
+   "published": "2026-12-22T16:34:14Z",
+   "updated": null,
+   "summary": "Weight-space programming (WSP), in which an LLM reads and rewrites another network's parameters directly with no gradients or training data, is a powerful and rapidly growing capability. It is also inherently dual-use: the same reasoning capability that enables model repair and improvement can also be exploited by adversaries. Previous work shows that large frontier LLMs can implant backdoors, but…",
+   "cves": []
+  },
+  {
+   "title": "Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding",
+   "link": "https://arxiv.org/abs/2612.37424v1",
+   "published": "2026-12-22T16:31:21Z",
+   "updated": null,
+   "summary": "CONTEXT: Large Language Models (LLMs) are rapidly changing the way software systems are developed thanks to their code generation and semantic reasoning capabilities. Yet, LLM-generated code may contain security weaknesses that require close scrutiny by software developers who often lack the expertise, motivation, or awareness to address them. OBJECTIVES: This work explores the use of \\textit{digi…",
+   "cves": []
+  },
+  {
+   "title": "From Detection to Fixing: A Root-Cause-Driven Agentic Repair Framework for RTL Power Side-Channel Leakage",
+   "link": "https://arxiv.org/abs/2612.37414v1",
+   "published": "2026-12-22T16:25:46Z",
+   "updated": null,
+   "summary": "RTL power side-channel (PSC) leakage assessment can detect leakage weaknesses in chip design, but automated repair from these observations remains limited: leakage observations do not reveal the leakage root cause; large language models (LLMs) still lack the knowledge required for PSC leakage repair; a repair may itself introduce new leakage. To address these limitations, this paper presents a roo…",
+   "cves": []
+  },
+  {
+   "title": "Self-Authenticating Diffusion Watermarking for Provenance Verification and Tamper Localization",
+   "link": "https://arxiv.org/abs/2612.37383v2",
+   "published": "2026-12-22T16:15:48Z",
+   "updated": "2026-12-24T12:46:48Z",
+   "summary": "Diffusion watermarks enable robust provenance verification for AI-generated images. However, this desirable robustness can also create attribution ambiguity: a maliciously edited image may remain linked to its original source, causing provenance evidence to be mistaken for evidence of content integrity. A watermark payload is embedded by retaining or swapping pairs of initial latent values, preser…",
+   "cves": []
+  },
+  {
+   "title": "A Fully Black-Box Separation of Key Agreement from Ideal Secret-Key Pseudorandom Codes",
+   "link": "https://arxiv.org/abs/2612.37351v1",
+   "published": "2026-12-22T15:55:55Z",
+   "updated": null,
+   "summary": "A secret-key pseudorandom code (PRC) is a keyed error-correcting scheme in which any polynomial number of encodings are computationally indistinguishable from uniform. Most known constructions rely on structured assumptions, such as LPN or LWE, that also imply public-key encryption (PKE), whereas Garg, Gunn, and Wang (TCC 2025) showed that black-box access to generic primitives, including PKE, can…",
+   "cves": []
+  },
+  {
+   "title": "TEA: Trusted Evaluation through Attestation for Verifiable Distributed Speech Model Benchmarking",
+   "link": "https://arxiv.org/abs/2612.37299v1",
+   "published": "2026-12-22T15:32:01Z",
+   "updated": null,
+   "summary": "Speech model benchmarking includes model inference and result evaluation; fair comparison requires consistent constraints for both stages. Centralized execution provides strong control at substantial computation and integration cost; distributed execution scales more easily but generally lacks verifiable evidence that the prescribed benchmark procedure was followed. To address this gap, we introdu…",
+   "cves": []
+  },
+  {
+   "title": "Cross-provider Refusal of AI Agents: Lessons from Revocation in the Web PKI",
+   "link": "https://arxiv.org/abs/2612.38116v1",
+   "published": "2026-12-22T15:28:51Z",
+   "updated": null,
+   "summary": "Agent identity standards are currently being written, adopting lessons from the certificate system of the web's public key infrastructure (PKI). When a certificate on the web must be revoked, the safeguards in the web's PKI are set up so that browser vendors can withdraw trust in the certificate for their own users without the web's standards requiring them to push this out or the users asking for…",
+   "cves": []
+  },
+  {
+   "title": "When Does a Filtered Finding Count as a Miss? A Case Study of AI-Assisted Smart Contract Auditing",
+   "link": "https://arxiv.org/abs/2612.37242v1",
+   "published": "2026-12-22T15:09:33Z",
+   "updated": null,
+   "summary": "An issue can be absent from a final audit queue because the system never described its mechanism or because review failed to retain a matching observation. We trace four historical reference issues through 236 observations and 17 final candidates in one smart contract audit. Three model reviewers credited the same two observations as complete matches to one issue at discovery and found none in the…",
+   "cves": []
+  },
+  {
+   "title": "TAU: Fast Secure Transformer Inference Using Only Generic MPC Correlations",
+   "link": "https://arxiv.org/abs/2612.37241v1",
+   "published": "2026-12-22T15:08:49Z",
+   "updated": null,
+   "summary": "Transformers are central to modern AI, but secure inference over private inputs and proprietary models remains expensive. In arithmetic MPC, nonlinear layers are a major bottleneck. Existing approaches either use function secret sharing (FSS), which obtains low online latency from function-specific dealer keys, or plain secret sharing, which relies on generic MPC correlations but incurs higher non…",
+   "cves": []
+  },
+  {
+   "title": "Design Space Exploration of SNOW-V Authenticated Encryption Hardware in 65nm for 5G Applications",
+   "link": "https://arxiv.org/abs/2612.37207v1",
+   "published": "2026-12-22T14:47:44Z",
+   "updated": null,
+   "summary": "Cellular networks have evolved from voice-centric systems to high-throughput data networks, increasing the relevance of stream ciphers for wireless security. In contrast to block ciphers designed primarily for bulk data encryption, stream ciphers inherently match the latency-sensitive, energy-constrained, and real-time operational requirements of emerging 5G systems, offering superior throughput-p…",
+   "cves": []
+  },
+  {
+   "title": "Failing Over to HQC Without Collapsing the Gateway: Deadline Analysis, a Terminator Check and Prepared Secrets",
+   "link": "https://arxiv.org/abs/2612.37141v1",
+   "published": "2026-12-22T14:18:09Z",
+   "updated": null,
+   "summary": "Moving a fleet from ML-KEM to its code-based backup, HQC, can push its TLS gateways into metastable failure: devices abandon attempts the gateway keeps computing, and retries sustain the backlog. We measure this on nginx, Apache and bare-metal ARM gateways, model it and test remedies against predictions recorded and hashed before each test; later sessions were also third-party time-stamped. Work c…",
+   "cves": []
+  },
+  {
+   "title": "SMT-Guided Low-Rank Defense Against Data Poisoning in Vertical Federated Learning",
+   "link": "https://arxiv.org/abs/2612.38117v1",
+   "published": "2026-12-22T14:12:40Z",
+   "updated": null,
+   "summary": "Vertical federated learning (VFL) enables organi zations holding disjoint feature sets for common samples to train a joint model without exposing raw features. This feature partitioned protocol also creates a distinctive attack surface: a malicious client can poison its uploaded embeddings while preserving clean-test accuracy, implanting a backdoor in the server model. We propose SMT-LRGuard, an a…",
+   "cves": []
+  },
+  {
+   "title": "SITA Anonymizer: A tool for data anonymization",
+   "link": "https://arxiv.org/abs/2612.37105v1",
+   "published": "2026-12-22T14:02:06Z",
+   "updated": null,
+   "summary": "The growing availability of public datasets has amplified concerns about the online exposure of personal data. In response to that, privacy regulations such as GDPR in Europe and LGPD in Brazil have established strict guidelines for the handling of personal information. In practice, enforcing these regulations often requires multiple anonymization techniques to balance data protection with utility…",
+   "cves": []
+  },
+  {
+   "title": "Shamir's Secret Sharing Is Locally Leakage Resilient at Any Positive Reconstruction Rate",
+   "link": "https://arxiv.org/abs/2612.37095v1",
+   "published": "2026-12-22T13:57:16Z",
+   "updated": null,
+   "summary": "In Shamir's $(n,t)$-secret sharing scheme, any~$t$ shares can reconstruct the secret, while any fewer than~$t$ shares reveal no information about it. However, this security guarantee does not account for an adversary who obtains partial information from every share. Benhamouda et al.\\ (CRYPTO 2018) conjectured that Shamir's scheme over prime fields is resilient to arbitrary 1-bit local leakage at …",
+   "cves": []
+  },
+  {
+   "title": "S3C2 Summit 2026-02: Industry Secure Supply Chain Summit",
+   "link": "https://arxiv.org/abs/2612.37007v1",
+   "published": "2026-12-22T13:16:58Z",
+   "updated": null,
+   "summary": "The software supply chain enables practitioners to engineer scalable software systems, yet it also presents attack vectors. The recent rise of Artificial Intelligence (AI) and Large Language Models (LLMs) has brought benefits for securing the software supply chain, but also poses security risks. At the same time, software supply chain attacks are not only becoming more frequent but also more sophi…",
+   "cves": []
+  },
+  {
+   "title": "Collusion-Resistant Distributed Image Encryption for Mobile Edge Computing via Chaotic Proactive Secret Sharing",
+   "link": "https://arxiv.org/abs/2612.36917v1",
+   "published": "2026-12-22T12:30:53Z",
+   "updated": null,
+   "summary": "Distributed image encryption is increasingly important in mobile edge computing (MEC), where sensitive visual data are processed and stored across mobile devices and edge nodes with heterogeneous trust, intermittent connectivity, and diverse resource constraints. These characteristics make centralized key storage vulnerable to single-point compromise and complicate threshold key recovery when node…",
+   "cves": []
+  },
+  {
+   "title": "InsightLeak: Shared Reasoning Traces Reveal Private Tasks in Multi-Agent Federation",
+   "link": "https://arxiv.org/abs/2612.36803v1",
+   "published": "2026-12-22T11:15:53Z",
+   "updated": null,
+   "summary": "Sharing reasoning traces lets large language model (LLM) agents transfer experience, but can reveal the private tasks behind them. We present InsightLeak, a study of insight leakage in Federation over Text (FoT), where a server distills agents' traces into a shared library. Experiments across six agent models and three domains show that low verbatim overlap can coexist with substantial source expo…",
+   "cves": []
+  },
+  {
+   "title": "AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents",
+   "link": "https://arxiv.org/abs/2612.36688v1",
+   "published": "2026-12-22T10:02:23Z",
+   "updated": null,
+   "summary": "Large language model (LLM) agents increasingly act on users' behalf through external tools and services, exposing a gap between authentication and task-level authorization. Today an agent acts under a bearer credential that impersonates the user. Such a credential carries neither an agent identity nor a verifiable record of the authority the user delegated, so a relying party cannot verify that a …",
+   "cves": []
+  },
+  {
+   "title": "Malware Family Classification, Temporal Robustness, and Multi-Label Capability Detection on the MABEL Benchmark",
+   "link": "https://arxiv.org/abs/2612.36612v1",
+   "published": "2026-12-22T09:19:45Z",
+   "updated": null,
+   "summary": "We investigate automated malware family classification by applying supervised learning to static features from Windows Portable Executable (PE) binaries. Evaluating over 82,000 samples across 400+ families in the condensed MABEL v2.10 corpus, we address three literature challenges: experimental bias and leakage, label noise, and concept drift. First, we train and tune thirteen classifiers via Optu…",
+   "cves": []
+  },
+  {
+   "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
+   "link": "https://arxiv.org/abs/2612.36512v1",
+   "published": "2026-12-22T08:10:04Z",
+   "updated": null,
+   "summary": "Tool-using large language model (LLM) agents are vulnerable to indirect prompt injection: an adversarial instruction hidden in a tool observation. We study defended cases where the bare injection fails but a fluent, optimization-based adversarial suffix induces an attacker-chosen tool call while evading a standard perplexity filter. We ask whether predictive entropy provides a pre-action screen th…",
+   "cves": []
+  },
+  {
+   "title": "CHIRP: Action-Stream Watermarking for Vision-Language-Action Policy Provenance",
+   "link": "https://arxiv.org/abs/2612.36473v1",
+   "published": "2026-12-22T07:44:09Z",
+   "updated": null,
+   "summary": "When a robot execution is disputed, an auditor may need to determine which endpoint or device issued its commands. Existing robot watermarks often require access to policy weights or a particular stochastic sampler. We present CHIRP, an action-stream watermark for deterministic and stochastic vision-language-action (VLA) policies. A trusted endpoint or device adds a low-amplitude chirp after actio…",
+   "cves": []
+  },
+  {
+   "title": "Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks",
+   "link": "https://arxiv.org/abs/2612.37759v1",
+   "published": "2026-12-22T06:58:29Z",
+   "updated": null,
+   "summary": "KV-cache compression has recently been repurposed as a training-free, input-level jailbreak defense, on the assumption that attention-importance rankings (RobustKV) and key-space geometry (AnchorKV) can contribute to a safety decision. We show that safety and KV compression do not couple on the models we test. We find that (i) attention-based token importance is uncorrelated with harmfulness and w…",
+   "cves": []
+  },
+  {
+   "title": "A Geometric Theory of Class Subsetting in Neural Collapse with Applications to Machine Unlearning",
+   "link": "https://arxiv.org/abs/2612.36393v1",
+   "published": "2026-12-22T06:38:48Z",
+   "updated": null,
+   "summary": "Deep neural networks exhibit neural collapse (NC) during the terminal phase of training, where last-layer features and classifiers converge to a highly symmetric simplex equiangular tight frame (simplex ETF). Existing NC theory primarily characterizes the geometry of the complete class set, leaving its evolution under class-set changes largely unexplored. This limitation is particularly relevant t…",
+   "cves": []
+  },
+  {
+   "title": "hierPSI: Privacy-Preserving Threat Intelligence Sharing via Hierarchical Private Set Intersection",
+   "link": "https://arxiv.org/abs/2612.36328v1",
+   "published": "2026-12-22T05:41:05Z",
+   "updated": null,
+   "summary": "Coordinated cyber-attack campaigns routinely reuse network infrastructure across victims in multiple sectors, making the cross-organizational comparison of IP blacklists a powerful mechanism for collective defense. However, direct disclosure of blacklists is inhibited by privacy, competitive, and regulatory constraints, as each list encodes sensitive information about an organization's monitoring …",
+   "cves": []
+  },
+  {
+   "title": "Semi-Quantum Money from Trapdoor One-Way Permutations",
+   "link": "https://arxiv.org/abs/2612.36304v1",
+   "published": "2026-12-22T05:18:51Z",
+   "updated": null,
+   "summary": "The learning with errors (LWE) assumption underlies many quantum cryptographic primitives with classical communication. Recent work has established the post-quantum security of the NOVY statistically hiding commitment scheme (CRYPTO 1992) from trapdoor one-way permutations (TDOWPs). A coherent execution of NOVY provides a form of remote state preparation similar to that used in LWE-based construct…",
+   "cves": []
+  },
+  {
+   "title": "CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders",
+   "link": "https://arxiv.org/abs/2612.36097v1",
+   "published": "2026-12-22T05:10:01Z",
+   "updated": null,
+   "summary": "Poisoning attacks threaten sequential recommender systems by injecting malicious user profiles into training data to promote target items. Existing autoregressive methods train surrogate generators and construct poisoning sequences using target-oriented next-item predictions. However, their attack-oriented design introduces two limitations: (1) during generator training, overly restrictive formula…",
+   "cves": []
+  },
+  {
+   "title": "Quantum Bitcoin: Quantum Work with Classical Verification",
+   "link": "https://arxiv.org/abs/2612.36291v1",
+   "published": "2026-12-22T05:07:53Z",
+   "updated": null,
+   "summary": "Proof of work (PoW) is central to the security of many cryptocurrencies such as Bitcoin. In such systems, PoW enables new blocks of transactions to be validated and added to the blockchain. A PoW puzzle may require significant computational work to solve, but its solution can be verified quickly. A proof of quantum work (PoQW) is a puzzle designed so that generating a proof requires quantum comput…",
+   "cves": []
+  },
+  {
+   "title": "Caught, Missed, or Mislabeled? An Audit of Dynamic Chrome Extension Analysis",
+   "link": "https://arxiv.org/abs/2612.36273v1",
+   "published": "2026-12-22T04:44:45Z",
+   "updated": null,
+   "summary": "Malicious browser extensions are removed from the Chrome Web Store monthly, and public lists of their identifiers are widely used as ground truth in security research. Because static inspection is hindered by obfuscation and dynamically loaded payloads, executing extensions to observe runtime behaviour can directly expose hidden threats. Yet its empirical boundaries remain unclear; we investigate …",
+   "cves": []
+  },
+  {
+   "title": "Same Advisory, Different Answer: Encoding Equivalence Failures in OSV Vulnerability Consumers",
+   "link": "https://arxiv.org/abs/2612.36260v1",
+   "published": "2026-12-22T04:33:49Z",
+   "updated": null,
+   "summary": "Two layouts of one vulnerability advisory can describe the same affected releases yet lead a dependency auditor to propose different upgrades. This paper studies the effect on a frozen export of 26,952 Python Package Index (PyPI) advisories in the Open Source Vulnerabilities (OSV) format. It derives seven layout rewrites from the OSV schema, executes five of them against three pinned tools, and ke…",
+   "cves": []
+  },
+  {
+   "title": "DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs",
+   "link": "https://arxiv.org/abs/2612.36208v1",
+   "published": "2026-12-22T03:30:31Z",
+   "updated": null,
+   "summary": "Large language models often process trusted instructions that specify the task and untrusted data that supply task-relevant content within the same context. Prompt injection arises when adversarial instructions embedded in untrusted data override the trusted task. Instruction-data separation makes this role boundary explicit, but existing approaches enforce it through system-level controls or inpu…",
+   "cves": []
+  },
+  {
+   "title": "uDDS: Universal Distributed Data Sealing for TEE",
+   "link": "https://arxiv.org/abs/2612.36196v1",
+   "published": "2026-12-22T03:24:25Z",
+   "updated": null,
+   "summary": "Trusted Execution Environments (TEEs) provide hardware-rooted confidentiality, yet their native sealing mechanisms remain platform-specific---each platform requires distinct APIs, libraries, and trust assumptions. Intel SGX binds sealed data to individual CPUs, AWS Nitro Enclaves require trusting AWS KMS, and developers must write separate sealing logic for each platform. We present uDDS, a Univer…",
+   "cves": []
+  },
+  {
+   "title": "Systematic Discovery and Exploitation of Implicit Execution Paths in Real-Time 3D Engines",
+   "link": "https://arxiv.org/abs/2612.36194v1",
+   "published": "2026-12-22T03:23:12Z",
+   "updated": null,
+   "summary": "Real-Time 3D Engines (RT3DES), such as Unity and Un- real Engine (UE), support interactive software across gaming, simulation, and AR/VR applications. They increasingly rely on third-party pre-built packages, which RT3DES process during import and build workflows. This processing can invoke package-controlled logic in the development environment, exposing execution paths through which third-party …",
+   "cves": []
+  },
+  {
+   "title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
+   "link": "https://arxiv.org/abs/2612.36131v1",
+   "published": "2026-12-22T02:11:26Z",
+   "updated": null,
+   "summary": "Modern AI agents save compute by editing or deleting parts of their own prompt mid-task. Context Language Models (CLMs) pair those live edits with Suffix Cache Reuse, which keeps GPU key-value memory for surviving text and shifts its positions backward instead of recomputing from scratch. That shortcut leaves a hidden security flaw. Deleting malicious text does not erase its influence. Hidden comm…",
+   "cves": []
+  },
+  {
+   "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
+   "link": "https://arxiv.org/abs/2612.36128v1",
+   "published": "2026-12-22T02:07:33Z",
+   "updated": null,
+   "summary": "Voice agents now answer customer phone lines and act on what callers say: they cancel bookings, issue refunds and read out account details. CK-Red attacks such agents in speech, turn by turn, with an attacker that changes tactics after every refusal. We test twelve voice agents from nine vendors: nine speech-to-speech models and three cascaded platforms. Each runs the same airline customer-service…",
+   "cves": []
+  },
+  {
+   "title": "Beyond the Trust Boundary: A Large-Scale Security Measurement of gRPC Deployments in the Wild",
+   "link": "https://arxiv.org/abs/2612.36058v1",
+   "published": "2026-12-22T00:39:31Z",
+   "updated": null,
+   "summary": "gRPC has become a core communication framework for cloud applications, including orchestration systems, databases, AI inference services, and network-management software. Many of these systems expose backend gRPC APIs intended only for trusted services or administrators, relying on trusted-network deployment assumptions or optional authentication mechanisms. When these trust assumptions fail, Inte…",
+   "cves": []
+  },
+  {
+   "title": "Safe, Age-Appropriate GenAI from the Perspectives of Platforms, Parents, and Children",
+   "link": "https://arxiv.org/abs/2612.36039v1",
+   "published": "2026-12-22T00:10:44Z",
+   "updated": null,
+   "summary": "Children's use of generative AI is rapidly rising, driven by easy access to general-purpose chatbots, a growing ecosystem of child-specific GenAI apps, and increasing adoption of GenAI in educational contexts. However, parents have limited control over their children's consumption of AI content, with non-standardized parental controls across tools and vague content filters. We systematically study…",
+   "cves": []
+  },
+  {
+   "title": "HoneyAgent: When Do Deception Tripwires Reveal Hijacked LLM Agents?",
+   "link": "https://arxiv.org/abs/2612.36015v1",
+   "published": "2026-12-21T23:40:11Z",
+   "updated": null,
+   "summary": "LLM agents read emails, files, and web pages that an attacker can write, and a hidden instruction can make the agent act for the attacker without any runtime signal of compromise. Deception promises such a signal: a decoy that no legitimate task touches should only be touched by a hijacked agent. We measure when this holds. HoneyAgent adds honey-tools, plausible tools that no legitimate task needs…",
+   "cves": []
+  },
+  {
+   "title": "Prompting Strategies and Confidence Filtering in Agentic LLM Vulnerability Detection: An Empirical Study",
+   "link": "https://arxiv.org/abs/2612.35982v1",
+   "published": "2026-12-21T23:01:21Z",
+   "updated": null,
+   "summary": "Large Language Model (LLM) agents are increasingly used for vulnerability detection. They often leverage confidence filters and non-neutral prompts, e.g., instructing the model to act like an expert, telling it that a vulnerability is present, or framing the task as identifying \"the one real bug\" among false leads. However, the effects of these strategies on detection performance and cost have not…",
+   "cves": []
+  },
+  {
+   "title": "When Delsarte meets Regev: a quantum algorithm for sampling dual points from Homogeneous spaces",
+   "link": "https://arxiv.org/abs/2612.35946v1",
+   "published": "2026-12-21T22:24:32Z",
+   "updated": null,
+   "summary": "Regev's quantum reduction has proved to be a fundamental quantum algorithm in cryptography, but also in quantum computing. This reduction demonstrated that Learning With Errors (LWE) is a problem particularly well-suited to cryptography by identifying its source of hardness and thereby providing strong guarantees regarding its difficulty. Regev's framework has also proved to be useful in demonstra…",
+   "cves": []
+  },
+  {
+   "title": "A Privacy Washing Evaluation Framework",
+   "link": "https://arxiv.org/abs/2612.35929v1",
+   "published": "2026-12-21T22:06:40Z",
+   "updated": null,
+   "summary": "Privacy washing happens when an organization claims to implement measures to protect privacy while omitting potential harms that remain in spite of the measures, or are introduced by them. We propose a methodology to help data protection officers, regulators, researchers, and journalists recognize privacy washing, illustrated with real-world examples.",
+   "cves": []
+  },
+  {
+   "title": "PULSE: Real-Time Flagging of Patch-Induced Stop-Sign Misses in Autonomous Vehicles",
+   "link": "https://arxiv.org/abs/2612.37756v1",
+   "published": "2026-12-21T22:00:34Z",
+   "updated": null,
+   "summary": "Autonomous vehicles rely on camera-based object detectors to find stop signs, and a printed adversarial patch can hide a sign from the detector for long enough that the vehicle does not stop. Defenses that remove the patch are too slow to run on every frame of an embedded computer, so recent work runs them only when a low-cost trigger suspects an attack. We show that a fixed trigger does not trans…",
+   "cves": []
+  },
+  {
+   "title": "DID for Secure AIS Messages and Data Delivery for Maritime Vessels",
+   "link": "https://arxiv.org/abs/2612.35866v1",
+   "published": "2026-12-21T21:17:30Z",
+   "updated": null,
+   "summary": "GNSS and AIS messages are prone to spoofing, man-in-the-middle, or replay attacks. Protection against rogue vessels flooding AIS messages remains a challenge. Furthermore, vessels currently lack an accountability mechanism for their reported coordinates. Consequently, a vessel with malicious intent or one that has been compromised may potentially provide false positional information, thereby disru…",
+   "cves": []
+  },
+  {
+   "title": "A Semi-Free-Start Collision for 42-Round SHA-256",
+   "link": "https://arxiv.org/abs/2612.35824v1",
+   "published": "2026-12-21T20:37:15Z",
+   "updated": null,
+   "summary": "Prior semi-free-start (SFS) collisions for round-reduced SHA-256 reached 38 steps (Mendel, Nad, and Schlaffer, EUROCRYPT 2013), 39 steps (Li, Liu, and Wang, EUROCRYPT 2024), and 40 steps (AIMind, 16 December 2026). We exhibit a concrete SFS collision for the unmodified FIPS 180-4 SHA-256 compression function reduced to its first 42 rounds. The witness consists of a single freely chosen 256-bit cha…",
+   "cves": []
+  },
+  {
+   "title": "Where AI Assurance Ends: Designing Forensic Readiness into AI Systems",
+   "link": "https://arxiv.org/abs/2612.35813v1",
+   "published": "2026-12-21T20:32:58Z",
+   "updated": null,
+   "summary": "Artificial intelligence (AI) systems are now evaluated before deployment, monitored while they run and constrained by runtime policy. These assurance practices answer a question asked while the system is operating: is it behaving as intended? Forensic investigation asks a different question after the fact: what did the system do, why, and can that account be defended to someone who was not present…",
+   "cves": []
+  },
+  {
+   "title": "Machine-Checked Security and Correctness Verification of the pKVM Hypervisor",
+   "link": "https://arxiv.org/abs/2612.35739v1",
+   "published": "2026-12-21T19:46:55Z",
+   "updated": null,
+   "summary": "The protected KVM (pKVM) hypervisor in the Android Linux kernel protects security-critical workloads from a compromised host. Its guarantees rest on a lowvisor deployed on millions of devices but assured to date only through code review and testing. We present the first machine-checked verification of pKVM, proving both its security and its correctness. For security, we prove confidentiality and i…",
+   "cves": []
+  },
+  {
+   "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+   "link": "https://arxiv.org/abs/2612.35728v1",
+   "published": "2026-12-21T19:37:33Z",
+   "updated": null,
+   "summary": "LLM agents are increasingly deployed as teams, in which some agents read untrusted external data while more privileged agents take consequential actions. We ask how this division of labor changes a system's exposure to indirect prompt injection, where an attacker hides an instruction in the data an agent reads. We introduce FinMAS, a financial multi-agent-system security benchmark: 57 realistic ag…",
+   "cves": []
+  },
+  {
+   "title": "CATA-KEY: Compromise-Aware Trust-Adaptive Authenticated Key Establishment Framework for Smart Grids",
+   "link": "https://arxiv.org/abs/2612.35711v1",
+   "published": "2026-12-21T19:28:23Z",
+   "updated": null,
+   "summary": "Smart grid deployments require authenticated key establishment for millions of field devices with varying computational capabilities and risks of compromise. Existing schemes commonly rely on fixed handshakes, imposing the same cryptographic cost on trusted and suspicious nodes while lacking independent authentication when identity credentials are compromised. This paper presents CATA-KEY, a compr…",
+   "cves": []
+  },
+  {
+   "title": "Signals and Limits of Black-Box Text Watermark Detection",
+   "link": "https://arxiv.org/abs/2612.35509v1",
+   "published": "2026-12-21T18:58:36Z",
+   "updated": null,
+   "summary": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone. One established black-box test, SRI, asks a model to choose a fruit in sentences such as \"I ate 1111 ___.\" A watermark that biases the next token us…",
+   "cves": []
+  },
+  {
+   "title": "Can You Track Your Post-Quantum Migration? Lessons from a Ground-Truth Testbed for PQC Readiness Tools",
+   "link": "https://arxiv.org/abs/2612.35590v1",
+   "published": "2026-12-21T18:54:38Z",
+   "updated": null,
+   "summary": "In recent years, organizations have widely used assessment tools and cryptographic inventories to track their migration to post-quantum cryptography (PQC). This study aims to investigate and evaluate well-known assessment tools on an open testbed of 16 TLS, SSH, and MQTT server configurations with 108 predefined properties. It also measured the default key exchange of client applications along wit…",
+   "cves": []
+  },
+  {
+   "title": "Winter Solstice: A Compact Constant-Sum Winternitz One-Time Signature for Quantum-Secure Blockchains",
+   "link": "https://arxiv.org/abs/2612.35465v1",
+   "published": "2026-12-21T18:47:52Z",
+   "updated": null,
+   "summary": "We describe Winter Solstice, a quantum-secure signature scheme in the Winternitz One-Time Signature (WOTS) family, whose length and verification costs, when optimized based on the security needs associated with blockchain token transfers, approach those of ECDSA. Winter Solstice is based on a collection of technical constructions that provide enough security. For example, while it is imperative to…",
+   "cves": []
+  },
+  {
+   "title": "When Agent Records Cannot Identify an Origin: Observational Equivalence, Evidence Dependency and Evaluative Reporting in Multi-Agent Incident Forensics",
+   "link": "https://arxiv.org/abs/2612.35142v1",
+   "published": "2026-12-21T16:29:59Z",
+   "updated": null,
+   "summary": "Autonomous multi-agent systems built on large language models delegate tasks, spawn subordinate agents, exchange intermediate claims and propagate compromised states. After an incident, the surviving records may be incomplete, mutually dependent, false, or cryptographically intact without preserving the causal origin of the event. We ask a question that precedes any attribution algorithm: when can…",
+   "cves": []
+  },
+  {
+   "title": "MotionLeak: Assessing Motion-Based Privacy Leakage in the Age of Multimodal Large Language Models",
+   "link": "https://arxiv.org/abs/2612.35017v1",
+   "published": "2026-12-21T15:27:20Z",
+   "updated": null,
+   "summary": "In daily life, humans inevitably leak physical motion cues, such as hand movements while writing, finger shifts while typing, and lip articulation while speaking. Although specialized attack models have long proved these unavoidable side channels exploitable, they now enter a new paradigm driven by general-purpose multimodal large language models (MLLMs) with rapidly emerging intelligence and vide…",
+   "cves": []
+  },
+  {
+   "title": "Bounds on the girth of the Cayley graph and minimum collision length for Cayley hash functions based on matrices",
+   "link": "https://arxiv.org/abs/2612.35008v1",
+   "published": "2026-12-21T15:25:11Z",
+   "updated": null,
+   "summary": "Cayley hash functions map binary strings to elements of a semigroup by evaluating the input as a product of designated semigroup generators. While this construction confers appealing structural and homomorphic properties, its collision resistance depends, in particular, on the absence of short relations between the generators. In this paper, we establish explicit lower bounds on collision lengths …",
+   "cves": []
+  },
+  {
+   "title": "Provably Fair Disappointment: You Still Didn't Win, but Now You Can Verify It",
+   "link": "https://arxiv.org/abs/2612.34951v1",
+   "published": "2026-12-21T14:58:17Z",
+   "updated": null,
+   "summary": "Every year on the 22nd of December, the Spanish Christmas Lottery gives away thousands of million of euros in prizes among the holders of 1807 winning numbers. Although the ceremony is public, broadcast live and supervised by officials, no one watching it can verify a posteriori that the winning numbers were drawn uniformly at random. Worse still, no one can rule out that somebody knew some of the…",
+   "cves": []
+  }
+ ]
+}

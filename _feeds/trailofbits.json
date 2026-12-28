@@ -1,0 +1,35 @@
+{
+ "id": "trailofbits",
+ "name": "Trail of Bits blog",
+ "kind": "research",
+ "format": "rss",
+ "for": [
+  "watch",
+  "cyber"
+ ],
+ "covers": "Trail of Bits blog",
+ "source": "https://blog.trailofbits.com/feed/",
+ "fetched_at": "2026-12-28T02:21:37Z",
+ "status": "ok",
+ "items_total": 20,
+ "items_14d": 2,
+ "newest": "2026-12-23T12:00:00Z",
+ "items": [
+  {
+   "title": "Build a cryptographic inventory with Cryptogrep",
+   "link": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/",
+   "published": "2026-12-23T12:00:00Z",
+   "updated": null,
+   "summary": "Before you can migrate to post-quantum cryptography, you need to know which cryptographic algorithms your code uses. Today we’re releasing Cryptogrep , a static analysis tool that finds and inventories cryptographic use across an entire codebase. It lets you identify use of 256-bit elliptic curve cryptography or non-post-quantum cryptography and builds a CycloneDX inventory for your codebase. Cryp…",
+   "cves": []
+  },
+  {
+   "title": "Escaping the Lean web editor's sandbox",
+   "link": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
+   "published": "2026-12-22T12:00:00Z",
+   "updated": null,
+   "summary": "We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation. The issue was caused by a missing flag in the editor’s sandbox configuration, which affected the interprocess communication (IPC) message queue. Lean fixed the bug last month by adding --unshare-ipc to the web editor’s Bubbl…",
+   "cves": []
+  }
+ ]
+}

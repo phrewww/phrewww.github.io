@@ -1,0 +1,28 @@
+{
+ "id": "fortinet",
+ "name": "Fortinet PSIRT advisories",
+ "kind": "vendor",
+ "format": "rss",
+ "for": [
+  "cyber"
+ ],
+ "covers": "Fortinet PSIRT advisories",
+ "source": "https://www.fortiguard.com/rss/ir.xml",
+ "fetched_at": "2026-12-28T02:21:28Z",
+ "status": "ok",
+ "items_total": 50,
+ "items_14d": 1,
+ "newest": "2026-12-14T07:00:00Z",
+ "items": [
+  {
+   "title": "SSHole password authentication bypass (CVE-2026-123158)",
+   "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-297",
+   "published": "2026-12-14T07:00:00Z",
+   "updated": null,
+   "summary": "CVSSv3 Score: 8.1 CVE-2026-123158sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any password between 256 and 1024 characters succeeds. An example of a platform using musl libc without PAM is A…",
+   "cves": [
+    "CVE-2026-123158"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "cert-eu",
+ "name": "CERT-EU security advisories",
+ "kind": "authority",
+ "format": "rss",
+ "for": [
+  "cyber"
+ ],
+ "covers": "CERT-EU security advisories",
+ "source": "https://cert.europa.eu/publications/security-advisories-rss",
+ "fetched_at": "2026-12-28T02:21:26Z",
+ "status": "ok",
+ "items_total": 10,
+ "items_14d": 2,
+ "newest": "2026-12-21T16:48:57Z",
+ "items": [
+  {
+   "title": "2026-029: Critical Vulnerability in Keycloak",
+   "link": "https://cert.europa.eu/publications/security-advisories/2026-029/",
+   "published": "2026-12-21T16:48:57Z",
+   "updated": null,
+   "summary": "On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability to impersonate local users, including realm administrators. CERT-EU recommends updating affected deployments as soon as possible.",
+   "cves": []
+  },
+  {
+   "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+   "link": "https://cert.europa.eu/publications/security-advisories/2026-028/",
+   "published": "2026-12-17T11:31:02Z",
+   "updated": null,
+   "summary": "On 16 December 2026, Cisco published a security advisory addressing a critical vulnerability affecting Cisco Secure Firewall Adaptive Security Appliance (ASA) and Firewall Threat Defense (FTD) software. The vulnerability could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. According to Cisco, the vulnerability was fixed in the first fixed releases that a…",
+   "cves": []
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "id": "huggingface",
+ "name": "Hugging Face blog",
+ "kind": "vendor",
+ "format": "rss",
+ "for": [
+  "watch"
+ ],
+ "covers": "Hugging Face blog",
+ "source": "https://huggingface.co/blog/feed.xml",
+ "fetched_at": "2026-12-28T02:21:38Z",
+ "status": "ok",
+ "items_total": 100,
+ "items_14d": 13,
+ "newest": "2026-12-21T18:12:39Z",
+ "items": [
+  {
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "published": "2026-12-21T18:12:39Z",
+   "updated": null,
+   "summary": "",
+   "cves": []
+  },
+  {
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "published": "2026-12-21T17:08:49Z",
+   "updated": null,
+   "summary": "",
+   "cves": []
+  },
+  {
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "published": "2026-12-18T00:00:00Z",
+   "updated": null,
+   "summary": "",
+   "cves": []
+  },
+  {
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "published": "2026-12-17T19:24:18Z",
+   "updated": null,
+   "summary": "",
+   "cves": []
+  },
+  {
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "published": "2026-12-17T17:52:43Z",
+   "updated": null,
+   "summary": "",
+   "cves": []
+  },
+  {
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "published": "2026-12-17T00:00:00Z",
+   "updated": null,
+   "summary": "",
+   "cves": []
+  },
+  {
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "link": "https://huggingface.co/blog/smolswarm",
+   "published": "2026-12-17T00:00:00Z",
+   "updated": null,
+   "summary": "",
+   "cves": []
+  },
+  {
+   "title": "Hugging Face Memo Series",
+   "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "published": "2026-12-16T12:20:44Z",
+   "updated": null,
+   "summary": "",
+   "cves": []
+  },
+  {
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "link": "https://huggingface.co/blog/tokenizers-v1-release",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": "",
+   "cves": []
+  },
+  {
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "published": "2026-12-15T15:47:52Z",
+   "updated": null,
+   "summary": "",
+   "cves": []
+  },
+  {
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "published": "2026-12-15T15:13:08Z",
+   "updated": null,
+   "summary": "",
+   "cves": []
+  },
+  {
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "link": "https://huggingface.co/blog/diffusersjs",
+   "published": "2026-12-15T00:00:00Z",
+   "updated": null,
+   "summary": "",
+   "cves": []
+  },
+  {
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "link": "https://huggingface.co/blog/phonon-small",
+   "published": "2026-12-15T00:00:00Z",
+   "updated": null,
+   "summary": "",
+   "cves": []
+  }
+ ]
+}

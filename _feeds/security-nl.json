@@ -1,0 +1,419 @@
+{
+ "id": "security-nl",
+ "name": "Security.nl",
+ "kind": "news",
+ "format": "rss",
+ "for": [
+  "cyber",
+  "watch"
+ ],
+ "covers": null,
+ "source": "https://www.security.nl/rss/headlines.xml",
+ "fetched_at": "2026-12-28T02:21:33Z",
+ "status": "ok",
+ "items_total": 50,
+ "items_14d": 50,
+ "newest": "2026-12-26T15:07:06Z",
+ "items": [
+  {
+   "title": "'Malafide NCSC-app fraudeert via NFC met betaalpas van slachtoffers'",
+   "link": "https://www.security.nl/posting/967518/%27Malafide+NCSC-app+fraudeert+via+NFC+met+betaalpas+van+slachtoffers%27?channel=rss",
+   "published": "2026-12-26T15:07:06Z",
+   "updated": null,
+   "summary": "De malafide app van het Nationaal Cyber Security Centrum (NCSC) waarvoor de Fraudehelpdesk laatst waarschuwde fraudeert via NFC ...",
+   "cves": []
+  },
+  {
+   "title": "Apple-lek maakt zero-click-aanval via AirDrop mogelijk",
+   "link": "https://www.security.nl/posting/967512/Apple-lek+maakt+zero-click-aanval+via+AirDrop+mogelijk?channel=rss",
+   "published": "2026-12-26T14:39:12Z",
+   "updated": null,
+   "summary": "Een kwetsbaarheid in iOS en macOS maakt een zero-click-aanval via AirDrop mogelijk, ook als gebruikers AirDrop hebben ingesteld ...",
+   "cves": []
+  },
+  {
+   "title": "Consumentenbond: 'Verbod Meta-camerabril fantastisch nieuws voor samenleving'",
+   "link": "https://www.security.nl/posting/967509/Consumentenbond%3A+%27Verbod+Meta-camerabril+fantastisch+nieuws+voor+samenleving%27?channel=rss",
+   "published": "2026-12-26T14:17:28Z",
+   "updated": null,
+   "summary": "Het verbod op camerabrillen van Meta is fantastisch nieuws voor de samenleving, zo reageert de Consumentenbond op de uitspraak ...",
+   "cves": []
+  },
+  {
+   "title": "Coinbase meldt diefstal van 'corporate cash' via bug in platform",
+   "link": "https://www.security.nl/posting/967507/Coinbase+meldt+diefstal+van+%27corporate+cash%27+via+bug+in+platform?channel=rss",
+   "published": "2026-12-26T14:08:23Z",
+   "updated": null,
+   "summary": "Aanvallers zijn erin geslaagd om bij cryptobeurs Coinbase een niet nader genoemd bedrag aan 'corporate cash' te stelen. Dat ...",
+   "cves": []
+  },
+  {
+   "title": "Achmea, Menzis en DELA waarschuwen 350.000 klanten voor datalek",
+   "link": "https://www.security.nl/posting/967502/Achmea%2C+Menzis+en+DELA+waarschuwen+350_000+klanten+voor+datalek?channel=rss",
+   "published": "2026-12-26T13:50:01Z",
+   "updated": null,
+   "summary": "Verzekeringsmaatschappen Achmea, Menzis en DELA hebben 350.000 klanten gewaarschuwd voor een datalek, nadat er een hack bij ...",
+   "cves": []
+  },
+  {
+   "title": "Microsoft waarschuwt voor Windows SMB-lek, werkt aan beveiligingsupdate",
+   "link": "https://www.security.nl/posting/967360/Microsoft+waarschuwt+voor+Windows+SMB-lek%2C+werkt+aan+beveiligingsupdate?channel=rss",
+   "published": "2026-12-24T11:28:03Z",
+   "updated": null,
+   "summary": "Microsoft waarschuwt voor een kwetsbaarheid in de SMB-implementatie in Windows en werkt aan een beveiligingsupdate. Wanneer de ...",
+   "cves": []
+  },
+  {
+   "title": "Rechtbank verbiedt verkoop van Meta-camerabril in Nederland",
+   "link": "https://www.security.nl/posting/967362/Rechtbank+verbiedt+verkoop+van+Meta-camerabril+in+Nederland?channel=rss",
+   "published": "2026-12-24T11:09:00Z",
+   "updated": null,
+   "summary": "De rechtbank Amsterdam heeft vandaag de verkoop van de Meta-camerabril in Nederland verboden. Ook mag Meta geen opnamen meer ...",
+   "cves": []
+  },
+  {
+   "title": "MoneyGram schikt datalek veroorzaakt door social engineering van helpdesk",
+   "link": "https://www.security.nl/posting/967355/MoneyGram+schikt+datalek+veroorzaakt+door+social+engineering+van+helpdesk?channel=rss",
+   "published": "2026-12-24T10:37:33Z",
+   "updated": null,
+   "summary": "Betalingsverwerker MoneyGram heeft in de Verenigde Staten een zaak over een datalek geschikt dat werd veroorzaakt door social ...",
+   "cves": []
+  },
+  {
+   "title": "Kamervragen over cyberweerbaarheid van het Nederlandse spoor",
+   "link": "https://www.security.nl/posting/967348/Kamervragen+over+cyberweerbaarheid+van+het+Nederlandse+spoor?channel=rss",
+   "published": "2026-12-24T10:12:33Z",
+   "updated": null,
+   "summary": "In de Tweede Kamer zijn vragen gesteld aan staatssecretaris Bertram van Infrastructuur en Waterstaat over de cyberweerbaarheid ...",
+   "cves": []
+  },
+  {
+   "title": "Data 4,6 miljoen klanten Stanley Black & Decker gelekt op internet",
+   "link": "https://www.security.nl/posting/967343/Data+4%2C6+miljoen+klanten+Stanley+Black+%26+Decker+gelekt+op+internet?channel=rss",
+   "published": "2026-12-24T09:35:26Z",
+   "updated": null,
+   "summary": "Criminelen hebben de persoonlijke gegevens van 4,6 miljoen klanten van gereedschapfabrikant Stanley Black & Decker, het ...",
+   "cves": []
+  },
+  {
+   "title": "Woonbond start meldpunt voor problemen met digitale sloten",
+   "link": "https://www.security.nl/posting/967338/Woonbond+start+meldpunt+voor+problemen+met+digitale+sloten?channel=rss",
+   "published": "2026-12-24T09:15:09Z",
+   "updated": null,
+   "summary": "Woonbond Jongeren, het Landelijk Overleg Studentenhuurders (LOS) en de Landelijke Studentenvakbond (LSVb) zijn een meldpunt ...",
+   "cves": []
+  },
+  {
+   "title": "Rotterdam verbiedt camerabrillen in gebouwen en publieke voorzieningen",
+   "link": "https://www.security.nl/posting/967332/Rotterdam+verbiedt+camerabrillen+in+gebouwen+en+publieke+voorzieningen?channel=rss",
+   "published": "2026-12-24T09:01:02Z",
+   "updated": null,
+   "summary": "De gemeente Rotterdam gaat het dragen van camerabrillen in eigen gebouwen en publieke voorzieningen zoals stadskantoren, ...",
+   "cves": []
+  },
+  {
+   "title": "'Website certificaatautoriteit DigiCert bevatte creditcardsteler'",
+   "link": "https://www.security.nl/posting/967331/%27Website+certificaatautoriteit+DigiCert+bevatte+creditcardsteler%27?channel=rss",
+   "published": "2026-12-24T08:42:38Z",
+   "updated": null,
+   "summary": "De website van certificaatautoriteit DigiCert bevatte malware speciaal ontwikkeld voor het stelen van creditcardgegevens, zo ...",
+   "cves": []
+  },
+  {
+   "title": "Bits of Freedom start campagne tegen 'vergaande sluipwetten in Nederland'",
+   "link": "https://www.security.nl/posting/967318/Bits+of+Freedom+start+campagne+tegen+%27vergaande+sluipwetten+in+Nederland%27?channel=rss",
+   "published": "2026-12-24T07:49:19Z",
+   "updated": null,
+   "summary": "Burgerrechtenbeweging Bits of Freedom (BoF) is een campagne gestart tegen twee 'vergaande sluipwetten in Nederland', waardoor ...",
+   "cves": []
+  },
+  {
+   "title": "Datalek Oldenzaal raakt burgerservicenummers duizenden inwoners",
+   "link": "https://www.security.nl/posting/967315/Datalek+Oldenzaal+raakt+burgerservicenummers+duizenden+inwoners?channel=rss",
+   "published": "2026-12-24T07:34:22Z",
+   "updated": null,
+   "summary": "De gemeente Oldenzaal heeft te maken gekregen met een datalek, waarbij namen, geslacht, geboortedata en burgerservicenummers ...",
+   "cves": []
+  },
+  {
+   "title": "Australische toezichthouder haalt systemen offline tijdens feestdagen",
+   "link": "https://www.security.nl/posting/967253/Australische+toezichthouder+haalt+systemen+offline+tijdens+feestdagen?channel=rss",
+   "published": "2026-12-23T14:30:25Z",
+   "updated": null,
+   "summary": "De Australische financiële toezichthouder ASIC heeft allerlei systemen offline gehaald om cyberaanvallen tijdens de feestdagen ...",
+   "cves": []
+  },
+  {
+   "title": "Signal slaat alarm over AI-assistenten: 'Vergelijkbaar met malware'",
+   "link": "https://www.security.nl/posting/967240/Signal+slaat+alarm+over+AI-assistenten%3A+%27Vergelijkbaar+met+malware%27?channel=rss",
+   "published": "2026-12-23T13:59:02Z",
+   "updated": null,
+   "summary": "Chatapp Signal, alsmede alle andere applicaties, kunnen de privacy van hun gebruikers straks niet meer beschermen als de ...",
+   "cves": []
+  },
+  {
+   "title": "AT&T schikt zaak over twee grote datalekken voor 59 miljoen dollar",
+   "link": "https://www.security.nl/posting/967219/AT%26T+schikt+zaak+over+twee+grote+datalekken+voor+59+miljoen+dollar?channel=rss",
+   "published": "2026-12-23T12:15:18Z",
+   "updated": null,
+   "summary": "De Amerikaanse telecomprovider AT&T heeft een zaak die in de Verenigde Staten was aangespannen over twee grote datalekken ...",
+   "cves": []
+  },
+  {
+   "title": "Britse toezichthouder: teveel datalekken door ontbreken basismaatregelen",
+   "link": "https://www.security.nl/posting/967208/Britse+toezichthouder%3A+teveel+datalekken+door+ontbreken+basismaatregelen?channel=rss",
+   "published": "2026-12-23T11:15:51Z",
+   "updated": null,
+   "summary": "Teveel datalekken worden nog altijd veroorzaakt doordat bedrijven en organisaties nalaten de basismaatregelen te nemen voor het ...",
+   "cves": []
+  },
+  {
+   "title": "Kan een securitybedrijf juridische gevolgen ondervinden wanneer het zich niet aan een embargo houdt?",
+   "link": "https://www.security.nl/posting/967201/Kan+een+securitybedrijf+juridische+gevolgen+ondervinden+wanneer+het+zich+niet+aan+een+embargo+houdt%3F?channel=rss",
+   "published": "2026-12-23T10:48:04Z",
+   "updated": null,
+   "summary": "Juridische vraag: Recentelijk waren er twee ernstige kwetsbaarheden in PHP. Verschillende cybersecuritybedrijven hadden onder ...",
+   "cves": []
+  },
+  {
+   "title": "ID-kaartgegevens 292.000 mensen gestolen bij hack postbedrijf Bpost",
+   "link": "https://www.security.nl/posting/967193/ID-kaartgegevens+292_000+mensen+gestolen+bij+hack+postbedrijf+Bpost?channel=rss",
+   "published": "2026-12-23T10:43:36Z",
+   "updated": null,
+   "summary": "Bij de hack van het Belgische postbedrijf Bpost zijn de identiteitskaartgegevens van 292.000 mensen gestolen, zo heeft het zelf ...",
+   "cves": []
+  },
+  {
+   "title": "Roompot getroffen door datalek: 'Persoonlijke gegevens gasten gestolen'",
+   "link": "https://www.security.nl/posting/967183/Roompot+getroffen+door+datalek%3A+%27Persoonlijke+gegevens+gasten+gestolen%27?channel=rss",
+   "published": "2026-12-23T10:15:00Z",
+   "updated": null,
+   "summary": "Beheerder van vakantieparken Roompot heeft gasten gewaarschuwd voor een datalek waarbij hun persoonlijke gegevens zijn ...",
+   "cves": []
+  },
+  {
+   "title": "Microsoft waarschuwt voor hack van Ivanti-platform: 'Mailboxen doorzocht'",
+   "link": "https://www.security.nl/posting/967180/Microsoft+waarschuwt+voor+hack+van+Ivanti-platform%3A+%27Mailboxen+doorzocht%27?channel=rss",
+   "published": "2026-12-23T10:04:15Z",
+   "updated": null,
+   "summary": "Microsoft waarschuwt organisaties voor een hack van het Ivanti ITSM-platform, waarbij allerlei vertrouwelijke gegevens zijn ...",
+   "cves": []
+  },
+  {
+   "title": "ServiceNow meldt misbruik van kritiek beveiligingslek in AI-platform",
+   "link": "https://www.security.nl/posting/967169/ServiceNow+meldt+misbruik+van+kritiek+beveiligingslek+in+AI-platform?channel=rss",
+   "published": "2026-12-23T09:26:55Z",
+   "updated": null,
+   "summary": "Aanvallers maken misbruik van een kritieke kwetsbaarheid in het AI-platform van softwarebedrijf ServiceNow, zo heeft het zelf ...",
+   "cves": []
+  },
+  {
+   "title": "Japans drankenconcern Suntory staakt leveringen door cyberaanval",
+   "link": "https://www.security.nl/posting/967162/Japans+drankenconcern+Suntory+staakt+leveringen+door+cyberaanval?channel=rss",
+   "published": "2026-12-23T09:13:50Z",
+   "updated": null,
+   "summary": "Het Japanse dranken- en voedselconcern Suntory heeft door een cyberaanval leveringen gestaakt. Daarnaast zijn bij de aanval ...",
+   "cves": []
+  },
+  {
+   "title": "ECB verwacht als gevolg van cyberaanvallen meer bankstoringen",
+   "link": "https://www.security.nl/posting/967157/ECB+verwacht+als+gevolg+van+cyberaanvallen+meer+bankstoringen?channel=rss",
+   "published": "2026-12-23T08:57:00Z",
+   "updated": null,
+   "summary": "Mensen moeten als gevolg van cyberaanvallen rekening houden met meer bankstoringen, zo stelt de Europese Centrale Bank (ECB). ...",
+   "cves": []
+  },
+  {
+   "title": "OpenWrt-routers via kritiek beveiligingslek volledig over te nemen",
+   "link": "https://www.security.nl/posting/967093/OpenWrt-routers+via+kritiek+beveiligingslek+volledig+over+te+nemen?channel=rss",
+   "published": "2026-12-22T15:50:18Z",
+   "updated": null,
+   "summary": "OpenWrt-routers zijn via een kritieke kwetsbaarheid volledig door ongeauthenticeerde aanvallers over te nemen. Er is een ...",
+   "cves": []
+  },
+  {
+   "title": "ABN Amro moet fraudeslachtoffers 228.000 euro betalen: 'Zorgplicht geschonden'",
+   "link": "https://www.security.nl/posting/967087/ABN+Amro+moet+fraudeslachtoffers+228_000+euro+betalen%3A+%27Zorgplicht+geschonden%27?channel=rss",
+   "published": "2026-12-22T15:29:32Z",
+   "updated": null,
+   "summary": "ABN Amro moet klanten die het slachtoffer van bankhelpdeskfraude zijn geworden in totaal 228.000 euro betalen, zo heeft de ...",
+   "cves": []
+  },
+  {
+   "title": "Autoriteit Persoonsgegevens staakt onderzoek naar gemeente Dordrecht",
+   "link": "https://www.security.nl/posting/967080/Autoriteit+Persoonsgegevens+staakt+onderzoek+naar+gemeente+Dordrecht?channel=rss",
+   "published": "2026-12-22T14:24:25Z",
+   "updated": null,
+   "summary": "De Autoriteit Persoonsgegevens (AP) is het onderzoek dat het naar de gemeente Dordrecht deed gestaakt. Volgens de ...",
+   "cves": []
+  },
+  {
+   "title": "Dieet-app Yazio lekt persoonlijke gegevens van gebruikers",
+   "link": "https://www.security.nl/posting/967067/Dieet-app+Yazio+lekt+persoonlijke+gegevens+van+gebruikers?channel=rss",
+   "published": "2026-12-22T13:21:13Z",
+   "updated": null,
+   "summary": "Dieet-app en calorieteller Yazio heeft de persoonlijke gegevens van gebruikers gelekt. Een aanvaller wist toegang tot interne ...",
+   "cves": []
+  },
+  {
+   "title": "Ivanti haalt ITSM-cloudomgeving wegens security-incident offline",
+   "link": "https://www.security.nl/posting/967023/Ivanti+haalt+ITSM-cloudomgeving+wegens+security-incident+offline?channel=rss",
+   "published": "2026-12-22T12:23:18Z",
+   "updated": null,
+   "summary": "Cybersecuritybedrijf Ivanti heeft wegens een security-incident de Ivanti IT Service Management (ITSM) cloudomgeving van alle ...",
+   "cves": []
+  },
+  {
+   "title": "Arbeidsinspectie beëindigt toezicht op C2000-systeem politie",
+   "link": "https://www.security.nl/posting/967021/Arbeidsinspectie+be%C3%ABindigt+toezicht+op+C2000-systeem+politie?channel=rss",
+   "published": "2026-12-22T11:20:29Z",
+   "updated": null,
+   "summary": "De Arbeidsinspectie heeft het toezicht op het C2000-systeem van de politie beëindigd. C2000 is het systeem waar de ...",
+   "cves": []
+  },
+  {
+   "title": "Schotse gezondheidsdienst krijgt boete voor zeer gevoelig datalek",
+   "link": "https://www.security.nl/posting/967004/Schotse+gezondheidsdienst+krijgt+boete+voor+zeer+gevoelig+datalek?channel=rss",
+   "published": "2026-12-22T11:01:07Z",
+   "updated": null,
+   "summary": "De Schotse gezondheidsdienst NHS Dumfries and Galloway heeft wegens een zeer gevoelig datalek, waarbij de gegevens van meer dan ...",
+   "cves": []
+  },
+  {
+   "title": "Privacyorganisaties kritisch over AI-cameratoezicht op treinstations",
+   "link": "https://www.security.nl/posting/967000/Privacyorganisaties+kritisch+over+AI-cameratoezicht+op+treinstations?channel=rss",
+   "published": "2026-12-22T09:53:33Z",
+   "updated": null,
+   "summary": "Privacyorganisaties Bits of Freedom en stichting Privacy First zijn kritisch over plannen van het kabinet en ProRail voor ...",
+   "cves": []
+  },
+  {
+   "title": "Noordelijke ziekenhuizen werken aan gezamenlijk elektronisch patiëntendossier",
+   "link": "https://www.security.nl/posting/966997/Noordelijke+ziekenhuizen+werken+aan+gezamenlijk+elektronisch+pati%C3%ABntendossier?channel=rss",
+   "published": "2026-12-22T09:36:24Z",
+   "updated": null,
+   "summary": "Drie Noordelijke ziekenhuizen werken aan een gezamenlijk elektronisch patiëntendossier en vragen patiënten nu toestemming om ...",
+   "cves": []
+  },
+  {
+   "title": "Apple dicht lek ingezet bij 'zeer geraffineerde' aanval tegen iPhone-gebruikers",
+   "link": "https://www.security.nl/posting/966988/Apple+dicht+lek+ingezet+bij+%27zeer+geraffineerde%27+aanval+tegen+iPhone-gebruikers?channel=rss",
+   "published": "2026-12-22T09:16:00Z",
+   "updated": null,
+   "summary": "Apple heeft updates uitgebracht voor een iOS-kwetsbaarheid die bij een 'zeer geraffineerde' aanval tegen iPhone-gebruikers is ...",
+   "cves": []
+  },
+  {
+   "title": "Coinbase meldt datalek met identiteitsbewijzen van gebruikers",
+   "link": "https://www.security.nl/posting/966983/Coinbase+meldt+datalek+met+identiteitsbewijzen+van+gebruikers?channel=rss",
+   "published": "2026-12-22T08:51:00Z",
+   "updated": null,
+   "summary": "Cryptobeurs Coinbase heeft gebruikers gewaarschuwd dat hun id-bewijzen, die voor online verificatie waren verstrekt, door ...",
+   "cves": []
+  },
+  {
+   "title": "Consumentenbond waarschuwt voor Meta AI-agent Muse: 'Niet gebruiken'",
+   "link": "https://www.security.nl/posting/966982/Consumentenbond+waarschuwt+voor+Meta+AI-agent+Muse%3A+%27Niet+gebruiken%27?channel=rss",
+   "published": "2026-12-22T08:26:04Z",
+   "updated": null,
+   "summary": "De Consumentenbond waarschuwt mensen voor de AI-agent Muse van Meta en raadt aan die niet te gebruiken. De bond stelt op basis ...",
+   "cves": []
+  },
+  {
+   "title": "'Besmette Volvo-websites probeerden iPhones met malware te infecteren'",
+   "link": "https://www.security.nl/posting/966913/%27Besmette+Volvo-websites+probeerden+iPhones+met+malware+te+infecteren%27?channel=rss",
+   "published": "2026-12-21T16:26:26Z",
+   "updated": null,
+   "summary": "Onderzoekers waarschuwen dat op verschillende websites van Volvo malafide code is aangetroffen die iPhones met malware probeert ...",
+   "cves": []
+  },
+  {
+   "title": "Politie: 'Ga ervan uit dat je persoonlijke gegevens worden misbruikt'",
+   "link": "https://www.security.nl/posting/966910/Politie%3A+%27Ga+ervan+uit+dat+je+persoonlijke+gegevens+worden+misbruikt%27?channel=rss",
+   "published": "2026-12-21T16:03:22Z",
+   "updated": null,
+   "summary": "Mensen moeten ervan uitgaan dat hun persoonlijke gegevens door criminelen worden misbruikt, zo stelt de politie vandaag. \"Het ...",
+   "cves": []
+  },
+  {
+   "title": "ProRail gaat onderzoek doen naar AI-cameratoezicht op treinstations",
+   "link": "https://www.security.nl/posting/966902/ProRail+gaat+onderzoek+doen+naar+AI-cameratoezicht+op+treinstations?channel=rss",
+   "published": "2026-12-21T15:34:26Z",
+   "updated": null,
+   "summary": "ProRail gaat onderzoek doen naar AI-cameratoezicht op treinstations, zo laat staatssecretaris Bertram van Infrastructuur en ...",
+   "cves": []
+  },
+  {
+   "title": "Advocatenkantoor NautaDutilh meldt inbraak op Microsoft 365-omgeving",
+   "link": "https://www.security.nl/posting/966880/Advocatenkantoor+NautaDutilh+meldt+inbraak+op+Microsoft+365-omgeving?channel=rss",
+   "published": "2026-12-21T14:47:23Z",
+   "updated": null,
+   "summary": "Aanvallers zijn erin geslaagd om in te breken op de Microsoft 365-omgeving van advocatenkantoor NautaDutilh, waarbij ook ...",
+   "cves": []
+  },
+  {
+   "title": "EFF: iedereen moet AI in Google Search eenvoudig kunnen uitzetten",
+   "link": "https://www.security.nl/posting/966874/EFF%3A+iedereen+moet+AI+in+Google+Search+eenvoudig+kunnen+uitzetten?channel=rss",
+   "published": "2026-12-21T14:28:11Z",
+   "updated": null,
+   "summary": "Iedereen moet de AI-functie in Google Search eenvoudig kunnen uitzetten, zo vindt de Amerikaanse burgerrechtenbeweging EFF. ...",
+   "cves": []
+  },
+  {
+   "title": "Britse fiscus lekte data 8,5 miljoen mensen door niet installeren Oracle-patch",
+   "link": "https://www.security.nl/posting/966852/Britse+fiscus+lekte+data+8%2C5+miljoen+mensen+door+niet+installeren+Oracle-patch?channel=rss",
+   "published": "2026-12-21T13:41:00Z",
+   "updated": null,
+   "summary": "De Britse belastingdienst HMRC heeft de persoonlijke gegevens van 8,5 miljoen mensen gelekt omdat het er bewust voor koos een ...",
+   "cves": []
+  },
+  {
+   "title": "Cadeaukaarten als gevolg van hack pas in 2027 weer te gebruiken",
+   "link": "https://www.security.nl/posting/966847/Cadeaukaarten+als+gevolg+van+hack+pas+in+2027+weer+te+gebruiken?channel=rss",
+   "published": "2026-12-21T13:09:00Z",
+   "updated": null,
+   "summary": "Cadeaukaarten van honderden bedrijven zijn wegens een cyberaanval pas in 2027 weer te gebruiken en aan te schaffen. Dat heeft ...",
+   "cves": []
+  },
+  {
+   "title": "Kamervragen over cyberincident bij platform voor sportverenigingen",
+   "link": "https://www.security.nl/posting/966830/Kamervragen+over+cyberincident+bij+platform+voor+sportverenigingen?channel=rss",
+   "published": "2026-12-21T12:21:00Z",
+   "updated": null,
+   "summary": "In de Tweede Kamer zijn vragen gesteld aan ministers Sterk van Langdurige Zorg, Jeugd en Sport en Van Weel van Justitie en ...",
+   "cves": []
+  },
+  {
+   "title": "Criminelen stelen bij Belgische belastingdienst gegevens 600.000 mensen",
+   "link": "https://www.security.nl/posting/966817/Criminelen+stelen+bij+Belgische+belastingdienst+gegevens+600_000+mensen?channel=rss",
+   "published": "2026-12-21T11:27:08Z",
+   "updated": null,
+   "summary": "Bij een cyberaanval op de Belgische belastingdienst FOD Financiën hebben criminelen de persoonlijke gegevens van 600.000 ...",
+   "cves": []
+  },
+  {
+   "title": "1Password-extensie kon gegevens uit wachtwoordkluis aan websites lekken",
+   "link": "https://www.security.nl/posting/966808/1Password-extensie+kon+gegevens+uit+wachtwoordkluis+aan+websites+lekken?channel=rss",
+   "published": "2026-12-21T11:11:55Z",
+   "updated": null,
+   "summary": "Een kwetsbaarheid in de browser-extensie van wachtwoordmanager 1Password maakte het mogelijk voor malafide websites om gegevens ...",
+   "cves": []
+  },
+  {
+   "title": "Cloudflare dns-dienst vertrekt week later uit België: 'Geeft gebruikers meer tijd'",
+   "link": "https://www.security.nl/posting/966801/Cloudflare+dns-dienst+vertrekt+week+later+uit+Belgi%C3%AB%3A+%27Geeft+gebruikers+meer+tijd%27?channel=rss",
+   "published": "2026-12-21T10:26:43Z",
+   "updated": null,
+   "summary": "Internetbedrijf Cloudflare heeft besloten om een week later dan eerst aangekondigd te stoppen met het aanbieden van dns-dienst ...",
+   "cves": []
+  },
+  {
+   "title": "Zweedse toezichthouder wil onderzoek naar verbod op camerabrillen",
+   "link": "https://www.security.nl/posting/966799/Zweedse+toezichthouder+wil+onderzoek+naar+verbod+op+camerabrillen?channel=rss",
+   "published": "2026-12-21T09:59:24Z",
+   "updated": null,
+   "summary": "De Zweedse privacytoezichthouder IMY wil dat er een onderzoek komt naar het verbieden van camerabrillen in bepaalde onderdelen ...",
+   "cves": []
+  }
+ ]
+}
