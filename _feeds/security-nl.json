@@ -9,12 +9,36 @@
  ],
  "covers": null,
  "source": "https://www.security.nl/rss/headlines.xml",
- "fetched_at": "2026-12-28T02:21:33Z",
+ "fetched_at": "2026-12-28T10:19:01Z",
  "status": "ok",
  "items_total": 50,
  "items_14d": 50,
- "newest": "2026-12-26T15:07:06Z",
+ "newest": "2026-12-28T09:14:00Z",
  "items": [
+  {
+   "title": "Banken Van Breda en Delen schakelden uit voorzorg app en website uit",
+   "link": "https://www.security.nl/posting/967599/Banken+Van+Breda+en+Delen+schakelden+uit+voorzorg+app+en+website+uit?channel=rss",
+   "published": "2026-12-28T09:14:00Z",
+   "updated": null,
+   "summary": "De banken Van Breda en Delen hebben de afgelopen dagen hun app en website 's nachts uit voorzorg uitgeschakeld. \"Met de ...",
+   "cves": []
+  },
+  {
+   "title": "PaperCut waarschuwt voor misbruik van lek in printservers, werkt aan patch",
+   "link": "https://www.security.nl/posting/967596/PaperCut+waarschuwt+voor+misbruik+van+lek+in+printservers%2C+werkt+aan+patch?channel=rss",
+   "published": "2026-12-28T08:12:00Z",
+   "updated": null,
+   "summary": "Softwarebedrijf PaperCut waarschuwt dat aanvallers actief misbruik maken van een beveiligingslek in PaperCut NG/MF-servers en ...",
+   "cves": []
+  },
+  {
+   "title": "Onderwijsplatform Blackboard wereldwijd offline wegens cyberaanval",
+   "link": "https://www.security.nl/posting/967595/Onderwijsplatform+Blackboard+wereldwijd+offline+wegens+cyberaanval?channel=rss",
+   "published": "2026-12-28T07:04:00Z",
+   "updated": null,
+   "summary": "Onderwijsplatform Blackboard, dat onder andere hogescholen en universiteiten gebruiken voor het aanbieden van lesmateriaal, is ...",
+   "cves": []
+  },
   {
    "title": "'Malafide NCSC-app fraudeert via NFC met betaalpas van slachtoffers'",
    "link": "https://www.security.nl/posting/967518/%27Malafide+NCSC-app+fraudeert+via+NFC+met+betaalpas+van+slachtoffers%27?channel=rss",
@@ -389,30 +413,6 @@
    "published": "2026-12-21T11:27:08Z",
    "updated": null,
    "summary": "Bij een cyberaanval op de Belgische belastingdienst FOD Financiën hebben criminelen de persoonlijke gegevens van 600.000 ...",
-   "cves": []
-  },
-  {
-   "title": "1Password-extensie kon gegevens uit wachtwoordkluis aan websites lekken",
-   "link": "https://www.security.nl/posting/966808/1Password-extensie+kon+gegevens+uit+wachtwoordkluis+aan+websites+lekken?channel=rss",
-   "published": "2026-12-21T11:11:55Z",
-   "updated": null,
-   "summary": "Een kwetsbaarheid in de browser-extensie van wachtwoordmanager 1Password maakte het mogelijk voor malafide websites om gegevens ...",
-   "cves": []
-  },
-  {
-   "title": "Cloudflare dns-dienst vertrekt week later uit België: 'Geeft gebruikers meer tijd'",
-   "link": "https://www.security.nl/posting/966801/Cloudflare+dns-dienst+vertrekt+week+later+uit+Belgi%C3%AB%3A+%27Geeft+gebruikers+meer+tijd%27?channel=rss",
-   "published": "2026-12-21T10:26:43Z",
-   "updated": null,
-   "summary": "Internetbedrijf Cloudflare heeft besloten om een week later dan eerst aangekondigd te stoppen met het aanbieden van dns-dienst ...",
-   "cves": []
-  },
-  {
-   "title": "Zweedse toezichthouder wil onderzoek naar verbod op camerabrillen",
-   "link": "https://www.security.nl/posting/966799/Zweedse+toezichthouder+wil+onderzoek+naar+verbod+op+camerabrillen?channel=rss",
-   "published": "2026-12-21T09:59:24Z",
-   "updated": null,
-   "summary": "De Zweedse privacytoezichthouder IMY wil dat er een onderzoek komt naar het verbieden van camerabrillen in bepaalde onderdelen ...",
    "cves": []
   }
  ]
