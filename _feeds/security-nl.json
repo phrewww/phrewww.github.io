@@ -9,12 +9,44 @@
  ],
  "covers": null,
  "source": "https://www.security.nl/rss/headlines.xml",
- "fetched_at": "2026-12-28T10:19:01Z",
+ "fetched_at": "2026-12-28T14:44:12Z",
  "status": "ok",
  "items_total": 50,
  "items_14d": 50,
- "newest": "2026-12-28T09:14:00Z",
+ "newest": "2026-12-28T13:26:10Z",
  "items": [
+  {
+   "title": "Kamer wil opheldering over verkoopverbod Meta-camerabril in Nederland",
+   "link": "https://www.security.nl/posting/967669/Kamer+wil+opheldering+over+verkoopverbod+Meta-camerabril+in+Nederland?channel=rss",
+   "published": "2026-12-28T13:26:10Z",
+   "updated": null,
+   "summary": "Politieke partijen in de Tweede Kamer willen opheldering over het verkoopverbod van Meta-camerabrillen in Nederland. Vorige ...",
+   "cves": []
+  },
+  {
+   "title": "Congresleden VS willen id-plicht voor downloaden open source AI-modellen",
+   "link": "https://www.security.nl/posting/967656/Congresleden+VS+willen+id-plicht+voor+downloaden+open+source+AI-modellen?channel=rss",
+   "published": "2026-12-28T12:53:54Z",
+   "updated": null,
+   "summary": "Twee Amerikaanse congresleden hebben een voorstel gepresenteerd dat een identificatieplicht invoert voor Amerikaanse burgers ...",
+   "cves": []
+  },
+  {
+   "title": "Canada ziet run op contant geld na waarschuwing over cyberaanvallen",
+   "link": "https://www.security.nl/posting/967650/Canada+ziet+run+op+contant+geld+na+waarschuwing+over+cyberaanvallen?channel=rss",
+   "published": "2026-12-28T12:31:00Z",
+   "updated": null,
+   "summary": "In Canada is een run op contant geld ontstaan na een waarschuwing over cyberaanvallen, die het digitale betalingsverkeer kunnen ...",
+   "cves": []
+  },
+  {
+   "title": "Bastion Hotels getroffen door datalek: paspoortnummers gasten gestolen",
+   "link": "https://www.security.nl/posting/967647/Bastion+Hotels+getroffen+door+datalek%3A+paspoortnummers+gasten+gestolen?channel=rss",
+   "published": "2026-12-28T12:13:10Z",
+   "updated": null,
+   "summary": "Hotelketen Bastion Hotels is opnieuw getroffen door een datalek, waarbij onder andere paspoort-, identiteitskaart- en ...",
+   "cves": []
+  },
   {
    "title": "Banken Van Breda en Delen schakelden uit voorzorg app en website uit",
    "link": "https://www.security.nl/posting/967599/Banken+Van+Breda+en+Delen+schakelden+uit+voorzorg+app+en+website+uit?channel=rss",
@@ -381,38 +413,6 @@
    "published": "2026-12-21T14:28:11Z",
    "updated": null,
    "summary": "Iedereen moet de AI-functie in Google Search eenvoudig kunnen uitzetten, zo vindt de Amerikaanse burgerrechtenbeweging EFF. ...",
-   "cves": []
-  },
-  {
-   "title": "Britse fiscus lekte data 8,5 miljoen mensen door niet installeren Oracle-patch",
-   "link": "https://www.security.nl/posting/966852/Britse+fiscus+lekte+data+8%2C5+miljoen+mensen+door+niet+installeren+Oracle-patch?channel=rss",
-   "published": "2026-12-21T13:41:00Z",
-   "updated": null,
-   "summary": "De Britse belastingdienst HMRC heeft de persoonlijke gegevens van 8,5 miljoen mensen gelekt omdat het er bewust voor koos een ...",
-   "cves": []
-  },
-  {
-   "title": "Cadeaukaarten als gevolg van hack pas in 2027 weer te gebruiken",
-   "link": "https://www.security.nl/posting/966847/Cadeaukaarten+als+gevolg+van+hack+pas+in+2027+weer+te+gebruiken?channel=rss",
-   "published": "2026-12-21T13:09:00Z",
-   "updated": null,
-   "summary": "Cadeaukaarten van honderden bedrijven zijn wegens een cyberaanval pas in 2027 weer te gebruiken en aan te schaffen. Dat heeft ...",
-   "cves": []
-  },
-  {
-   "title": "Kamervragen over cyberincident bij platform voor sportverenigingen",
-   "link": "https://www.security.nl/posting/966830/Kamervragen+over+cyberincident+bij+platform+voor+sportverenigingen?channel=rss",
-   "published": "2026-12-21T12:21:00Z",
-   "updated": null,
-   "summary": "In de Tweede Kamer zijn vragen gesteld aan ministers Sterk van Langdurige Zorg, Jeugd en Sport en Van Weel van Justitie en ...",
-   "cves": []
-  },
-  {
-   "title": "Criminelen stelen bij Belgische belastingdienst gegevens 600.000 mensen",
-   "link": "https://www.security.nl/posting/966817/Criminelen+stelen+bij+Belgische+belastingdienst+gegevens+600_000+mensen?channel=rss",
-   "published": "2026-12-21T11:27:08Z",
-   "updated": null,
-   "summary": "Bij een cyberaanval op de Belgische belastingdienst FOD Financiën hebben criminelen de persoonlijke gegevens van 600.000 ...",
    "cves": []
   }
  ]

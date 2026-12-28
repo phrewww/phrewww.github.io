@@ -8,12 +8,20 @@
  ],
  "covers": null,
  "source": "https://www.securityweek.com/feed/",
- "fetched_at": "2026-12-28T10:19:01Z",
+ "fetched_at": "2026-12-28T14:44:12Z",
  "status": "ok",
  "items_total": 10,
  "items_14d": 10,
- "newest": "2026-12-28T09:57:23Z",
+ "newest": "2026-12-28T12:15:22Z",
  "items": [
+  {
+   "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+   "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+   "published": "2026-12-28T12:15:22Z",
+   "updated": null,
+   "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
+   "cves": []
+  },
   {
    "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
    "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
@@ -84,14 +92,6 @@
    "published": "2026-12-24T12:19:04Z",
    "updated": null,
    "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
-   "cves": []
-  },
-  {
-   "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-   "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-   "published": "2026-12-24T08:59:53Z",
-   "updated": null,
-   "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
    "cves": []
   }
  ]

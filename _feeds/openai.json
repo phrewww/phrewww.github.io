@@ -8,10 +8,10 @@
  ],
  "covers": "OpenAI security news",
  "source": "https://openai.com/news/rss.xml",
- "fetched_at": "2026-12-28T10:19:05Z",
+ "fetched_at": "2026-12-28T14:44:16Z",
  "status": "ok",
  "items_total": 1492,
- "items_14d": 29,
+ "items_14d": 28,
  "newest": "2026-12-23T00:00:00Z",
  "items": [
   {
@@ -236,14 +236,6 @@
    "published": "2026-12-14T18:00:00Z",
    "updated": null,
    "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-   "cves": []
-  },
-  {
-   "title": "Preserving human understanding in the age of superintelligence",
-   "link": "https://openai.com/index/preserving-human-understanding",
-   "published": "2026-12-14T12:00:00Z",
-   "updated": null,
-   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
    "cves": []
   }
  ]

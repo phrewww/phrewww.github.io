@@ -8,12 +8,20 @@
  ],
  "covers": "The Record",
  "source": "https://therecord.media/feed",
- "fetched_at": "2026-12-28T10:19:00Z",
+ "fetched_at": "2026-12-28T14:44:11Z",
  "status": "ok",
  "items_total": 5,
  "items_14d": 5,
- "newest": "2026-12-24T15:00:00Z",
+ "newest": "2026-12-28T13:00:00Z",
  "items": [
+  {
+   "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
+   "link": "https://therecord.media/krakow-poland-cyberattack-outages",
+   "published": "2026-12-28T13:00:00Z",
+   "updated": null,
+   "summary": "A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving residents struggling to obtain official documents, make payments and access public transportation services.",
+   "cves": []
+  },
   {
    "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
    "link": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
@@ -44,14 +52,6 @@
    "published": "2026-12-23T20:00:00Z",
    "updated": null,
    "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
-   "cves": []
-  },
-  {
-   "title": "Fidelity becomes latest UK investment platform to report data breach",
-   "link": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-   "published": "2026-12-23T16:30:00Z",
-   "updated": null,
-   "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
    "cves": []
   }
  ]

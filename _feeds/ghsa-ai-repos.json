@@ -8,12 +8,44 @@
  ],
  "covers": "GitHub security advisories of major AI projects",
  "source": "vllm-project/vllm, langchain-ai/langchain, ollama/ollama, BerriAI/litellm, ggml-org/llama.cpp, run-llama/llama_index, modelcontextprotocol/servers",
- "fetched_at": "2026-12-28T10:19:02Z",
+ "fetched_at": "2026-12-28T14:44:12Z",
  "status": "ok",
  "items_total": 112,
- "items_14d": 38,
- "newest": "2026-12-25T23:50:44Z",
+ "items_14d": 39,
+ "newest": "2026-12-28T14:43:05Z",
  "items": [
+  {
+   "title": "GHSA-9phw-h4rp-238j: Gemini API key returned in /health responses when a health check failed",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-9phw-h4rp-238j",
+   "published": "2026-12-28T14:43:05Z",
+   "updated": "2026-12-28T14:43:05Z",
+   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary LiteLLM sent the Google AI Studio (Gemini) API key as a `key` query parameter in the request URL. When the health check for a Gemini deployment failed, for example because the provider returned a rate limit error, the `/health` response included details of the failed request, and those details contained the full request UR…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-63cq-ff98-f9f4: Microsoft SSO sign-ins with no user profile received a session that could view other users' key metadata",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-63cq-ff98-f9f4",
+   "published": "2026-12-28T14:37:12Z",
+   "updated": "2026-12-28T14:37:12Z",
+   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary With Microsoft SSO, the proxy reads the signed-in user's profile from Microsoft Graph. For an account that can complete the sign-in but has no directory object in the tenant, such as a B2B direct connect user, Graph returns an error instead of a profile. The proxy treated that error as a profile with every field empty, bui…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-9g8j-2vg9-6qwv: Batch creation accepted another user's LiteLLM-managed file as input",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-9g8j-2vg9-6qwv",
+   "published": "2026-12-28T13:56:03Z",
+   "updated": "2026-12-28T13:56:03Z",
+   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary LiteLLM-managed files are meant to be usable only by the user or team that created them. `POST /v1/batches` did not check ownership of the managed file named in `input_file_id`. A caller who knew the id of another user's managed file could start a batch with it, and the proxy ran the file's requests and returned the result…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-cg6f-jmwh-j4qj: A2A message/send and message/stream forwarded caller-supplied x-litellm-* headers to agents",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-cg6f-jmwh-j4qj",
+   "published": "2026-12-28T13:24:49Z",
+   "updated": "2026-12-28T13:24:49Z",
+   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary Clients can forward their own headers to an A2A agent by sending them as `x-a2a- - `. The proxy drops forwarded headers whose names start with `x-litellm-`, which are reserved for values the proxy sets. The `message/send` and `message/stream` methods skipped that filter, so a caller could make the agent receive headers suc…",
+   "cves": []
+  },
   {
    "title": "GHSA-wmqp-mjqx-wrvr: git MCP server returns unsanitized git stderr on promisor lazy-fetch errors, leaking username-segment and query/fragment remote URL credentials",
    "link": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-wmqp-mjqx-wrvr",
@@ -292,30 +324,6 @@
    "published": "2026-12-16T22:20:12Z",
    "updated": "2026-12-16T22:20:12Z",
    "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Summary A pass-through endpoint defined under `general_settings.pass_through_endpoints` in the config file has an `auth` setting that controls whether callers need a LiteLLM key. The proxy read this setting one way when it registered the route and another way when it handled a request. A value such as `auth: \"true\"`, `auth: \"yes\"`, …",
-   "cves": []
-  },
-  {
-   "title": "GHSA-jf5m-38r6-hv7v: Responses API requests that name a toolset can call tools on MCP servers the key was not granted",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-jf5m-38r6-hv7v",
-   "published": "2026-12-16T22:20:02Z",
-   "updated": "2026-12-16T22:20:02Z",
-   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Summary A virtual key can be granted an MCP toolset, which is a saved group of tools from one or more MCP servers. On `POST /v1/responses`, a request can name the toolsets and MCP servers it wants the model to use. When a request named a toolset the key was granted together with another registered MCP server, the proxy checked the k…",
-   "cves": []
-  },
-  {
-   "title": "GHSA-4gmp-6c2c-jx7g: Stdio MCP servers set to true_passthrough accept tool calls without authentication",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-4gmp-6c2c-jx7g",
-   "published": "2026-12-16T22:19:52Z",
-   "updated": "2026-12-16T22:19:52Z",
-   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Summary Setting `auth_type: true_passthrough` on an MCP server tells the proxy to skip its own authentication and forward the caller's token to the upstream MCP server, which is expected to authenticate the caller. A stdio MCP server is a local command that the proxy runs, so there is no upstream to do that. As a result, requests to…",
-   "cves": []
-  },
-  {
-   "title": "GHSA-4433-x472-8jp4: Non-admin users can create keys owned by other users when the proxy runs in Python's optimized mode",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-4433-x472-8jp4",
-   "published": "2026-12-16T22:19:40Z",
-   "updated": "2026-12-16T22:19:40Z",
-   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Summary When a non-admin user calls `POST /key/generate` with a `user_id`, the proxy checks that the `user_id` is the caller's own. That check was written as a Python `assert` statement, and Python removes `assert` statements when it runs in optimized mode, which is enabled with `python -O` or the `PYTHONOPTIMIZE` environment variab…",
    "cves": []
   }
  ]
