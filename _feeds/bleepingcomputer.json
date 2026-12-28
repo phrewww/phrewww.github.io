@@ -9,12 +9,36 @@
  ],
  "covers": null,
  "source": "https://www.bleepingcomputer.com/feed/",
- "fetched_at": "2026-12-28T14:44:11Z",
+ "fetched_at": "2026-12-28T21:06:28Z",
  "status": "ok",
  "items_total": 15,
  "items_14d": 15,
- "newest": "2026-12-28T14:39:18Z",
+ "newest": "2026-12-28T19:59:35Z",
  "items": [
+  {
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "published": "2026-12-28T19:59:35Z",
+   "updated": null,
+   "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+   "cves": []
+  },
+  {
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "published": "2026-12-28T15:45:22Z",
+   "updated": null,
+   "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+   "cves": []
+  },
+  {
+   "title": "Anthropic removes Claude app system scanner after privacy backlash",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "published": "2026-12-28T15:23:54Z",
+   "updated": null,
+   "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+   "cves": []
+  },
   {
    "title": "Microsoft to disable Exchange Online basic auth by default in January",
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
@@ -109,30 +133,6 @@
    "published": "2026-12-24T13:02:50Z",
    "updated": null,
    "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-   "cves": []
-  },
-  {
-   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-   "published": "2026-12-24T10:50:25Z",
-   "updated": null,
-   "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-   "cves": []
-  },
-  {
-   "title": "MongoDB warns of critical flaw enabling admin password resets",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-   "published": "2026-12-24T09:49:51Z",
-   "updated": null,
-   "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-   "cves": []
-  },
-  {
-   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-   "published": "2026-12-23T20:56:29Z",
-   "updated": null,
-   "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
    "cves": []
   }
  ]

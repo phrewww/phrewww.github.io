@@ -9,10 +9,10 @@
  ],
  "covers": null,
  "source": "https://www.microsoft.com/en-us/security/blog/feed/",
- "fetched_at": "2026-12-28T14:44:10Z",
+ "fetched_at": "2026-12-28T21:06:25Z",
  "status": "ok",
  "items_total": 10,
- "items_14d": 10,
+ "items_14d": 9,
  "newest": "2026-12-23T22:22:29Z",
  "items": [
   {
@@ -87,14 +87,6 @@
    "published": "2026-12-15T19:15:00Z",
    "updated": null,
    "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 appeared first on Microsoft Security Blog .",
-   "cves": []
-  },
-  {
-   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-   "published": "2026-12-14T18:45:07Z",
-   "updated": null,
-   "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog .",
    "cves": []
   }
  ]

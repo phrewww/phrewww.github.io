@@ -9,163 +9,157 @@
  ],
  "covers": "oss-security mailing list",
  "source": "https://seclists.org/rss/oss-sec.rss",
- "fetched_at": "2026-12-28T14:44:08Z",
+ "fetched_at": "2026-12-28T21:06:23Z",
  "status": "ok",
  "items_total": 15,
  "items_14d": 15,
- "newest": "2026-12-28T01:34:55Z",
+ "newest": "2026-12-28T20:47:25Z",
  "items": [
   {
-   "title": "CVE-2026-159183: SQL::Abstract versions from 1.69 before 2.000004 for Perl allow SQL injection via a hashref column value in insert and update",
-   "link": "https://seclists.org/oss-sec/2026/q4/1355",
-   "published": "2026-12-28T01:34:55Z",
+   "title": "Fwd: [rsync-announce] rsync 3.5.3 and 3.2.9 released",
+   "link": "https://seclists.org/oss-sec/2026/q4/1377",
+   "published": "2026-12-28T20:47:25Z",
    "updated": null,
-   "summary": "Posted by Timothy Legge on Dec 27 ======================================================================== CVE-2026-159183 CPAN Security Group ======================================================================== CVE ID: CVE-2026-159183 Distribution: SQL-Abstract Versions: from 1.69 before 2.000004 MetaCPAN: https://metacpan.org/dist/SQL-Abstract VCS Repo: https://github.com/dbsrgits/sql-abstra…",
-   "cves": [
-    "CVE-2026-159183"
-   ]
-  },
-  {
-   "title": "[vim-security] security advisories for Vim",
-   "link": "https://seclists.org/oss-sec/2026/q4/1354",
-   "published": "2026-12-28T00:00:18Z",
-   "updated": null,
-   "summary": "Posted by Christian Brabandt on Dec 27 Hi, The following vulnerabilities have been fixed in Vim patches 9.2.1606 - 9.2.1611. All of those are of MEDIUM severity, except 9.2.1608 which is HIGH. 9.2.1606: CVE-2026-160590 [MEDIUM] code injection when opening a Ruby file https://github.com/vim/vim/security/advisories/GHSA-7xr8-23mp-36rv 9.2.1607: CVE-2026-160589 [MEDIUM] code injection when opening a …",
-   "cves": [
-    "CVE-2026-160589",
-    "CVE-2026-160590"
-   ]
-  },
-  {
-   "title": "Re: backdoor in upstream anacron since Dec 2025",
-   "link": "https://seclists.org/oss-sec/2026/q4/1353",
-   "published": "2026-12-27T13:31:39Z",
-   "updated": null,
-   "summary": "Posted by Bernd Zeimetz on Dec 27 Just with the difference that Martin is a well known (although MIA) person in the Debian community and I would sign his key without even looking at some documents. And you can search for him and find his phd and photos and more than enough ways to prove who he is. The DM who \"maintains\" anacron is rather unknown compared to that. https://nm.debian.org/person/lance…",
+   "summary": "Posted by Sam James on Dec 28 -------------------- Start of forwarded message -------------------- Date: Mon, 28 Dec 2026 19:30:05 +0000 To: \"rsync-announce () lists samba org\" <rsync-announce () lists samba org> Subject: [rsync-announce] rsync 3.5.3 and 3.2.9 released From: Zen Dodd via rsync-announce <rsync-announce () lists samba org> Cc: Zen Dodd <mail () steadytao com> Hello all, Rsync 3.5.3 …",
    "cves": []
   },
   {
-   "title": "Email-MIME versions before 1.955 for Perl (11 CVEs)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1352",
-   "published": "2026-12-26T23:06:59Z",
+   "title": "Xen Security Advisory 553 v1 (CVE-2026-161219) - x86: PV emulation may invoke NULL put-FPU hook",
+   "link": "https://seclists.org/oss-sec/2026/q4/1376",
+   "published": "2026-12-28T19:52:56Z",
    "updated": null,
-   "summary": "Posted by Robert Rothenberg on Dec 26 CVE-2026-120363 Email::MIME versions from 1.943 before 1.955 for Perl return extra addresses from header_str for an encoded display name that contains \"=?\" CVE-2026-120603 Email::MIME versions before 1.955 for Perl collapse whitespace in folded Content-Type and Content-Disposition headers, hiding message parts from filters CVE-2026-120604 Email::MIME versions …",
+   "summary": "Posted by Xen . org security team on Dec 28 Xen Security Advisory CVE-2026-161219 / XSA-553 x86: PV emulation may invoke NULL put-FPU hook ISSUE DESCRIPTION ================= PV guests are typically permitted to write to their page tables, with those writes being emulated by the hypervisor. Use of Floating Point Unit (FPU, aka x87) instructions to write to page tables is supposed to be rejected. T…",
    "cves": [
-    "CVE-2026-120363",
-    "CVE-2026-120603",
-    "CVE-2026-120604"
+    "CVE-2026-161219"
    ]
   },
   {
-   "title": "Email-MIME-ContentType versions before 1.029 for Perl (2 CVEs)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1351",
-   "published": "2026-12-26T23:05:09Z",
+   "title": "Apache Answer: 16 CVEs",
+   "link": "https://seclists.org/oss-sec/2026/q4/1375",
+   "published": "2026-12-28T19:50:59Z",
    "updated": null,
-   "summary": "Posted by Robert Rothenberg on Dec 26 CVE-2026-120614 Email::MIME::ContentType versions from 1.023 before 1.029 for Perl allow CPU exhaustion via long parameter values when building headers CVE-2026-120617 Email::MIME::ContentType versions before 1.029 for Perl allow CPU exhaustion via headers with many parameters ======================================================================== CVE-2026-12…",
+   "summary": "Posted by Solar Designer on Dec 28 Hi, Enxin Xie sent us 16 messages disclosing CVEs in Apache Answer early on December 28. I felt this was too many to accept as-is, so I asked for them to be combined into one posting. I just ended up taking care of it myself, see below. Alexander Subject: CVE-2026-107919: Apache Answer: Improper Authorization in Collection Bookmarks Enables Hidden Question Metada…",
    "cves": [
-    "CVE-2026-120614",
-    "CVE-2026-120617"
+    "CVE-2026-107919"
    ]
   },
   {
-   "title": "MooX-Cmd for Perl (2 CVEs)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1350",
-   "published": "2026-12-26T23:03:15Z",
+   "title": "Apache ActiveMQ: 17 CVEs",
+   "link": "https://seclists.org/oss-sec/2026/q4/1374",
+   "published": "2026-12-28T19:38:29Z",
    "updated": null,
-   "summary": "Posted by Robert Rothenberg on Dec 26 CVE-2026-160349 MooX::Cmd versions before 1.002 for Perl drop empty command line arguments, so an option given an empty value takes the next argument as its value CVE-2026-160350 MooX::Cmd versions before 0.009 for Perl allow argument injection via white space in a command line argument ======================================================================== C…",
+   "summary": "Posted by Solar Designer on Dec 28 Hi, Christopher L. Shannon sent us 17 disclosures in Apache ActiveMQ (and related subprojects) on December 26. I felt this was too many to accept as-is, so I asked for them to be combined into one posting. Unfortunately, Chris was unavailable to do so. I ended up taking care of it myself today, see below. Alexander Subject: CVE-2026-142467: Apache ActiveMQ KahaDB…",
    "cves": [
-    "CVE-2026-160349",
-    "CVE-2026-160350"
+    "CVE-2026-142467"
    ]
   },
   {
-   "title": "Re: backdoor in upstream anacron since Dec 2025",
-   "link": "https://seclists.org/oss-sec/2026/q4/1349",
-   "published": "2026-12-26T23:01:17Z",
+   "title": "Fwd: [exim-announce] Exim Security Release - 4.100.4",
+   "link": "https://seclists.org/oss-sec/2026/q4/1373",
+   "published": "2026-12-28T16:47:44Z",
    "updated": null,
-   "summary": "Posted by Jeffrey Walton on Dec 26 On Sat, Dec 26, 2026 at 11:26 AM Michal Zalewski <lcamtuf () coredump cx> wrote: Small nit: in general, law enforcement does not use fake ids. The law has an exception carved out for the scenario. Law enforcement invents a persona for an investigation, and then visits an issuing agency, like a Department of Motor Vehicles, and gets a real id issued. The individua…",
+   "summary": "Posted by Sam James on Dec 28 -------------------- Start of forwarded message -------------------- Date: Mon, 28 Dec 2026 12:24:52 +0000 To: Exim Announcements <exim-announce () lists exim org> Subject: [exim-announce] Exim Security Release - 4.100.4 From: Bernard Quatermass via Exim-announce <exim-announce () lists exim org> Cc: Bernard Quatermass <bernardq () exim org> Dear Exim users, The Exim …",
    "cves": []
   },
   {
-   "title": "CVE-2026-147699: Apache MINA SSHD: Improper client-side authentication",
-   "link": "https://seclists.org/oss-sec/2026/q4/1348",
-   "published": "2026-12-26T16:43:42Z",
+   "title": "CVE-2026-149701: Apache Karaf: A viewer-only console user installs and starts arbitrary bundles with feature repo-add feature refresh (feature refresh has no command ACL)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1372",
+   "published": "2026-12-28T15:33:29Z",
    "updated": null,
-   "summary": "Posted by Thomas Wolf on Dec 26 Severity: moderate CVSS 3.1: 5.9 (medium) CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N Affected versions: - Apache MINA SSHD before 2.21.0 - Apache MINA SSHD 3.0.0-M1 before 3.0.0-M8 Description: A bug in the client-side implementation in sshd-core in Apache MINA SSHD, versions < 2.21.0 and 3.0.0-M1 to 3.0.0-M7, can enable a man-in-the-middle attacker to trick the c…",
+   "summary": "Posted by Jean-Baptiste Onofré on Dec 28 Severity: important Affected versions: - Apache Karaf 4.2.0 before 4.4.14 - Apache Karaf 4.5.0 before 4.5.1 Description: The default ACL for the feature console commands lets users with the viewer role run feature:repo-add, and doesn't restrict feature:refresh. A features repository can redefine a feature that is already installed, using the same name and v…",
    "cves": [
-    "CVE-2026-147699"
+    "CVE-2026-149701"
    ]
   },
   {
-   "title": "CVE-2026-145781: Apache MINA SSHD: Server accepts multiple service requests for the same service",
-   "link": "https://seclists.org/oss-sec/2026/q4/1347",
-   "published": "2026-12-26T16:41:43Z",
+   "title": "CVE-2026-146961: Apache Karaf: Viewer can write feature bundles into the Karaf installation",
+   "link": "https://seclists.org/oss-sec/2026/q4/1371",
+   "published": "2026-12-28T15:31:30Z",
    "updated": null,
-   "summary": "Posted by Thomas Wolf on Dec 26 Severity: important CVSS 3.1: 8.1 (high) CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N Affected versions: - Apache MINA SSHD before 2.21.0 - Apache MINA SSHD 3.0.0-M1 before 3.0.0-M8 Description: Improper workflow enforcement in component sshd-core in Apache MINA SSHD, versions <= 2.20.1 and 3.0.0-M1 to 3.0.0-M7 can lead to an SSH server accepting multiple SSH_MSG_SE…",
+   "summary": "Posted by Jean-Baptiste Onofré on Dec 28 Severity: important Affected versions: - Apache Karaf before 4.4.14 - Apache Karaf 4.5.0 before 4.5.1 Description: The feature:export-bundles command has no entry in the default feature command ACL. It copies the bundles of a feature into a directory chosen by the caller, with the file system permissions of the Karaf process. An authenticated user with only…",
    "cves": [
-    "CVE-2026-145781"
+    "CVE-2026-146961"
    ]
   },
   {
-   "title": "CVE-2026-133125: Apache MINA SSHD: Pre-auth OOM",
-   "link": "https://seclists.org/oss-sec/2026/q4/1346",
-   "published": "2026-12-26T16:39:55Z",
+   "title": "CVE-2026-146959: Apache Karaf: Viewer can persist shell aliases that run with other users' roles",
+   "link": "https://seclists.org/oss-sec/2026/q4/1370",
+   "published": "2026-12-28T15:29:32Z",
    "updated": null,
-   "summary": "Posted by Thomas Wolf on Dec 26 Severity: important CVSS 3.1: 7.5 (high) CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H Affected versions: - Apache MINA SSHD before 2.21.0 - Apache MINA SSHD 3.0.0-M1 before 3.0.0-M8 Description: An out-of-memory condition in component sshd-core of Apache MINA SSHD, versions < 2.21.0 and 3.0.0-M1 to 3.0.0-M7, may lead to pre-auth DoS in SSH servers implemented using …",
+   "summary": "Posted by Jean-Baptiste Onofré on Dec 28 Severity: important Affected versions: - Apache Karaf before 4.4.14 - Apache Karaf 4.5.0 before 4.5.1 Description: The shell:alias command has no entry in the default shell command ACL. Its --persist option appends the given text, unchecked, to etc/shell.init.script. Every new console session (SSH, client or local console) runs that script with the roles of…",
    "cves": [
-    "CVE-2026-133125"
+    "CVE-2026-146959"
    ]
   },
   {
-   "title": "CVE-2026-124322: Apache MINA SSHD: Possible memory exhaustion in server-side SCP with WinSCP clients",
-   "link": "https://seclists.org/oss-sec/2026/q4/1345",
-   "published": "2026-12-26T16:38:06Z",
+   "title": "CVE-2026-139910: Apache Karaf: console file-access built-ins are not restricted by RBAC",
+   "link": "https://seclists.org/oss-sec/2026/q4/1369",
+   "published": "2026-12-28T15:27:37Z",
    "updated": null,
-   "summary": "Posted by Thomas Wolf on Dec 26 Severity: moderate CVSS 3.1: 6.5 (medium) CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H Affected versions: - Apache MINA SSHD 2.5.0 before 2.21.0 - Apache MINA SSHD 3.0.0-M1 before 3.0.0-M8 Description: Possible memory exhaustion in sshd-scp in Apache MINA SSHD, versions 2.5.0 to 2.20.1 and 3.0.0-M1 to 3.0.0-M7 with WinSCP clients. Apache MINA SSHD is a library for c…",
+   "summary": "Posted by Jean-Baptiste Onofré on Dec 28 Severity: important Affected versions: - Apache Karaf 4.5.0 - Apache Karaf through 4.4.13 Description: Apache Karaf registers a number of Gogo shell \"POSIX\" and built-in commands (cat, grep, sort, head, tail, wc, less, ls, tac, source and history) in the shell command scope. These commands have no entry in the shipped command ACL (etc/org.apache.karaf.comma…",
    "cves": [
-    "CVE-2026-124322"
+    "CVE-2026-139910"
    ]
   },
   {
-   "title": "CVE-2026-120321: Apache MINA SSHD: File handle leak on error path in SFTP",
-   "link": "https://seclists.org/oss-sec/2026/q4/1344",
-   "published": "2026-12-26T16:36:18Z",
+   "title": "CVE-2026-135274: Apache Karaf: viewer-role console user bypasses shell ACL via Gogo reflection redirection (RCE arbitrary file write)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1368",
+   "published": "2026-12-28T15:25:40Z",
    "updated": null,
-   "summary": "Posted by Thomas Wolf on Dec 26 Severity: moderate CVSS 3.1: 6.5 (medium) CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H Affected versions: - Apache MINA SSHD 1.0.0 before 2.21.0 - Apache MINA SSHD 3.0.0-M1 before 3.0.0-M8 Description: File handle leak on an error path in component sshd-sftp in Apache MINA SSHD versions 1.0.0 to 2.20.1 and 3.0.0-M1 to 3.0.0-M7 can lead to a OS file handle exhaustion…",
+   "summary": "Posted by Jean-Baptiste Onofré on Dec 28 Severity: moderate Affected versions: - Apache Karaf through 4.4.13 - Apache Karaf 4.5.0 Description: An authorization bypass in the Apache Karaf shell allows an authenticated console user holding only the viewer (and ssh) role to execute arbitrary operating system commands as the Karaf process user, write arbitrary files, and escalate privileges to \"admin\"…",
    "cves": [
-    "CVE-2026-120321"
+    "CVE-2026-135274"
    ]
   },
   {
-   "title": "CVE-2026-113878: Apache MINA SSHD: Missing critical step in gssapi-with-mic SSH authentication",
-   "link": "https://seclists.org/oss-sec/2026/q4/1343",
-   "published": "2026-12-26T16:34:27Z",
+   "title": "CVE-2026-137904: Apache HttpComponents Core: HTTP/2 rapid-reset protection bypassed via server-triggered stream resets",
+   "link": "https://seclists.org/oss-sec/2026/q4/1367",
+   "published": "2026-12-28T15:23:35Z",
    "updated": null,
-   "summary": "Posted by Thomas Wolf on Dec 26 Severity: important CVSS 3.1: 8.1 (high) CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N Affected versions: - Apache MINA SSHD 0.6.0 before 2.21.0 - Apache MINA SSHD 3.0.0-M1 before 3.0.0-M8 Description: Missing critical step in gssapi-with-mic SSH authentication in sshd-core in Apache MINA SSHD, versions 0.6.0 to 2.20.1 and 3.0.0-M1 to 3.0.0-M7. Apache MINA SSHD is a …",
+   "summary": "Posted by Arturo Bernal on Dec 28 Severity: moderate Affected versions: - Apache HttpComponents Core 5.5 Description: HttpCore 5.5 added a per-connection limit on rapid HTTP/2 stream resets (commit 930711091) to defend against the rapid-reset class of denial-of-service attack (CVE-2023-44487). The limit was only consulted when the peer sent RST_STREAM. A remote, unauthenticated client could get th…",
    "cves": [
-    "CVE-2026-113878"
+    "CVE-2023-44487",
+    "CVE-2026-137904"
    ]
   },
   {
-   "title": "MIME-Lite versions before 3.039 for Perl (4 CVEs)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1342",
-   "published": "2026-12-26T16:32:34Z",
+   "title": "CVE-2026-135461: Apache HttpClient: SpkiPinningClientTlsStrategy pinning bypass via trailing-dot hostname",
+   "link": "https://seclists.org/oss-sec/2026/q4/1366",
+   "published": "2026-12-28T15:21:38Z",
    "updated": null,
-   "summary": "Posted by Robert Rothenberg on Dec 26 CVE-2026-118506 MIME::Lite versions before 3.039 for Perl allow text in a message part to add MIME parts via a predictable multipart boundary CVE-2026-118507 MIME::Lite versions before 3.039 for Perl allow header injection via line breaks in MIME attributes such as Filename and Type CVE-2026-118508 MIME::Lite versions before 3.039 for Perl allow CPU exhaustion…",
+   "summary": "Posted by Arturo Bernal on Dec 28 Severity: moderate Affected versions: - Apache HttpClient 5.6 through 5.6.5 - Apache HttpClient 5.7-alpha1, 5.7-beta1 Description: SpkiPinningClientTlsStrategy did not normalize a trailing dot in the hostname (the absolute, fully-qualified form, e.g. \"api.example.com.\") before matching it against configured SPKI pin patterns. The underlying TLS hostname verificati…",
    "cves": [
-    "CVE-2026-118506",
-    "CVE-2026-118507",
-    "CVE-2026-118508"
+    "CVE-2026-135461"
    ]
   },
   {
-   "title": "CVE-2026-160301: Catalyst::Plugin::CSRFToken versions from 1.001 before 1.100 for Perl expose a stable CSRF token to a BREACH compression oracle",
-   "link": "https://seclists.org/oss-sec/2026/q4/1341",
-   "published": "2026-12-26T16:30:42Z",
+   "title": "CVE-2026-135460: Apache HttpClient: SpkiPinningClientTlsStrategy matches pins against any certificate sent by the peer",
+   "link": "https://seclists.org/oss-sec/2026/q4/1365",
+   "published": "2026-12-28T15:19:22Z",
    "updated": null,
-   "summary": "Posted by Robert Rothenberg on Dec 26 ======================================================================== CVE-2026-160301 CPAN Security Group ======================================================================== CVE ID: CVE-2026-160301 Distribution: Catalyst-Plugin-CSRFToken Versions: from 1.001 before 1.100 MetaCPAN: https://metacpan.org/dist/Catalyst-Plugin-CSRFToken ...",
+   "summary": "Posted by Arturo Bernal on Dec 28 Severity: moderate Affected versions: - Apache HttpClient 5.6 through 5.6.5 - Apache HttpClient 5.7-alpha1, 5.7-beta1 Description: SpkiPinningClientTlsStrategy matched a configured SPKI pin against every certificate returned by SSLSession.getPeerCertificates(), not only the peer's end-entity (leaf) certificate that the handshake signature actually authenticates. A…",
    "cves": [
-    "CVE-2026-160301"
+    "CVE-2026-135460"
+   ]
+  },
+  {
+   "title": "CVE-2026-154398: Apache Perl: Apache2::Status: arbitrary file overwrite through B::Xref option injection (noh_xref)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1364",
+   "published": "2026-12-28T15:17:25Z",
+   "updated": null,
+   "summary": "Posted by Steve Hay on Dec 28 Severity: moderate Affected versions: - Apache Perl 1.99_09 through 2.0.14 Description: Arbitrary file overwrite vulnerability in Apache Perl. This issue affects Apache Perl: from 1.99_09 through 2.0.14. Users are recommended to upgrade to version 2.0.15, which fixes the issue. Credit: Michel Prunet (Safe Pic Technologies) (finder) References: https://perl.apache.org/…",
+   "cves": [
+    "CVE-2026-154398"
+   ]
+  },
+  {
+   "title": "CVE-2026-154397: Apache Perl: Apache2::Status: shell command injection in the dot pipe (noh_b_graph)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1363",
+   "published": "2026-12-28T15:15:28Z",
+   "updated": null,
+   "summary": "Posted by Steve Hay on Dec 28 Severity: moderate Affected versions: - Apache Perl 1.99_09 through 2.0.14 Description: Arbitrary shell command execution vulnerability in Apache Perl. This issue affects Apache Perl: from 1.99_09 through 2.0.14. Users are recommended to upgrade to version 2.0.15, which fixes the issue. Credit: Michel Prunet (Safe Pic Technologies) (finder) References: https://perl.ap…",
+   "cves": [
+    "CVE-2026-154397"
    ]
   }
  ]

@@ -8,12 +8,38 @@
  ],
  "covers": "GitHub security advisories of major AI projects",
  "source": "vllm-project/vllm, langchain-ai/langchain, ollama/ollama, BerriAI/litellm, ggml-org/llama.cpp, run-llama/llama_index, modelcontextprotocol/servers",
- "fetched_at": "2026-12-28T14:44:12Z",
+ "fetched_at": "2026-12-28T21:06:29Z",
  "status": "ok",
  "items_total": 112,
  "items_14d": 39,
- "newest": "2026-12-28T14:43:05Z",
+ "newest": "2026-12-28T16:18:00Z",
  "items": [
+  {
+   "title": "GHSA-42mp-q53c-99w9: Non-admin users can exempt their keys from default-on guardrails with disable_global_guardrails",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-42mp-q53c-99w9",
+   "published": "2026-12-28T16:18:00Z",
+   "updated": "2026-12-28T16:18:00Z",
+   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary Setting `disable_global_guardrails` on a key or team turns off every guardrail that is configured with `default_on: true` for requests made with that key or team. The key and team management endpoints stored this flag from any caller who was allowed to create or edit the key or team, whether it was sent as a top-level fiel…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-prcw-c8v3-8g7h: Batch retrieve and cancel did not check ownership for provider-format batch ids",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-prcw-c8v3-8g7h",
+   "published": "2026-12-28T16:05:21Z",
+   "updated": "2026-12-28T16:05:21Z",
+   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary The proxy records the user and team that created each batch, and it checked that owner on batch retrieve and cancel only when the request used a LiteLLM unified batch id. A request that used the provider's own batch id, or a model-encoded batch id, skipped the check. A caller with a valid virtual key who knew or obtained a…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-c582-j33c-cgm3: Stdio MCP servers enabled by default",
+   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-c582-j33c-cgm3",
+   "published": "2026-12-28T15:54:42Z",
+   "updated": "2026-12-28T15:54:42Z",
+   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Summary CVE-2026-42271 was remediated in v1.83.7 by correctly restricting the stdio MCP endpoints to proxy admins. The [command allowlist](https://github.com/BerriAI/litellm/pull/25343/changes#diff-39175a5522ee6eb36bb07555b9720ce24834a607574b22aeb63b49a541ea49dc) added in the same change was not needed for that fix and is not a secu…",
+   "cves": [
+    "CVE-2026-42271"
+   ]
+  },
   {
    "title": "GHSA-9phw-h4rp-238j: Gemini API key returned in /health responses when a health check failed",
    "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-9phw-h4rp-238j",
@@ -300,30 +326,6 @@
    "published": "2026-12-16T22:21:11Z",
    "updated": "2026-12-16T22:21:11Z",
    "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Summary A team can submit a guardrail with `POST /guardrails/register`, and it becomes active once a proxy admin approves it. Two problems affected these guardrails after approval. First, the proxy resolved `os.environ/NAME` references in the guardrail's `api_key` and `api_base` from its own environment. This lookup is meant for con…",
-   "cves": []
-  },
-  {
-   "title": "GHSA-xxg4-3v2c-w2vc: SAP service key sent as api_key in a request lets callers send proxy requests to arbitrary hosts",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-xxg4-3v2c-w2vc",
-   "published": "2026-12-16T22:21:02Z",
-   "updated": "2026-12-16T22:21:02Z",
-   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Summary The SAP Generative AI Hub provider reads its `api_key` as a JSON SAP service key, which contains the URLs the proxy requests a token from and sends model requests to. The proxy accepted an `api_key` in the request body for `sap/*` models even when `general_settings.allow_client_side_credentials` was off, and it used that val…",
-   "cves": []
-  },
-  {
-   "title": "GHSA-3j2q-w3f4-h3qp: Langfuse pass-through follows redirects to internal hosts when a key or team sets its own Langfuse host",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-3j2q-w3f4-h3qp",
-   "published": "2026-12-16T22:20:21Z",
-   "updated": "2026-12-16T22:20:21Z",
-   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Summary The `/langfuse/*` pass-through route forwards requests to a Langfuse host. A key or team can supply its own host through the `langfuse_host`, `langfuse_public_key`, and `langfuse_secret_key` callback settings. The proxy checked that host before sending the request and refused private and internal addresses, but it then follo…",
-   "cves": []
-  },
-  {
-   "title": "GHSA-f67f-9557-458c: Pass-through endpoints with a non-boolean auth value such as \"true\" accept unauthenticated requests",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-f67f-9557-458c",
-   "published": "2026-12-16T22:20:12Z",
-   "updated": "2026-12-16T22:20:12Z",
-   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Summary A pass-through endpoint defined under `general_settings.pass_through_endpoints` in the config file has an `auth` setting that controls whether callers need a LiteLLM key. The proxy read this setting one way when it registered the route and another way when it handled a request. A value such as `auth: \"true\"`, `auth: \"yes\"`, …",
    "cves": []
   }
  ]

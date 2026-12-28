@@ -8,10 +8,10 @@
  ],
  "covers": "OpenAI security news",
  "source": "https://openai.com/news/rss.xml",
- "fetched_at": "2026-12-28T14:44:16Z",
+ "fetched_at": "2026-12-28T21:06:34Z",
  "status": "ok",
  "items_total": 1492,
- "items_14d": 28,
+ "items_14d": 25,
  "newest": "2026-12-23T00:00:00Z",
  "items": [
   {
@@ -212,30 +212,6 @@
    "published": "2026-12-15T06:00:00Z",
    "updated": null,
    "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-   "cves": []
-  },
-  {
-   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-   "link": "https://openai.com/index/norad-tracks-santa-2026",
-   "published": "2026-12-14T20:00:00Z",
-   "updated": null,
-   "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-   "cves": []
-  },
-  {
-   "title": "Meet Skydive",
-   "link": "https://openai.com/index/meet-skydive",
-   "published": "2026-12-14T18:00:00Z",
-   "updated": null,
-   "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-   "cves": []
-  },
-  {
-   "title": "Is insurance the answer?",
-   "link": "https://openai.com/index/is-insurance-the-answer",
-   "published": "2026-12-14T18:00:00Z",
-   "updated": null,
-   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
    "cves": []
   }
  ]
