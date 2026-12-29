@@ -8,10 +8,21 @@
  ],
  "covers": "Embrace The Red",
  "source": "https://embracethered.com/blog/index.xml",
- "fetched_at": "2026-12-29T04:24:40Z",
+ "fetched_at": "2026-12-29T13:00:45Z",
  "status": "ok",
- "items_total": 233,
- "items_14d": 0,
- "newest": "2026-10-13T22:00:40Z",
- "items": []
+ "items_total": 234,
+ "items_14d": 1,
+ "newest": "2026-12-29T06:17:26Z",
+ "items": [
+  {
+   "title": "Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)",
+   "link": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+   "published": "2026-12-29T06:17:26Z",
+   "updated": null,
+   "summary": "Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension. A missing signature check on the auth token led to a local elevation of privilege. A permissive CORS policy made the flaw reachable from the browser. Combined with a stored SQL injection, a website the user visits could run arbitrary T-SQL as the service account. I talked about this in my NahamCon and Prompt2Pw…",
+   "cves": [
+    "CVE-2026-62895"
+   ]
+  }
+ ]
 }

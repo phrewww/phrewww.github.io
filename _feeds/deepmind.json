@@ -8,10 +8,10 @@
  ],
  "covers": "Google DeepMind blog",
  "source": "https://deepmind.google/blog/rss.xml",
- "fetched_at": "2026-12-29T04:24:41Z",
+ "fetched_at": "2026-12-29T13:00:46Z",
  "status": "ok",
  "items_total": 100,
- "items_14d": 7,
+ "items_14d": 6,
  "newest": "2026-12-27T14:50:31Z",
  "items": [
   {
@@ -58,14 +58,6 @@
    "title": "How Gemini 4 is helping scientists accelerate their research",
    "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
    "published": "2026-12-15T17:53:30Z",
-   "updated": null,
-   "summary": "",
-   "cves": []
-  },
-  {
-   "title": "Gemini Decision 2: A frontier decision model",
-   "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "published": "2026-12-15T09:55:26Z",
    "updated": null,
    "summary": "",
    "cves": []

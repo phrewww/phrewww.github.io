@@ -9,12 +9,92 @@
  ],
  "covers": null,
  "source": "https://www.security.nl/rss/headlines.xml",
- "fetched_at": "2026-12-29T04:24:35Z",
+ "fetched_at": "2026-12-29T13:00:40Z",
  "status": "ok",
  "items_total": 50,
  "items_14d": 50,
- "newest": "2026-12-28T13:26:10Z",
+ "newest": "2026-12-29T12:43:00Z",
  "items": [
+  {
+   "title": "Meer Belgische banken halen website en app wegens cyberdreiging offline",
+   "link": "https://www.security.nl/posting/967821/Meer+Belgische+banken+halen+website+en+app+wegens+cyberdreiging+offline?channel=rss",
+   "published": "2026-12-29T12:43:00Z",
+   "updated": null,
+   "summary": "Meer Belgische banken hebben hun website en app wegens cyberdreigingen offline gehaald. \"Vanwege de wereldwijde toename van ...",
+   "cves": []
+  },
+  {
+   "title": "Gestolen gegevens van leden Belgische politieke partij MR online gelekt",
+   "link": "https://www.security.nl/posting/967811/Gestolen+gegevens+van+leden+Belgische+politieke+partij+MR+online+gelekt?channel=rss",
+   "published": "2026-12-29T12:24:15Z",
+   "updated": null,
+   "summary": "Criminelen hebben de persoonlijke gegevens van meer dan 100.000 supporters en leden van de Belgische politieke partij Mouvement ...",
+   "cves": []
+  },
+  {
+   "title": "Talloze bedrijven getroffen door security-incident bij facturatiedienst Basware",
+   "link": "https://www.security.nl/posting/967793/Talloze+bedrijven+getroffen+door+security-incident+bij+facturatiedienst+Basware?channel=rss",
+   "published": "2026-12-29T11:24:00Z",
+   "updated": null,
+   "summary": "Talloze bedrijven en organisaties zijn getroffen door een cybersecurity-incident bij facturatiedienst Basware. Het gaat onder ...",
+   "cves": []
+  },
+  {
+   "title": "Rechter tikt Almelo op vingers om AI-inzet bij verzoek om bijzondere bijstand",
+   "link": "https://www.security.nl/posting/967784/Rechter+tikt+Almelo+op+vingers+om+AI-inzet+bij+verzoek+om+bijzondere+bijstand?channel=rss",
+   "published": "2026-12-29T10:50:38Z",
+   "updated": null,
+   "summary": "De rechter heeft de gemeente Almelo op de vingers getikt wegens de inzet van AI bij het afhandelen van een verzoek om ...",
+   "cves": []
+  },
+  {
+   "title": "Kritiek lek in SonicWall SMA1000-gateways misbruikt bij aanvallen, meldt VS",
+   "link": "https://www.security.nl/posting/967780/Kritiek+lek+in+SonicWall+SMA1000-gateways+misbruikt+bij+aanvallen%2C+meldt+VS?channel=rss",
+   "published": "2026-12-29T10:29:34Z",
+   "updated": null,
+   "summary": "Een kritieke kwetsbaarheid in SonicWall SMA1000-gateways wordt misbruikt bij aanvallen, zo meldt het Amerikaanse ...",
+   "cves": []
+  },
+  {
+   "title": "Citrix gehackt via Apache-lek, gevoelige gegevens van klanten gestolen",
+   "link": "https://www.security.nl/posting/967774/Citrix+gehackt+via+Apache-lek%2C+gevoelige+gegevens+van+klanten+gestolen?channel=rss",
+   "published": "2026-12-29T10:01:00Z",
+   "updated": null,
+   "summary": "Aanvallers hebben Citrix gehackt en daarbij gevoelige gegevens van klanten gestolen, zoals credentials, tokens, certificaten en ...",
+   "cves": []
+  },
+  {
+   "title": "Nieuw-Zeeland adviseert contant geld in huis wegens cyberincidenten",
+   "link": "https://www.security.nl/posting/967754/Nieuw-Zeeland+adviseert+contant+geld+in+huis+wegens+cyberincidenten?channel=rss",
+   "published": "2026-12-29T08:49:48Z",
+   "updated": null,
+   "summary": "De Nieuw-Zeelandse overheid adviseert burgers om wegens cyberincidenten en digitale verstoringen contant geld in huis te ...",
+   "cves": []
+  },
+  {
+   "title": "Klanten NIBC kunnen door storing niet bij bank inloggen - update",
+   "link": "https://www.security.nl/posting/967751/Klanten+NIBC+kunnen+door+storing+niet+bij+bank+inloggen+-+update?channel=rss",
+   "published": "2026-12-29T08:29:00Z",
+   "updated": null,
+   "summary": "Klanten van de bank NIBC kunnen door een storing op dit moment niet bij de bank inloggen of een spaarrekening openen. \"Op dit ...",
+   "cves": []
+  },
+  {
+   "title": "Ayvens Bank laat klanten wegens 'verhoogde cyberactiviteit' niet inloggen",
+   "link": "https://www.security.nl/posting/967750/Ayvens+Bank+laat+klanten+wegens+%27verhoogde+cyberactiviteit%27+niet+inloggen?channel=rss",
+   "published": "2026-12-29T08:22:47Z",
+   "updated": null,
+   "summary": "Klanten van de Ayvens Bank kunnen wegens 'verhoogde cyberactiviteit' bij de bank op dit moment niet inloggen. Ayvens heeft het ...",
+   "cves": []
+  },
+  {
+   "title": "Gemeenten kunnen door security-incident bij BNG geen uitkeringen uitbetalen",
+   "link": "https://www.security.nl/posting/967747/Gemeenten+kunnen+door+security-incident+bij+BNG+geen+uitkeringen+uitbetalen?channel=rss",
+   "published": "2026-12-29T08:13:36Z",
+   "updated": null,
+   "summary": "Verschillende Nederlandse gemeenten kunnen door een security-incident bij de Bank Nederlandse Gemeenten (BNG) geen uitkeringen ...",
+   "cves": []
+  },
   {
    "title": "Kamer wil opheldering over verkoopverbod Meta-camerabril in Nederland",
    "link": "https://www.security.nl/posting/967669/Kamer+wil+opheldering+over+verkoopverbod+Meta-camerabril+in+Nederland?channel=rss",
@@ -333,86 +413,6 @@
    "published": "2026-12-22T11:01:07Z",
    "updated": null,
    "summary": "De Schotse gezondheidsdienst NHS Dumfries and Galloway heeft wegens een zeer gevoelig datalek, waarbij de gegevens van meer dan ...",
-   "cves": []
-  },
-  {
-   "title": "Privacyorganisaties kritisch over AI-cameratoezicht op treinstations",
-   "link": "https://www.security.nl/posting/967000/Privacyorganisaties+kritisch+over+AI-cameratoezicht+op+treinstations?channel=rss",
-   "published": "2026-12-22T09:53:33Z",
-   "updated": null,
-   "summary": "Privacyorganisaties Bits of Freedom en stichting Privacy First zijn kritisch over plannen van het kabinet en ProRail voor ...",
-   "cves": []
-  },
-  {
-   "title": "Noordelijke ziekenhuizen werken aan gezamenlijk elektronisch patiëntendossier",
-   "link": "https://www.security.nl/posting/966997/Noordelijke+ziekenhuizen+werken+aan+gezamenlijk+elektronisch+pati%C3%ABntendossier?channel=rss",
-   "published": "2026-12-22T09:36:24Z",
-   "updated": null,
-   "summary": "Drie Noordelijke ziekenhuizen werken aan een gezamenlijk elektronisch patiëntendossier en vragen patiënten nu toestemming om ...",
-   "cves": []
-  },
-  {
-   "title": "Apple dicht lek ingezet bij 'zeer geraffineerde' aanval tegen iPhone-gebruikers",
-   "link": "https://www.security.nl/posting/966988/Apple+dicht+lek+ingezet+bij+%27zeer+geraffineerde%27+aanval+tegen+iPhone-gebruikers?channel=rss",
-   "published": "2026-12-22T09:16:00Z",
-   "updated": null,
-   "summary": "Apple heeft updates uitgebracht voor een iOS-kwetsbaarheid die bij een 'zeer geraffineerde' aanval tegen iPhone-gebruikers is ...",
-   "cves": []
-  },
-  {
-   "title": "Coinbase meldt datalek met identiteitsbewijzen van gebruikers",
-   "link": "https://www.security.nl/posting/966983/Coinbase+meldt+datalek+met+identiteitsbewijzen+van+gebruikers?channel=rss",
-   "published": "2026-12-22T08:51:00Z",
-   "updated": null,
-   "summary": "Cryptobeurs Coinbase heeft gebruikers gewaarschuwd dat hun id-bewijzen, die voor online verificatie waren verstrekt, door ...",
-   "cves": []
-  },
-  {
-   "title": "Consumentenbond waarschuwt voor Meta AI-agent Muse: 'Niet gebruiken'",
-   "link": "https://www.security.nl/posting/966982/Consumentenbond+waarschuwt+voor+Meta+AI-agent+Muse%3A+%27Niet+gebruiken%27?channel=rss",
-   "published": "2026-12-22T08:26:04Z",
-   "updated": null,
-   "summary": "De Consumentenbond waarschuwt mensen voor de AI-agent Muse van Meta en raadt aan die niet te gebruiken. De bond stelt op basis ...",
-   "cves": []
-  },
-  {
-   "title": "'Besmette Volvo-websites probeerden iPhones met malware te infecteren'",
-   "link": "https://www.security.nl/posting/966913/%27Besmette+Volvo-websites+probeerden+iPhones+met+malware+te+infecteren%27?channel=rss",
-   "published": "2026-12-21T16:26:26Z",
-   "updated": null,
-   "summary": "Onderzoekers waarschuwen dat op verschillende websites van Volvo malafide code is aangetroffen die iPhones met malware probeert ...",
-   "cves": []
-  },
-  {
-   "title": "Politie: 'Ga ervan uit dat je persoonlijke gegevens worden misbruikt'",
-   "link": "https://www.security.nl/posting/966910/Politie%3A+%27Ga+ervan+uit+dat+je+persoonlijke+gegevens+worden+misbruikt%27?channel=rss",
-   "published": "2026-12-21T16:03:22Z",
-   "updated": null,
-   "summary": "Mensen moeten ervan uitgaan dat hun persoonlijke gegevens door criminelen worden misbruikt, zo stelt de politie vandaag. \"Het ...",
-   "cves": []
-  },
-  {
-   "title": "ProRail gaat onderzoek doen naar AI-cameratoezicht op treinstations",
-   "link": "https://www.security.nl/posting/966902/ProRail+gaat+onderzoek+doen+naar+AI-cameratoezicht+op+treinstations?channel=rss",
-   "published": "2026-12-21T15:34:26Z",
-   "updated": null,
-   "summary": "ProRail gaat onderzoek doen naar AI-cameratoezicht op treinstations, zo laat staatssecretaris Bertram van Infrastructuur en ...",
-   "cves": []
-  },
-  {
-   "title": "Advocatenkantoor NautaDutilh meldt inbraak op Microsoft 365-omgeving",
-   "link": "https://www.security.nl/posting/966880/Advocatenkantoor+NautaDutilh+meldt+inbraak+op+Microsoft+365-omgeving?channel=rss",
-   "published": "2026-12-21T14:47:23Z",
-   "updated": null,
-   "summary": "Aanvallers zijn erin geslaagd om in te breken op de Microsoft 365-omgeving van advocatenkantoor NautaDutilh, waarbij ook ...",
-   "cves": []
-  },
-  {
-   "title": "EFF: iedereen moet AI in Google Search eenvoudig kunnen uitzetten",
-   "link": "https://www.security.nl/posting/966874/EFF%3A+iedereen+moet+AI+in+Google+Search+eenvoudig+kunnen+uitzetten?channel=rss",
-   "published": "2026-12-21T14:28:11Z",
-   "updated": null,
-   "summary": "Iedereen moet de AI-functie in Google Search eenvoudig kunnen uitzetten, zo vindt de Amerikaanse burgerrechtenbeweging EFF. ...",
    "cves": []
   }
  ]

@@ -8,12 +8,44 @@
  ],
  "covers": null,
  "source": "https://www.securityweek.com/feed/",
- "fetched_at": "2026-12-29T04:24:35Z",
+ "fetched_at": "2026-12-29T13:00:40Z",
  "status": "ok",
  "items_total": 10,
  "items_14d": 10,
- "newest": "2026-12-28T12:15:22Z",
+ "newest": "2026-12-29T10:50:00Z",
  "items": [
+  {
+   "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+   "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+   "published": "2026-12-29T10:50:00Z",
+   "updated": null,
+   "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
+   "cves": []
+  },
+  {
+   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+   "published": "2026-12-29T10:25:43Z",
+   "updated": null,
+   "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
+   "cves": []
+  },
+  {
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+   "published": "2026-12-29T08:42:00Z",
+   "updated": null,
+   "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
+   "cves": []
+  },
+  {
+   "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+   "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+   "published": "2026-12-29T08:22:46Z",
+   "updated": null,
+   "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
+   "cves": []
+  },
   {
    "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
    "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
@@ -60,38 +92,6 @@
    "published": "2026-12-28T05:41:08Z",
    "updated": null,
    "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
-   "cves": []
-  },
-  {
-   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-   "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-   "published": "2026-12-25T12:33:46Z",
-   "updated": null,
-   "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek .",
-   "cves": []
-  },
-  {
-   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-   "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
-   "published": "2026-12-24T12:34:14Z",
-   "updated": null,
-   "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
-   "cves": []
-  },
-  {
-   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
-   "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
-   "published": "2026-12-24T12:25:47Z",
-   "updated": null,
-   "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
-   "cves": []
-  },
-  {
-   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-   "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-   "published": "2026-12-24T12:19:04Z",
-   "updated": null,
-   "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
    "cves": []
   }
  ]

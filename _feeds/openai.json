@@ -8,10 +8,10 @@
  ],
  "covers": "OpenAI security news",
  "source": "https://openai.com/news/rss.xml",
- "fetched_at": "2026-12-29T04:24:41Z",
+ "fetched_at": "2026-12-29T13:00:45Z",
  "status": "ok",
  "items_total": 1492,
- "items_14d": 25,
+ "items_14d": 23,
  "newest": "2026-12-23T00:00:00Z",
  "items": [
   {
@@ -196,22 +196,6 @@
    "published": "2026-12-15T18:00:00Z",
    "updated": null,
    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-   "cves": []
-  },
-  {
-   "title": "How Meesho lets AI clear low-risk pull requests",
-   "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-   "published": "2026-12-15T08:00:00Z",
-   "updated": null,
-   "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-   "cves": []
-  },
-  {
-   "title": "AI use is accelerating. So is the gap between companies.",
-   "link": "https://openai.com/index/enterprise-ai-in-2027",
-   "published": "2026-12-15T06:00:00Z",
-   "updated": null,
-   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
    "cves": []
   }
  ]

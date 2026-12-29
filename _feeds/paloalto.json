@@ -8,7 +8,7 @@
  ],
  "covers": "Palo Alto Networks security advisories",
  "source": "https://security.paloaltonetworks.com/rss.xml",
- "fetched_at": "2026-12-29T04:24:32Z",
+ "fetched_at": "2026-12-29T13:00:35Z",
  "status": "ok",
  "items_total": 25,
  "items_14d": 7,
@@ -44,6 +44,16 @@
    ]
   },
   {
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "link": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "published": "2026-12-19T00:20:00Z",
+   "updated": null,
+   "summary": "",
+   "cves": [
+    "CVE-2026-0339"
+   ]
+  },
+  {
    "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
    "link": "https://security.paloaltonetworks.com/CVE-2026-0332",
    "published": "2026-12-19T00:20:00Z",
@@ -61,16 +71,6 @@
    "summary": "",
    "cves": [
     "CVE-2026-0340"
-   ]
-  },
-  {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-0339",
-   "published": "2026-12-19T00:20:00Z",
-   "updated": null,
-   "summary": "",
-   "cves": [
-    "CVE-2026-0339"
    ]
   },
   {

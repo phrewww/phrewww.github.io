@@ -9,12 +9,20 @@
  ],
  "covers": "NCSC-NL beveiligingsadviezen",
  "source": "https://advisories.ncsc.nl/rss/advisories",
- "fetched_at": "2026-12-29T04:24:26Z",
+ "fetched_at": "2026-12-29T13:00:30Z",
  "status": "ok",
  "items_total": 25,
  "items_14d": 25,
- "newest": "2026-12-24T13:05:16Z",
+ "newest": "2026-12-29T07:51:15Z",
  "items": [
+  {
+   "title": "NCSC-2026-0601 [1.00] [M/H] Kwetsbaarheden verholpen in PaperCut MF/NG door PaperCut",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0601",
+   "published": "2026-12-29T07:51:15Z",
+   "updated": null,
+   "summary": "PaperCut heeft 7 kwetsbaarheden verholpen in PaperCut NG en PaperCut MF. Volgens PaperCut kunnen 3 daarvan zonder authenticatie op afstand via het netwerk worden misbruikt. De zwaarste kwetsbaarheden bevinden zich in een apparaatintegratie van PaperCut MF en in de bepaling van toegangsrechten in PaperCut NG en PaperCut MF. Het gaat om alle versies op Windows, Linux en macOS: 26.x tot en met 26.0.7…",
+   "cves": []
+  },
   {
    "title": "NCSC-2026-0600 [1.00] [M/H] Kwetsbaarheden verholpen in IBM Langflow OSS",
    "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0600",
@@ -225,16 +233,6 @@
    "cves": [
     "CVE-2026-114938",
     "CVE-2026-133949"
-   ]
-  },
-  {
-   "title": "NCSC-2026-0578 [1.00] [M/H] Kwetsbaarheid verholpen in Oracle Financial Services",
-   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0578",
-   "published": "2026-12-16T14:04:03Z",
-   "updated": null,
-   "summary": "Oracle heeft een kwetsbaarheid verholpen in Oracle Financial Services Enterprise Case Management. De kwetsbaarheid treft versie 8.1.2.10 en kan zonder authenticatie op afstand via het netwerk worden misbruikt. De kwetsbaarheid met kenmerk CVE-2026-127510 heeft een CVSS-score van 7.5 en bevindt zich in de Web UI-component. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via …",
-   "cves": [
-    "CVE-2026-127510"
    ]
   }
  ]

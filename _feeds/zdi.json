@@ -9,10 +9,10 @@
  ],
  "covers": "Zero Day Initiative published advisories",
  "source": "https://www.zerodayinitiative.com/rss/published/",
- "fetched_at": "2026-12-29T04:24:33Z",
+ "fetched_at": "2026-12-29T13:00:39Z",
  "status": "ok",
  "items_total": 200,
- "items_14d": 18,
+ "items_14d": 17,
  "newest": "2026-12-18T06:00:00Z",
  "items": [
   {
@@ -179,16 +179,6 @@
    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Siemens SICAM FCM Configurator. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned: CVE-2026-121879.",
    "cves": [
     "CVE-2026-121879"
-   ]
-  },
-  {
-   "title": "ZDI-26-1268: Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution Vulnerability",
-   "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1268/",
-   "published": "2026-12-15T06:00:00Z",
-   "updated": null,
-   "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Database. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned: CVE-2026-127507.",
-   "cves": [
-    "CVE-2026-127507"
    ]
   }
  ]
