@@ -9,12 +9,12 @@
  ],
  "covers": "CISA Known Exploited Vulnerabilities additions",
  "source": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
- "fetched_at": "2026-12-28T21:06:16Z",
+ "fetched_at": "2026-12-29T04:24:25Z",
  "status": "ok",
  "catalogVersion": "2026.12.28",
  "dateReleased": "2026-12-28T18:50:03.3861Z",
  "items_total": 1870,
- "items_14d": 46,
+ "items_14d": 44,
  "newest": "2026-12-28T00:00:00Z",
  "items": [
   {
@@ -411,24 +411,6 @@
    "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests. Due date: 2026-12-19. Known ransomware use: Unknown.",
    "cves": [
     "CVE-2026-145705"
-   ]
-  },
-  {
-   "title": "CVE-2026-142119: ONLYOFFICE Workspace, ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-142119",
-   "published": "2026-12-15T00:00:00Z",
-   "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account. Due date: 2026-12-18. Known ransomware use: Unknown.",
-   "cves": [
-    "CVE-2026-142119"
-   ]
-  },
-  {
-   "title": "CVE-2026-123903: Broadcom VMware vCenter Server, Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-123903",
-   "published": "2026-12-15T00:00:00Z",
-   "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information. Due date: 2026-12-…",
-   "cves": [
-    "CVE-2026-123903"
    ]
   }
  ]

@@ -9,12 +9,44 @@
  ],
  "covers": "oss-security mailing list",
  "source": "https://seclists.org/rss/oss-sec.rss",
- "fetched_at": "2026-12-28T21:06:23Z",
+ "fetched_at": "2026-12-29T04:24:32Z",
  "status": "ok",
  "items_total": 15,
  "items_14d": 15,
- "newest": "2026-12-28T20:47:25Z",
+ "newest": "2026-12-29T01:46:54Z",
  "items": [
+  {
+   "title": "Template-Toolkit versions before 3.107 for Perl (43 CVEs)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1380",
+   "published": "2026-12-29T01:46:54Z",
+   "updated": null,
+   "summary": "Posted by Robert Rothenberg on Dec 28 CVE-2026-155543 Template::Stash::Context versions before 3.107 for Perl allow request data to call class methods and run Perl by assigning to a member of a string CVE-2026-155544 Template::Provider versions before 3.107 for Perl allow reading files outside INCLUDE_PATH on Windows and Cygwin via backslash parent-directory elements in a template name CVE-2026-15…",
+   "cves": [
+    "CVE-2026-155543",
+    "CVE-2026-155544"
+   ]
+  },
+  {
+   "title": "CVE-2026-160917: Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP-signed element nested in a forged Assertion when part of the Response is encrypted",
+   "link": "https://seclists.org/oss-sec/2026/q4/1379",
+   "published": "2026-12-29T01:44:49Z",
+   "updated": null,
+   "summary": "Posted by Timothy Legge on Dec 28 ======================================================================== CVE-2026-160917 CPAN Security Group ======================================================================== CVE ID: CVE-2026-160917 Distribution: Net-SAML2 Versions: from 0.86 before 0.91 MetaCPAN: https://metacpan.org/dist/Net-SAML2 VCS Repo: https://github.com/perl-net-saml2/perl-Net-SAML2…",
+   "cves": [
+    "CVE-2026-160917"
+   ]
+  },
+  {
+   "title": "Mojolicious for Perl (12 CVEs)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1378",
+   "published": "2026-12-29T01:42:46Z",
+   "updated": null,
+   "summary": "Posted by Robert Rothenberg on Dec 28 Mojolicious is a real-time web framework. CVE-2026-110271 Mojo::Server::Daemon versions before 9.51 for Perl do not emit the finish event of WebSockets when data is sent together with the handshake CVE-2026-110274 Mojolicious::Static versions before 9.51 for Perl send more data than the declared Content-Length for range requests that end at the first byte CVE-…",
+   "cves": [
+    "CVE-2026-110271",
+    "CVE-2026-110274"
+   ]
+  },
   {
    "title": "Fwd: [rsync-announce] rsync 3.5.3 and 3.2.9 released",
    "link": "https://seclists.org/oss-sec/2026/q4/1377",
@@ -130,36 +162,6 @@
    "summary": "Posted by Arturo Bernal on Dec 28 Severity: moderate Affected versions: - Apache HttpClient 5.6 through 5.6.5 - Apache HttpClient 5.7-alpha1, 5.7-beta1 Description: SpkiPinningClientTlsStrategy did not normalize a trailing dot in the hostname (the absolute, fully-qualified form, e.g. \"api.example.com.\") before matching it against configured SPKI pin patterns. The underlying TLS hostname verificati…",
    "cves": [
     "CVE-2026-135461"
-   ]
-  },
-  {
-   "title": "CVE-2026-135460: Apache HttpClient: SpkiPinningClientTlsStrategy matches pins against any certificate sent by the peer",
-   "link": "https://seclists.org/oss-sec/2026/q4/1365",
-   "published": "2026-12-28T15:19:22Z",
-   "updated": null,
-   "summary": "Posted by Arturo Bernal on Dec 28 Severity: moderate Affected versions: - Apache HttpClient 5.6 through 5.6.5 - Apache HttpClient 5.7-alpha1, 5.7-beta1 Description: SpkiPinningClientTlsStrategy matched a configured SPKI pin against every certificate returned by SSLSession.getPeerCertificates(), not only the peer's end-entity (leaf) certificate that the handshake signature actually authenticates. A…",
-   "cves": [
-    "CVE-2026-135460"
-   ]
-  },
-  {
-   "title": "CVE-2026-154398: Apache Perl: Apache2::Status: arbitrary file overwrite through B::Xref option injection (noh_xref)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1364",
-   "published": "2026-12-28T15:17:25Z",
-   "updated": null,
-   "summary": "Posted by Steve Hay on Dec 28 Severity: moderate Affected versions: - Apache Perl 1.99_09 through 2.0.14 Description: Arbitrary file overwrite vulnerability in Apache Perl. This issue affects Apache Perl: from 1.99_09 through 2.0.14. Users are recommended to upgrade to version 2.0.15, which fixes the issue. Credit: Michel Prunet (Safe Pic Technologies) (finder) References: https://perl.apache.org/…",
-   "cves": [
-    "CVE-2026-154398"
-   ]
-  },
-  {
-   "title": "CVE-2026-154397: Apache Perl: Apache2::Status: shell command injection in the dot pipe (noh_b_graph)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1363",
-   "published": "2026-12-28T15:15:28Z",
-   "updated": null,
-   "summary": "Posted by Steve Hay on Dec 28 Severity: moderate Affected versions: - Apache Perl 1.99_09 through 2.0.14 Description: Arbitrary shell command execution vulnerability in Apache Perl. This issue affects Apache Perl: from 1.99_09 through 2.0.14. Users are recommended to upgrade to version 2.0.15, which fixes the issue. Credit: Michel Prunet (Safe Pic Technologies) (finder) References: https://perl.ap…",
-   "cves": [
-    "CVE-2026-154397"
    ]
   }
  ]
