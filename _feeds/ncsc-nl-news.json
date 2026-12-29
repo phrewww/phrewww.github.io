@@ -8,12 +8,20 @@
  ],
  "covers": "NCSC-NL nieuws",
  "source": "https://feeds.ncsc.nl/nieuws.rss",
- "fetched_at": "2026-12-29T13:00:31Z",
+ "fetched_at": "2026-12-29T13:51:21Z",
  "status": "ok",
- "items_total": 448,
- "items_14d": 16,
- "newest": "2026-12-24T15:46:18Z",
+ "items_total": 449,
+ "items_14d": 17,
+ "newest": "2026-12-29T13:17:27Z",
  "items": [
+  {
+   "title": "In het nieuws: verstoring digitale diensten Nederlandse banken",
+   "link": "https://www.ncsc.nl/nieuws/in-het-nieuws-verstoring-digitale-diensten-nederlandse-banken",
+   "published": "2026-12-29T13:17:27Z",
+   "updated": null,
+   "summary": "Sinds maandag 28 december kampen verschillende Nederlandse banken met verstoringen van hun digitale dienstverlening. Als gevolg hiervan kunnen klanten tijdelijk geen gebruikmaken van bepaalde digitale diensten, zoals het inzien van hun spaarrekening of het uitvoeren van betalingen. Het Nationaal Cyber Security Centrum (NCSC) staat in nauw contact met betrokken partijen en onderzoekt de situatie. V…",
+   "cves": []
+  },
   {
    "title": "Kwetsbaarheden in Apple iOS en iPadOS, actief misbruik gemeld: update nu",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-apple-ios-en-ipados-actief-misbruik-gemeld-update-nu",

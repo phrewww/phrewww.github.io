@@ -8,12 +8,28 @@
  ],
  "covers": null,
  "source": "https://www.securityweek.com/feed/",
- "fetched_at": "2026-12-29T13:00:40Z",
+ "fetched_at": "2026-12-29T13:51:29Z",
  "status": "ok",
  "items_total": 10,
  "items_14d": 10,
- "newest": "2026-12-29T10:50:00Z",
+ "newest": "2026-12-29T13:02:30Z",
  "items": [
+  {
+   "title": "CISO Conversations: James Blake, CISO of CISOs",
+   "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+   "published": "2026-12-29T13:02:30Z",
+   "updated": null,
+   "summary": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
+   "cves": []
+  },
+  {
+   "title": "Red Hat Investigating Ansible Galaxy Hack",
+   "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+   "published": "2026-12-29T13:00:19Z",
+   "updated": null,
+   "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
+   "cves": []
+  },
   {
    "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
    "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
@@ -76,22 +92,6 @@
    "published": "2026-12-28T07:50:08Z",
    "updated": null,
    "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek .",
-   "cves": []
-  },
-  {
-   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-   "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-   "published": "2026-12-28T07:27:09Z",
-   "updated": null,
-   "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
-   "cves": []
-  },
-  {
-   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-   "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-   "published": "2026-12-28T05:41:08Z",
-   "updated": null,
-   "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
    "cves": []
   }
  ]

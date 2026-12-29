@@ -9,12 +9,20 @@
  ],
  "covers": null,
  "source": "https://www.security.nl/rss/headlines.xml",
- "fetched_at": "2026-12-29T13:00:40Z",
+ "fetched_at": "2026-12-29T13:51:29Z",
  "status": "ok",
  "items_total": 50,
  "items_14d": 50,
- "newest": "2026-12-29T12:43:00Z",
+ "newest": "2026-12-29T13:04:54Z",
  "items": [
+  {
+   "title": "'Beveiliging bruggen en verkeerslichten bij veel gemeenten onderbelicht risico'",
+   "link": "https://www.security.nl/posting/967823/%27Beveiliging+bruggen+en+verkeerslichten+bij+veel+gemeenten+onderbelicht+risico%27?channel=rss",
+   "published": "2026-12-29T13:04:54Z",
+   "updated": null,
+   "summary": "De beveiliging van bruggen, verkeerslichten en andere operationele technologie (OT) is bij veel gemeenten nog een onderbelicht ...",
+   "cves": []
+  },
   {
    "title": "Meer Belgische banken halen website en app wegens cyberdreiging offline",
    "link": "https://www.security.nl/posting/967821/Meer+Belgische+banken+halen+website+en+app+wegens+cyberdreiging+offline?channel=rss",
@@ -405,14 +413,6 @@
    "published": "2026-12-22T11:20:29Z",
    "updated": null,
    "summary": "De Arbeidsinspectie heeft het toezicht op het C2000-systeem van de politie beëindigd. C2000 is het systeem waar de ...",
-   "cves": []
-  },
-  {
-   "title": "Schotse gezondheidsdienst krijgt boete voor zeer gevoelig datalek",
-   "link": "https://www.security.nl/posting/967004/Schotse+gezondheidsdienst+krijgt+boete+voor+zeer+gevoelig+datalek?channel=rss",
-   "published": "2026-12-22T11:01:07Z",
-   "updated": null,
-   "summary": "De Schotse gezondheidsdienst NHS Dumfries and Galloway heeft wegens een zeer gevoelig datalek, waarbij de gegevens van meer dan ...",
    "cves": []
   }
  ]
