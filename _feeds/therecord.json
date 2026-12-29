@@ -8,50 +8,50 @@
  ],
  "covers": "The Record",
  "source": "https://therecord.media/feed",
- "fetched_at": "2026-12-29T13:51:29Z",
+ "fetched_at": "2026-12-29T21:30:42Z",
  "status": "ok",
  "items_total": 5,
  "items_14d": 5,
- "newest": "2026-12-29T13:30:00Z",
+ "newest": "2026-12-29T21:19:00Z",
  "items": [
+  {
+   "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+   "link": "https://therecord.media/wyoming-state-government-cyberattacks",
+   "published": "2026-12-29T21:19:00Z",
+   "updated": null,
+   "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
+   "cves": []
+  },
+  {
+   "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+   "link": "https://therecord.media/playstation-privacy-policy-ai",
+   "published": "2026-12-29T19:45:00Z",
+   "updated": null,
+   "summary": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.",
+   "cves": []
+  },
+  {
+   "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+   "link": "https://therecord.media/starlink-hack-vienna-students",
+   "published": "2026-12-29T16:45:00Z",
+   "updated": null,
+   "summary": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
+   "cves": []
+  },
+  {
+   "title": "Testing environment for two AI models penetrated by attacker, Google says",
+   "link": "https://therecord.media/google-gemini-cyberattack-ai",
+   "published": "2026-12-29T15:45:00Z",
+   "updated": null,
+   "summary": "A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.",
+   "cves": []
+  },
   {
    "title": "Citrix says breach exposed customers’ device management credentials",
    "link": "https://therecord.media/citrix-cyberattack-breach-cloud",
    "published": "2026-12-29T13:30:00Z",
    "updated": null,
    "summary": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.",
-   "cves": []
-  },
-  {
-   "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
-   "link": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
-   "published": "2026-12-29T13:27:00Z",
-   "updated": null,
-   "summary": "The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor identification protocols that protected its virtual private network in October 2024.",
-   "cves": []
-  },
-  {
-   "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
-   "link": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
-   "published": "2026-12-29T13:00:00Z",
-   "updated": null,
-   "summary": "Russia’s Federal Security Service (FSB) said it arrested the head of a Russian cybersecurity company, accusing him of using his professional access to computer networks to spy for Ukraine.",
-   "cves": []
-  },
-  {
-   "title": "University of Arizona delays classes after cyberattack",
-   "link": "https://therecord.media/arizona-cyberattack-university-ai",
-   "published": "2026-12-28T19:15:00Z",
-   "updated": null,
-   "summary": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
-   "cves": []
-  },
-  {
-   "title": "Cyberattack disrupts access to hundreds of scientific journals",
-   "link": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
-   "published": "2026-12-28T18:59:00Z",
-   "updated": null,
-   "summary": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
    "cves": []
   }
  ]

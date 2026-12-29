@@ -9,12 +9,89 @@
  ],
  "covers": "oss-security mailing list",
  "source": "https://seclists.org/rss/oss-sec.rss",
- "fetched_at": "2026-12-29T13:51:25Z",
+ "fetched_at": "2026-12-29T21:30:38Z",
  "status": "ok",
  "items_total": 15,
  "items_14d": 15,
- "newest": "2026-12-29T01:46:54Z",
+ "newest": "2026-12-29T19:37:49Z",
  "items": [
+  {
+   "title": "Re: CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
+   "link": "https://seclists.org/oss-sec/2026/q4/1388",
+   "published": "2026-12-29T19:37:49Z",
+   "updated": null,
+   "summary": "Posted by Juan Agustin Niccolini on Dec 29 Hello, The web archive altered the iptables rule in my message, because it mistook part of it for an email address. Please do not copy the rule from the archive. The correct command is here: https://agus.red/ConfusedTCP#mitigation Best, Juan Agustin Niccolini",
+   "cves": [
+    "CVE-2026-157840"
+   ]
+  },
+  {
+   "title": "OpenSSL: 4 Low severity fixes merged publicly",
+   "link": "https://seclists.org/oss-sec/2026/q4/1387",
+   "published": "2026-12-29T19:22:26Z",
+   "updated": null,
+   "summary": "Posted by Tomas Mraz on Dec 29 OpenSSL Security Advisory [29th December 2026] ============================================== The issues listed below have been fixed in the public openssl/openssl repository on GitHub. Releases containing these fixes are scheduled for 26th January 2027. Nonce Truncation in Provider CCM Ciphers After Post-Key Parameter Changes (CVE-2026-72896) =======================…",
+   "cves": [
+    "CVE-2026-72896"
+   ]
+  },
+  {
+   "title": "CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
+   "link": "https://seclists.org/oss-sec/2026/q4/1386",
+   "published": "2026-12-29T19:20:20Z",
+   "updated": null,
+   "summary": "Posted by Juan Agustin Niccolini on Dec 29 Hello everyone, I am writing to inform you about CVE-2026-157840, \"ConfusedTCP\", a flaw in the Linux IP/TCP stack that allows a remote unauthenticated attacker to trigger an out-of-bounds read of a value that the kernel uses as a pointer for an increment. Servers that support both IPv4 and IPv6 are vulnerable. The flaw is remotely reachable in three diffe…",
+   "cves": [
+    "CVE-2026-157840"
+   ]
+  },
+  {
+   "title": "DateTime versions before 1.69 for Perl (2 CVEs)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1385",
+   "published": "2026-12-29T18:19:53Z",
+   "updated": null,
+   "summary": "Posted by Robert Rothenberg on Dec 29 CVE-2026-161367 DateTime versions before 1.69 for Perl allow CPU exhaustion via a per-day loop when adding or subtracting seconds CVE-2026-161368 DateTime versions before 1.69 for Perl return wrong dates and read out of bounds via integer overflow for very large years ======================================================================== CVE-2026-161367 CPAN…",
+   "cves": [
+    "CVE-2026-161367",
+    "CVE-2026-161368"
+   ]
+  },
+  {
+   "title": "CVE-2026-161366: MIME::Lite versions from 3.039 before 3.040 for Perl send mail to an address hidden after an escaped quote in a display name when Mail::Address is not installed",
+   "link": "https://seclists.org/oss-sec/2026/q4/1384",
+   "published": "2026-12-29T18:18:04Z",
+   "updated": null,
+   "summary": "Posted by Robert Rothenberg on Dec 29 ======================================================================== CVE-2026-161366 CPAN Security Group ======================================================================== CVE ID: CVE-2026-161366 Distribution: MIME-Lite Versions: from 3.039 before 3.040 MetaCPAN: https://metacpan.org/dist/MIME-Lite VCS Repo: ...",
+   "cves": [
+    "CVE-2026-161366"
+   ]
+  },
+  {
+   "title": "rsyslog: 5 security advisories published 2026-12-29",
+   "link": "https://seclists.org/oss-sec/2026/q4/1383",
+   "published": "2026-12-29T18:16:05Z",
+   "updated": null,
+   "summary": "Posted by rgerhards on Dec 29 Hello, rsyslog has published the following security advisory(ies). Fix: https://github.com/rsyslog/rsyslog/commit/bb9ba91adcd25b9720acabc82c1b742dccebb89c GHSA-wff6-g33m-whhp: imdtls: closed sessions stay open, which can use a full CPU core and lock out new clients Advisory: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-wff6-g33m-whhp ### Summary When a …",
+   "cves": []
+  },
+  {
+   "title": "CVE-2026-144985: Tie::RangeHash versions through 1.05 for Perl return the value of an arbitrary range when a numeric range hash is given a NaN key",
+   "link": "https://seclists.org/oss-sec/2026/q4/1382",
+   "published": "2026-12-29T18:13:58Z",
+   "updated": null,
+   "summary": "Posted by Robert Rothenberg on Dec 29 ======================================================================== CVE-2026-144985 CPAN Security Group ======================================================================== CVE ID: CVE-2026-144985 Distribution: Tie-RangeHash Versions: through 1.05 MetaCPAN: https://metacpan.org/dist/Tie-RangeHash Tie::RangeHash versions through 1.05...",
+   "cves": [
+    "CVE-2026-144985"
+   ]
+  },
+  {
+   "title": "Multiple terminal emulators: Kitty Graphics protocol size/existence oracle",
+   "link": "https://seclists.org/oss-sec/2026/q4/1381",
+   "published": "2026-12-29T18:10:11Z",
+   "updated": null,
+   "summary": "Posted by Ryan Castellucci on Dec 29 Multiple terminal emulators implement the kitty graphics protocol. The file-based image display option has a design error that allows it to be used as a file existence/size oracle. I have built a service that demonstrates this via SSH. `ssh hoopsnake.rya.nc` A sample report for kitty 0.48.2: https://hoopsnake.rya.nc/r/Lqp9gNP9rRn5/#Knq5wpJKRC2hnjxxCf This also …",
+   "cves": []
+  },
   {
    "title": "Template-Toolkit versions before 3.107 for Perl (43 CVEs)",
    "link": "https://seclists.org/oss-sec/2026/q4/1380",
@@ -83,85 +160,6 @@
    "summary": "Posted by Solar Designer on Dec 28 Hi, Christopher L. Shannon sent us 17 disclosures in Apache ActiveMQ (and related subprojects) on December 26. I felt this was too many to accept as-is, so I asked for them to be combined into one posting. Unfortunately, Chris was unavailable to do so. I ended up taking care of it myself today, see below. Alexander Subject: CVE-2026-142467: Apache ActiveMQ KahaDB…",
    "cves": [
     "CVE-2026-142467"
-   ]
-  },
-  {
-   "title": "Fwd: [exim-announce] Exim Security Release - 4.100.4",
-   "link": "https://seclists.org/oss-sec/2026/q4/1373",
-   "published": "2026-12-28T16:47:44Z",
-   "updated": null,
-   "summary": "Posted by Sam James on Dec 28 -------------------- Start of forwarded message -------------------- Date: Mon, 28 Dec 2026 12:24:52 +0000 To: Exim Announcements <exim-announce () lists exim org> Subject: [exim-announce] Exim Security Release - 4.100.4 From: Bernard Quatermass via Exim-announce <exim-announce () lists exim org> Cc: Bernard Quatermass <bernardq () exim org> Dear Exim users, The Exim …",
-   "cves": []
-  },
-  {
-   "title": "CVE-2026-149701: Apache Karaf: A viewer-only console user installs and starts arbitrary bundles with feature repo-add feature refresh (feature refresh has no command ACL)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1372",
-   "published": "2026-12-28T15:33:29Z",
-   "updated": null,
-   "summary": "Posted by Jean-Baptiste Onofré on Dec 28 Severity: important Affected versions: - Apache Karaf 4.2.0 before 4.4.14 - Apache Karaf 4.5.0 before 4.5.1 Description: The default ACL for the feature console commands lets users with the viewer role run feature:repo-add, and doesn't restrict feature:refresh. A features repository can redefine a feature that is already installed, using the same name and v…",
-   "cves": [
-    "CVE-2026-149701"
-   ]
-  },
-  {
-   "title": "CVE-2026-146961: Apache Karaf: Viewer can write feature bundles into the Karaf installation",
-   "link": "https://seclists.org/oss-sec/2026/q4/1371",
-   "published": "2026-12-28T15:31:30Z",
-   "updated": null,
-   "summary": "Posted by Jean-Baptiste Onofré on Dec 28 Severity: important Affected versions: - Apache Karaf before 4.4.14 - Apache Karaf 4.5.0 before 4.5.1 Description: The feature:export-bundles command has no entry in the default feature command ACL. It copies the bundles of a feature into a directory chosen by the caller, with the file system permissions of the Karaf process. An authenticated user with only…",
-   "cves": [
-    "CVE-2026-146961"
-   ]
-  },
-  {
-   "title": "CVE-2026-146959: Apache Karaf: Viewer can persist shell aliases that run with other users' roles",
-   "link": "https://seclists.org/oss-sec/2026/q4/1370",
-   "published": "2026-12-28T15:29:32Z",
-   "updated": null,
-   "summary": "Posted by Jean-Baptiste Onofré on Dec 28 Severity: important Affected versions: - Apache Karaf before 4.4.14 - Apache Karaf 4.5.0 before 4.5.1 Description: The shell:alias command has no entry in the default shell command ACL. Its --persist option appends the given text, unchecked, to etc/shell.init.script. Every new console session (SSH, client or local console) runs that script with the roles of…",
-   "cves": [
-    "CVE-2026-146959"
-   ]
-  },
-  {
-   "title": "CVE-2026-139910: Apache Karaf: console file-access built-ins are not restricted by RBAC",
-   "link": "https://seclists.org/oss-sec/2026/q4/1369",
-   "published": "2026-12-28T15:27:37Z",
-   "updated": null,
-   "summary": "Posted by Jean-Baptiste Onofré on Dec 28 Severity: important Affected versions: - Apache Karaf 4.5.0 - Apache Karaf through 4.4.13 Description: Apache Karaf registers a number of Gogo shell \"POSIX\" and built-in commands (cat, grep, sort, head, tail, wc, less, ls, tac, source and history) in the shell command scope. These commands have no entry in the shipped command ACL (etc/org.apache.karaf.comma…",
-   "cves": [
-    "CVE-2026-139910"
-   ]
-  },
-  {
-   "title": "CVE-2026-135274: Apache Karaf: viewer-role console user bypasses shell ACL via Gogo reflection redirection (RCE arbitrary file write)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1368",
-   "published": "2026-12-28T15:25:40Z",
-   "updated": null,
-   "summary": "Posted by Jean-Baptiste Onofré on Dec 28 Severity: moderate Affected versions: - Apache Karaf through 4.4.13 - Apache Karaf 4.5.0 Description: An authorization bypass in the Apache Karaf shell allows an authenticated console user holding only the viewer (and ssh) role to execute arbitrary operating system commands as the Karaf process user, write arbitrary files, and escalate privileges to \"admin\"…",
-   "cves": [
-    "CVE-2026-135274"
-   ]
-  },
-  {
-   "title": "CVE-2026-137904: Apache HttpComponents Core: HTTP/2 rapid-reset protection bypassed via server-triggered stream resets",
-   "link": "https://seclists.org/oss-sec/2026/q4/1367",
-   "published": "2026-12-28T15:23:35Z",
-   "updated": null,
-   "summary": "Posted by Arturo Bernal on Dec 28 Severity: moderate Affected versions: - Apache HttpComponents Core 5.5 Description: HttpCore 5.5 added a per-connection limit on rapid HTTP/2 stream resets (commit 930711091) to defend against the rapid-reset class of denial-of-service attack (CVE-2023-44487). The limit was only consulted when the peer sent RST_STREAM. A remote, unauthenticated client could get th…",
-   "cves": [
-    "CVE-2023-44487",
-    "CVE-2026-137904"
-   ]
-  },
-  {
-   "title": "CVE-2026-135461: Apache HttpClient: SpkiPinningClientTlsStrategy pinning bypass via trailing-dot hostname",
-   "link": "https://seclists.org/oss-sec/2026/q4/1366",
-   "published": "2026-12-28T15:21:38Z",
-   "updated": null,
-   "summary": "Posted by Arturo Bernal on Dec 28 Severity: moderate Affected versions: - Apache HttpClient 5.6 through 5.6.5 - Apache HttpClient 5.7-alpha1, 5.7-beta1 Description: SpkiPinningClientTlsStrategy did not normalize a trailing dot in the hostname (the absolute, fully-qualified form, e.g. \"api.example.com.\") before matching it against configured SPKI pin patterns. The underlying TLS hostname verificati…",
-   "cves": [
-    "CVE-2026-135461"
    ]
   }
  ]

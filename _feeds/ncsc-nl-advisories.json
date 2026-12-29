@@ -9,12 +9,20 @@
  ],
  "covers": "NCSC-NL beveiligingsadviezen",
  "source": "https://advisories.ncsc.nl/rss/advisories",
- "fetched_at": "2026-12-29T13:51:21Z",
+ "fetched_at": "2026-12-29T21:30:32Z",
  "status": "ok",
  "items_total": 25,
  "items_14d": 25,
- "newest": "2026-12-29T07:51:15Z",
+ "newest": "2026-12-29T14:23:48Z",
  "items": [
+  {
+   "title": "NCSC-2026-0602 [1.00] [H/H] kwetsbaarheden verholpen in HaloPSA",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0602",
+   "published": "2026-12-29T14:23:48Z",
+   "updated": null,
+   "summary": "Halo Service Solutions heeft 2 kwetsbaarheden verholpen in HaloPSA, software die IT-dienstverleners gebruiken voor onder meer ticketafhandeling, facturatie en klantbeheer. Beide kwetsbaarheden kunnen zonder authenticatie op afstand via het netwerk worden misbruikt. Halo meldt dat alle door Halo gehoste omgevingen zijn bijgewerkt en dat daar geen aanwijzingen voor compromittering zijn gevonden. Bei…",
+   "cves": []
+  },
   {
    "title": "NCSC-2026-0601 [1.00] [M/H] Kwetsbaarheden verholpen in PaperCut MF/NG door PaperCut",
    "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0601",
@@ -223,17 +231,6 @@
    "updated": null,
    "summary": "Oracle heeft 19 kwetsbaarheden verholpen in Oracle Siebel CRM. Daarvan kunnen 12 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. De zwaarste kwetsbaarheden bevinden zich onder meer in Siebel CRM Deployment en Siebel CRM Development. Het gaat om Siebel CRM Deployment en Siebel CRM Development 17.0 tot en met 26.10. Van de 19 kwetsbaarheden hebben er 2 een CVSS-score…",
    "cves": []
-  },
-  {
-   "title": "NCSC-2026-0579 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle PeopleSoft Enterprise",
-   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0579",
-   "published": "2026-12-16T14:08:07Z",
-   "updated": null,
-   "summary": "Oracle heeft 13 kwetsbaarheden verholpen in Oracle PeopleSoft. Daarvan kunnen 4 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. Het gaat om PeopleSoft Enterprise PeopleTools 8.61 tot en met 8.63. De kwetsbaarheden hebben een CVSS-score van 2.3 tot en met 8.1. De hoogste score is toegekend aan CVE-2026-133949 en CVE-2026-114938. De Oracle-publicatie bevat geen speci…",
-   "cves": [
-    "CVE-2026-114938",
-    "CVE-2026-133949"
-   ]
   }
  ]
 }

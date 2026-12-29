@@ -8,12 +8,34 @@
  ],
  "covers": "NCSC-NL nieuws",
  "source": "https://feeds.ncsc.nl/nieuws.rss",
- "fetched_at": "2026-12-29T13:51:21Z",
+ "fetched_at": "2026-12-29T21:30:33Z",
  "status": "ok",
- "items_total": 449,
- "items_14d": 17,
- "newest": "2026-12-29T13:17:27Z",
+ "items_total": 451,
+ "items_14d": 19,
+ "newest": "2026-12-29T16:10:22Z",
  "items": [
+  {
+   "title": "Kwetsbaarheden in Papercut MF en NG: update zo snel mogelijk",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-papercut-mf-en-ng-update-zo-snel-mogelijk",
+   "published": "2026-12-29T16:10:22Z",
+   "updated": null,
+   "summary": "Er zijn meerdere kwetsbaarheden gevonden in PaperCut MF en PaperCut NG, waaronder CVE-2026-160619 en CVE-2026-160620 met een hoge risicoscore van 9,2. Volgens het Nationaal Cyber Security Centrum (NCSC) is de kans op misbruik medium en de mogelijke schade hoog. Het advies is om de beveiligingsupdates van PaperCut zo snel mogelijk te installeren.",
+   "cves": [
+    "CVE-2026-160619",
+    "CVE-2026-160620"
+   ]
+  },
+  {
+   "title": "Kwetsbaarheden in HaloPSA software voor IT-dienstverleners: update nu",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+   "published": "2026-12-29T15:36:22Z",
+   "updated": null,
+   "summary": "Er zijn twee kwetsbaarheden gevonden in HaloPSA, software die IT-dienstverleners gebruiken voor ticketafhandeling, facturatie en klantbeheer. De kwetsbaarheden hebben de kenmerken CVE-2026-160777 en CVE-2026-160778. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de eerste als een ernstige kwetsbaarheid met een risico score van 9.3, die actief wordt misbruikt. De tweede kwetsbaarheid heeft …",
+   "cves": [
+    "CVE-2026-160777",
+    "CVE-2026-160778"
+   ]
+  },
   {
    "title": "In het nieuws: verstoring digitale diensten Nederlandse banken",
    "link": "https://www.ncsc.nl/nieuws/in-het-nieuws-verstoring-digitale-diensten-nederlandse-banken",

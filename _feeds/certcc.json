@@ -8,10 +8,10 @@
  ],
  "covers": "CERT/CC vulnerability notes",
  "source": "https://www.kb.cert.org/vuls/atomfeed/",
- "fetched_at": "2026-12-29T13:51:23Z",
+ "fetched_at": "2026-12-29T21:30:35Z",
  "status": "ok",
  "items_total": 15,
- "items_14d": 4,
+ "items_14d": 1,
  "newest": "2026-12-16T17:32:48Z",
  "items": [
   {
@@ -20,30 +20,6 @@
    "published": "2026-12-16T17:32:48Z",
    "updated": "2026-12-16T17:32:48Z",
    "summary": "Overview A Rowhammer-based fault-injection vulnerability exists in the key generation process of CRYSTALS-Kyber (FIPS 203) and CRYSTALS-Dilithium (FIPS 204). An attacker running code (even unprivileged) on the target system can exploit this vulnerability during the secret vector sampling phase of key generation, which could allow them to recover the secret key. Exploitation could compromise the co…",
-   "cves": []
-  },
-  {
-   "title": "VU#171529: MediaTek WiFi AP driver heap buffer overflow in 802.11 fragment reassembly",
-   "link": "https://kb.cert.org/vuls/id/171529",
-   "published": "2026-12-15T15:26:08Z",
-   "updated": "2026-12-15T15:26:08Z",
-   "summary": "Overview Multiple generations of MediaTek's WiFi Access Point (AP) drivers contain a heap-based buffer overflow in the 802.11 fragment reassembly code. The flaw can be triggered pre‑authentication by an attacker within wireless range and may allow remote code execution with kernel privileges on affected devices. Description MediaTek WiFi AP drivers implement 802.11 fragment reassembly using a stat…",
-   "cves": []
-  },
-  {
-   "title": "VU#690630: Multiple vulnerabilities identified in SmartOS versions that impact ADTRAN and SmartRG routers",
-   "link": "https://kb.cert.org/vuls/id/690630",
-   "published": "2026-12-15T15:13:07Z",
-   "updated": "2026-12-16T15:47:44Z",
-   "summary": "Overview Multiple vulnerabilities have been identified in various versions of SmartOS that impact ADTRAN and SmartRG routers. An attacker with access to the SmartOS management interface can perform malicious activity to compromise the SmartOS based device. Successful exploitation can result in unauthenticated (or in some cases authenticated) code execution, arbitrary file read/write, memory exhaus…",
-   "cves": []
-  },
-  {
-   "title": "VU#368168: Multiple versions of SmartOS contain an OS command injection vulnerability",
-   "link": "https://kb.cert.org/vuls/id/368168",
-   "published": "2026-12-15T15:05:58Z",
-   "updated": "2026-12-15T15:05:58Z",
-   "summary": "Overview A command injection vulnerability exists in the web-based management interface ( /juci/diagnostics ) of SmartOS (from version 10.8.4.1 to 26.6.10.1). Multiple JSON-RPC methods used by the administrative panel accept user-supplied input that is insufficiently sanitized before being incorporated into operating system command execution. An authenticated attacker can exploit this flaw to exec…",
    "cves": []
   }
  ]

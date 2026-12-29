@@ -8,12 +8,24 @@
  ],
  "covers": null,
  "source": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
- "fetched_at": "2026-12-29T13:51:21Z",
+ "fetched_at": "2026-12-29T21:30:32Z",
  "status": "ok",
  "items_total": 30,
- "items_14d": 17,
- "newest": "2026-12-28T12:00:00Z",
+ "items_14d": 18,
+ "newest": "2026-12-29T12:00:00Z",
  "items": [
+  {
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-29T12:00:00Z",
+   "updated": null,
+   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability…",
+   "cves": [
+    "CVE-2020-15175",
+    "CVE-2026-149358",
+    "CVE-2026-52728"
+   ]
+  },
   {
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",

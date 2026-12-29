@@ -9,12 +9,52 @@
  ],
  "covers": null,
  "source": "https://www.security.nl/rss/headlines.xml",
- "fetched_at": "2026-12-29T13:51:29Z",
+ "fetched_at": "2026-12-29T21:30:43Z",
  "status": "ok",
  "items_total": 50,
  "items_14d": 50,
- "newest": "2026-12-29T13:04:54Z",
+ "newest": "2026-12-29T16:32:10Z",
  "items": [
+  {
+   "title": "Datalek Visma Cash raakt salarisgegevens van Nederlanders",
+   "link": "https://www.security.nl/posting/967881/Datalek+Visma+Cash+raakt+salarisgegevens+van+Nederlanders?channel=rss",
+   "published": "2026-12-29T16:32:10Z",
+   "updated": null,
+   "summary": "Door een datalek bij Visma Cash hebben aanvallers toegang gekregen tot de salarisgegevens van een onbekend aantal Nederlanders, ...",
+   "cves": []
+  },
+  {
+   "title": "Halo waarschuwt voor misbruik van lek in software voor it-dienstverleners",
+   "link": "https://www.security.nl/posting/967876/Halo+waarschuwt+voor+misbruik+van+lek+in+software+voor+it-dienstverleners?channel=rss",
+   "published": "2026-12-29T16:10:24Z",
+   "updated": null,
+   "summary": "Softwarebedrijf Halo waarschuwt dat aanvallers actief misbruik maken van een kritieke kwetsbaarheid in HaloPSA, software voor ...",
+   "cves": []
+  },
+  {
+   "title": "Google getroffen door hack: code Gemini AI-modellen gestolen",
+   "link": "https://www.security.nl/posting/967854/Google+getroffen+door+hack%3A+code+Gemini+AI-modellen+gestolen?channel=rss",
+   "published": "2026-12-29T14:39:57Z",
+   "updated": null,
+   "summary": "Aanvallers hebben een systeem van Google gehackt en zo de code van twee Gemini AI-modellen kunnen stelen. Dat heeft het ...",
+   "cves": []
+  },
+  {
+   "title": "NCSC: onduidelijk of incidenten bij banken met elkaar verband houden",
+   "link": "https://www.security.nl/posting/967844/NCSC%3A+onduidelijk+of+incidenten+bij+banken+met+elkaar+verband+houden?channel=rss",
+   "published": "2026-12-29T14:19:32Z",
+   "updated": null,
+   "summary": "Het is op dit moment niet duidelijk of de incidenten bij verschillende Nederlandse banken, waar klanten niet kunnen inloggen en ...",
+   "cves": []
+  },
+  {
+   "title": "Red Hat haalt Ansible Galaxy offline wegens security-incident",
+   "link": "https://www.security.nl/posting/967838/Red+Hat+haalt+Ansible+Galaxy+offline+wegens+security-incident?channel=rss",
+   "published": "2026-12-29T14:05:36Z",
+   "updated": null,
+   "summary": "Red Hat heeft Ansible Galaxy wegens een security-incident offline gehaald. Aanvallers wisten de productie-infrastructuur van ...",
+   "cves": []
+  },
   {
    "title": "'Beveiliging bruggen en verkeerslichten bij veel gemeenten onderbelicht risico'",
    "link": "https://www.security.nl/posting/967823/%27Beveiliging+bruggen+en+verkeerslichten+bij+veel+gemeenten+onderbelicht+risico%27?channel=rss",
@@ -80,8 +120,8 @@
    "cves": []
   },
   {
-   "title": "Klanten NIBC kunnen door storing niet bij bank inloggen - update",
-   "link": "https://www.security.nl/posting/967751/Klanten+NIBC+kunnen+door+storing+niet+bij+bank+inloggen+-+update?channel=rss",
+   "title": "Klanten NIBC kunnen door storing niet bij bank inloggen - update 2",
+   "link": "https://www.security.nl/posting/967751/Klanten+NIBC+kunnen+door+storing+niet+bij+bank+inloggen+-+update+2?channel=rss",
    "published": "2026-12-29T08:29:00Z",
    "updated": null,
    "summary": "Klanten van de bank NIBC kunnen door een storing op dit moment niet bij de bank inloggen of een spaarrekening openen. \"Op dit ...",
@@ -373,46 +413,6 @@
    "published": "2026-12-22T15:50:18Z",
    "updated": null,
    "summary": "OpenWrt-routers zijn via een kritieke kwetsbaarheid volledig door ongeauthenticeerde aanvallers over te nemen. Er is een ...",
-   "cves": []
-  },
-  {
-   "title": "ABN Amro moet fraudeslachtoffers 228.000 euro betalen: 'Zorgplicht geschonden'",
-   "link": "https://www.security.nl/posting/967087/ABN+Amro+moet+fraudeslachtoffers+228_000+euro+betalen%3A+%27Zorgplicht+geschonden%27?channel=rss",
-   "published": "2026-12-22T15:29:32Z",
-   "updated": null,
-   "summary": "ABN Amro moet klanten die het slachtoffer van bankhelpdeskfraude zijn geworden in totaal 228.000 euro betalen, zo heeft de ...",
-   "cves": []
-  },
-  {
-   "title": "Autoriteit Persoonsgegevens staakt onderzoek naar gemeente Dordrecht",
-   "link": "https://www.security.nl/posting/967080/Autoriteit+Persoonsgegevens+staakt+onderzoek+naar+gemeente+Dordrecht?channel=rss",
-   "published": "2026-12-22T14:24:25Z",
-   "updated": null,
-   "summary": "De Autoriteit Persoonsgegevens (AP) is het onderzoek dat het naar de gemeente Dordrecht deed gestaakt. Volgens de ...",
-   "cves": []
-  },
-  {
-   "title": "Dieet-app Yazio lekt persoonlijke gegevens van gebruikers",
-   "link": "https://www.security.nl/posting/967067/Dieet-app+Yazio+lekt+persoonlijke+gegevens+van+gebruikers?channel=rss",
-   "published": "2026-12-22T13:21:13Z",
-   "updated": null,
-   "summary": "Dieet-app en calorieteller Yazio heeft de persoonlijke gegevens van gebruikers gelekt. Een aanvaller wist toegang tot interne ...",
-   "cves": []
-  },
-  {
-   "title": "Ivanti haalt ITSM-cloudomgeving wegens security-incident offline",
-   "link": "https://www.security.nl/posting/967023/Ivanti+haalt+ITSM-cloudomgeving+wegens+security-incident+offline?channel=rss",
-   "published": "2026-12-22T12:23:18Z",
-   "updated": null,
-   "summary": "Cybersecuritybedrijf Ivanti heeft wegens een security-incident de Ivanti IT Service Management (ITSM) cloudomgeving van alle ...",
-   "cves": []
-  },
-  {
-   "title": "Arbeidsinspectie beëindigt toezicht op C2000-systeem politie",
-   "link": "https://www.security.nl/posting/967021/Arbeidsinspectie+be%C3%ABindigt+toezicht+op+C2000-systeem+politie?channel=rss",
-   "published": "2026-12-22T11:20:29Z",
-   "updated": null,
-   "summary": "De Arbeidsinspectie heeft het toezicht op het C2000-systeem van de politie beëindigd. C2000 is het systeem waar de ...",
    "cves": []
   }
  ]

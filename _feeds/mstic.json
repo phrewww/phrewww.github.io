@@ -9,10 +9,10 @@
  ],
  "covers": null,
  "source": "https://www.microsoft.com/en-us/security/blog/feed/",
- "fetched_at": "2026-12-29T13:51:27Z",
+ "fetched_at": "2026-12-29T21:30:41Z",
  "status": "ok",
  "items_total": 10,
- "items_14d": 9,
+ "items_14d": 8,
  "newest": "2026-12-23T22:22:29Z",
  "items": [
   {
@@ -79,14 +79,6 @@
    "published": "2026-12-17T21:07:16Z",
    "updated": null,
    "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .",
-   "cves": []
-  },
-  {
-   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-   "published": "2026-12-15T19:15:00Z",
-   "updated": null,
-   "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 appeared first on Microsoft Security Blog .",
    "cves": []
   }
  ]
