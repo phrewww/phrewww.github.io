@@ -8,10 +8,10 @@
  ],
  "covers": "OpenAI security news",
  "source": "https://openai.com/news/rss.xml",
- "fetched_at": "2026-12-29T21:30:47Z",
+ "fetched_at": "2026-12-30T02:58:43Z",
  "status": "ok",
  "items_total": 1492,
- "items_14d": 21,
+ "items_14d": 19,
  "newest": "2026-12-23T00:00:00Z",
  "items": [
   {
@@ -164,22 +164,6 @@
    "published": "2026-12-17T00:00:00Z",
    "updated": null,
    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-   "cves": []
-  },
-  {
-   "title": "How Deutsche Telekom turns conversation into connection",
-   "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "published": "2026-12-16T00:00:00Z",
-   "updated": null,
-   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-   "cves": []
-  },
-  {
-   "title": "How Brex is testing Daybreak to speed up security reviews",
-   "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-   "published": "2026-12-16T00:00:00Z",
-   "updated": null,
-   "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
    "cves": []
   }
  ]

@@ -9,12 +9,71 @@
  ],
  "covers": "oss-security mailing list",
  "source": "https://seclists.org/rss/oss-sec.rss",
- "fetched_at": "2026-12-29T21:30:38Z",
+ "fetched_at": "2026-12-30T02:58:33Z",
  "status": "ok",
  "items_total": 15,
  "items_14d": 15,
- "newest": "2026-12-29T19:37:49Z",
+ "newest": "2026-12-30T01:53:49Z",
  "items": [
+  {
+   "title": "Mojolicious for Perl (69 CVEs)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1394",
+   "published": "2026-12-30T01:53:49Z",
+   "updated": null,
+   "summary": "Posted by Robert Rothenberg on Dec 29 Mojolicious is a real-time web framework. CVE-2026-16483 Mojo::UserAgent versions before 9.55 for Perl do not apply max_response_size to decompressed content, allowing memory exhaustion via compressed responses CVE-2026-110272 Mojo::Message::Request versions before 9.51 for Perl remove a SCRIPT_NAME prefix from PATH_INFO under CGI and PSGI even if the server h…",
+   "cves": [
+    "CVE-2026-110272",
+    "CVE-2026-16483"
+   ]
+  },
+  {
+   "title": "OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs",
+   "link": "https://seclists.org/oss-sec/2026/q4/1393",
+   "published": "2026-12-30T00:40:22Z",
+   "updated": null,
+   "summary": "Posted by Rich Felker on Dec 29 OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs Overview: The netlink backend using to implement if_nameindex and getifaddrs in musl libc does not validate netlink data structures, assuming they originate from a trusted source (the kernel). However, Linux allows a process with CAP_NET_ADMIN capa…",
+   "cves": []
+  },
+  {
+   "title": "Re: [musl] CVE-2026-107891: musl libc: multiple integer overflow in regcomp, possibly leading to incorrect allocation sizes and out-of-bounds heap writes",
+   "link": "https://seclists.org/oss-sec/2026/q4/1392",
+   "published": "2026-12-30T00:38:27Z",
+   "updated": null,
+   "summary": "Posted by Rich Felker on Dec 29 The original fix for CVE-2026-107891 was incomplete and left some avenues for integer overflow unfixed. The attached patch should be applied on top of the original patch to close them off. From: Szabolcs Nagy <nsz () port70 net> Date: Sat, 5 Dec 2026 02:04:28 +0000 Subject: [PATCH] regex: fix missed int overflow check in regcomp the transition counter grows as n*n*k…",
+   "cves": [
+    "CVE-2026-107891"
+   ]
+  },
+  {
+   "title": "CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag",
+   "link": "https://seclists.org/oss-sec/2026/q4/1391",
+   "published": "2026-12-30T00:36:04Z",
+   "updated": null,
+   "summary": "Posted by Timothy Legge on Dec 29 ======================================================================== CVE-2026-114632 CPAN Security Group ======================================================================== CVE ID: CVE-2026-114632 Distribution: Audio-Scan Versions: before 1.15 MetaCPAN: https://metacpan.org/dist/Audio-Scan VCS Repo: https://github.com/LMS-Community/Audio-Scan Audio::Scan.…",
+   "cves": [
+    "CVE-2026-114632"
+   ]
+  },
+  {
+   "title": "IO-Socket-SSL versions before 2.100 for Perl (3 CVEs)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1390",
+   "published": "2026-12-29T22:09:16Z",
+   "updated": null,
+   "summary": "Posted by Robert Rothenberg on Dec 29 CVE-2026-161326 IO::Socket::SSL versions from 2.091 before 2.100 for Perl leak memory when a TLS handshake error occurs in start_SSL CVE-2026-161327 IO::Socket::SSL versions before 2.100 for Perl allow a TLS server to trigger OCSP requests to arbitrary URLs via certificates outside the verified chain when SSL_OCSP_FULL_CHAIN is set CVE-2026-161328 IO::Socket::…",
+   "cves": [
+    "CVE-2026-161326",
+    "CVE-2026-161327",
+    "CVE-2026-161328"
+   ]
+  },
+  {
+   "title": "Re: The GNU C Library security advisories update for 2026-12-08",
+   "link": "https://seclists.org/oss-sec/2026/q4/1389",
+   "published": "2026-12-29T21:54:49Z",
+   "updated": null,
+   "summary": "Posted by Sam James on Dec 29 Siddhesh Poyarekar <siddhesh.poyarekar () gmail com> writes: The writeup for this one is now available: https://wakefield.co/research/glibc-local-privilege-escalation sam",
+   "cves": []
+  },
   {
    "title": "Re: CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
    "link": "https://seclists.org/oss-sec/2026/q4/1388",
@@ -101,65 +160,6 @@
    "cves": [
     "CVE-2026-155543",
     "CVE-2026-155544"
-   ]
-  },
-  {
-   "title": "CVE-2026-160917: Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP-signed element nested in a forged Assertion when part of the Response is encrypted",
-   "link": "https://seclists.org/oss-sec/2026/q4/1379",
-   "published": "2026-12-29T01:44:49Z",
-   "updated": null,
-   "summary": "Posted by Timothy Legge on Dec 28 ======================================================================== CVE-2026-160917 CPAN Security Group ======================================================================== CVE ID: CVE-2026-160917 Distribution: Net-SAML2 Versions: from 0.86 before 0.91 MetaCPAN: https://metacpan.org/dist/Net-SAML2 VCS Repo: https://github.com/perl-net-saml2/perl-Net-SAML2…",
-   "cves": [
-    "CVE-2026-160917"
-   ]
-  },
-  {
-   "title": "Mojolicious for Perl (12 CVEs)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1378",
-   "published": "2026-12-29T01:42:46Z",
-   "updated": null,
-   "summary": "Posted by Robert Rothenberg on Dec 28 Mojolicious is a real-time web framework. CVE-2026-110271 Mojo::Server::Daemon versions before 9.51 for Perl do not emit the finish event of WebSockets when data is sent together with the handshake CVE-2026-110274 Mojolicious::Static versions before 9.51 for Perl send more data than the declared Content-Length for range requests that end at the first byte CVE-…",
-   "cves": [
-    "CVE-2026-110271",
-    "CVE-2026-110274"
-   ]
-  },
-  {
-   "title": "Fwd: [rsync-announce] rsync 3.5.3 and 3.2.9 released",
-   "link": "https://seclists.org/oss-sec/2026/q4/1377",
-   "published": "2026-12-28T20:47:25Z",
-   "updated": null,
-   "summary": "Posted by Sam James on Dec 28 -------------------- Start of forwarded message -------------------- Date: Mon, 28 Dec 2026 19:30:05 +0000 To: \"rsync-announce () lists samba org\" <rsync-announce () lists samba org> Subject: [rsync-announce] rsync 3.5.3 and 3.2.9 released From: Zen Dodd via rsync-announce <rsync-announce () lists samba org> Cc: Zen Dodd <mail () steadytao com> Hello all, Rsync 3.5.3 …",
-   "cves": []
-  },
-  {
-   "title": "Xen Security Advisory 553 v1 (CVE-2026-161219) - x86: PV emulation may invoke NULL put-FPU hook",
-   "link": "https://seclists.org/oss-sec/2026/q4/1376",
-   "published": "2026-12-28T19:52:56Z",
-   "updated": null,
-   "summary": "Posted by Xen . org security team on Dec 28 Xen Security Advisory CVE-2026-161219 / XSA-553 x86: PV emulation may invoke NULL put-FPU hook ISSUE DESCRIPTION ================= PV guests are typically permitted to write to their page tables, with those writes being emulated by the hypervisor. Use of Floating Point Unit (FPU, aka x87) instructions to write to page tables is supposed to be rejected. T…",
-   "cves": [
-    "CVE-2026-161219"
-   ]
-  },
-  {
-   "title": "Apache Answer: 16 CVEs",
-   "link": "https://seclists.org/oss-sec/2026/q4/1375",
-   "published": "2026-12-28T19:50:59Z",
-   "updated": null,
-   "summary": "Posted by Solar Designer on Dec 28 Hi, Enxin Xie sent us 16 messages disclosing CVEs in Apache Answer early on December 28. I felt this was too many to accept as-is, so I asked for them to be combined into one posting. I just ended up taking care of it myself, see below. Alexander Subject: CVE-2026-107919: Apache Answer: Improper Authorization in Collection Bookmarks Enables Hidden Question Metada…",
-   "cves": [
-    "CVE-2026-107919"
-   ]
-  },
-  {
-   "title": "Apache ActiveMQ: 17 CVEs",
-   "link": "https://seclists.org/oss-sec/2026/q4/1374",
-   "published": "2026-12-28T19:38:29Z",
-   "updated": null,
-   "summary": "Posted by Solar Designer on Dec 28 Hi, Christopher L. Shannon sent us 17 disclosures in Apache ActiveMQ (and related subprojects) on December 26. I felt this was too many to accept as-is, so I asked for them to be combined into one posting. Unfortunately, Chris was unavailable to do so. I ended up taking care of it myself today, see below. Alexander Subject: CVE-2026-142467: Apache ActiveMQ KahaDB…",
-   "cves": [
-    "CVE-2026-142467"
    ]
   }
  ]

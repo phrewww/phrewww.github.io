@@ -8,12 +8,132 @@
  ],
  "covers": "arXiv cs.CR new submissions",
  "source": "https://export.arxiv.org/api/query?search_query=cat:cs.CR&sortBy=submittedDate&sortOrder=descending&max_results=200",
- "fetched_at": "2026-12-29T21:30:46Z",
+ "fetched_at": "2026-12-30T02:58:42Z",
  "status": "ok",
  "items_total": 200,
  "items_14d": 150,
- "newest": "2026-12-28T18:54:32Z",
+ "newest": "2026-12-29T04:28:15Z",
  "items": [
+  {
+   "title": "Is Preventing Model Distillation Possible? A Theoretical Perspective",
+   "link": "https://arxiv.org/abs/2612.45912v1",
+   "published": "2026-12-29T04:28:15Z",
+   "updated": null,
+   "summary": "Proprietary AI models are publicly accessible via an API. Third parties can use this limited black-box access to help develop their own AI models by extracting training data. This practice is known as distillation (aka model extraction) and measures to prevent it are known as anti-distillation. Building on prior theoretical formalisms of passive observational model extraction defenses, we study ac…",
+   "cves": []
+  },
+  {
+   "title": "Domain-Specific Attacks are Necessary for Measuring Agent Robustness",
+   "link": "https://arxiv.org/abs/2612.45896v1",
+   "published": "2026-12-29T04:14:30Z",
+   "updated": null,
+   "summary": "Agent capabilities are benchmarked across diverse tasks and harnesses for a holistic evaluation, yet agent robustness is still largely evaluated using general-purpose harmful-query benchmarks. Further, adversarial attacks are developed and optimized against these general-purpose benchmarks, leading to a scenario in which both attacks and evaluations can miss the threat surfaces exposed by domain-s…",
+   "cves": []
+  },
+  {
+   "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
+   "link": "https://arxiv.org/abs/2612.45723v1",
+   "published": "2026-12-29T00:58:00Z",
+   "updated": null,
+   "summary": "Unlike single-agent systems, multi-agent systems (MAS) built on large language models coordinate tasks across agents with different roles and permissions. This collaboration allows attacks to reach agents with broader permissions through messages or shared state, and individually permitted actions to combine into harm. Existing evaluations leave gaps in connecting attack propagation to verified co…",
+   "cves": []
+  },
+  {
+   "title": "Machine-Checked Lower Bounds for Private and Byzantine-Robust Aggregation",
+   "link": "https://arxiv.org/abs/2612.45690v1",
+   "published": "2026-12-28T23:58:57Z",
+   "updated": null,
+   "summary": "Robust aggregation rules for federated learning come with upper bounds on their error. Lower bounds, which hold for every rule, show when no better rule exists and what privacy and Byzantine robustness cost together. We give machine-checked lower bounds for Byzantine-robust and differentially private aggregation, in Lean 4 on top of Mathlib, with no unproved steps and only the three standard axiom…",
+   "cves": []
+  },
+  {
+   "title": "Well-Formed Enough to Reach, Malformed Enough to Break: Implementation-Aware, Black-Box Fuzzing of 5G Core NGAP Implementations",
+   "link": "https://arxiv.org/abs/2612.45682v1",
+   "published": "2026-12-28T23:53:18Z",
+   "updated": null,
+   "summary": "The Next Generation Application Protocol (NGAP) carries control-plane messages between base stations and the 5G Core's Access and Mobility Management Function (AMF). A compromised base station can send crafted messages that trigger AMF bugs, potentially disrupting service for all AMF users. Since production AMFs are closed-source and open-source implementations are too heterogeneous for uniform in…",
+   "cves": []
+  },
+  {
+   "title": "Provable Purchase: Verified Authorization and Evidence for Card Disputes",
+   "link": "https://arxiv.org/abs/2612.45670v1",
+   "published": "2026-12-28T23:35:42Z",
+   "updated": null,
+   "summary": "By the time a chargeback reaches an acquirer, the purchase may be weeks old, and the merchant has a short window to explain what happened using records scattered across checkout, payment processing, fulfillment and customer service systems. Existing authentication, network protections and transaction records remain valuable; the remaining question is how those records connect to a verified princip…",
+   "cves": []
+  },
+  {
+   "title": "List decoding binary LDPC codes up to capacity in subexponential time",
+   "link": "https://arxiv.org/abs/2612.45669v1",
+   "published": "2026-12-28T23:32:10Z",
+   "updated": null,
+   "summary": "We show that Gallager's LDPC codes can be list decoded up to capacity in $2^{O(n/\\sqrt{\\log n})}$ time. In fact, any binary code whose parity checks have at most $(\\log n)^{O(1)}$ ones can be list decoded in $(L+1)\\cdot 2^{O(n(\\log\\log n)^2/\\sqrt{\\log n})}$ time, where $L$ is the list size. To the best of our knowledge, this is the first algorithm to list decode any binary code up to capacity in $…",
+   "cves": []
+  },
+  {
+   "title": "Rounding Suffices: Gaussian Noise Discretization and Sampling for Private Federated Learning",
+   "link": "https://arxiv.org/abs/2612.45655v1",
+   "published": "2026-12-28T23:16:22Z",
+   "updated": null,
+   "summary": "In private federated learning, noisy batch gradients are typically formed by summing individual device updates via secure aggregation, with each party adding an independent share of the noise. Because secure aggregation operates over a finite group, the per-party noise must be discrete. It must also support tight privacy accounting in high dimensions and independent local generation so that the su…",
+   "cves": []
+  },
+  {
+   "title": "More Data Will Not Tell Them Apart: Packet Ambiguity Limits IoT Device Identification",
+   "link": "https://arxiv.org/abs/2612.45653v1",
+   "published": "2026-12-28T23:15:32Z",
+   "updated": null,
+   "summary": "Inherent heterogeneity in hardware, software, and application requirements creates substantial data imbalance across IoT devices, posing a persistent challenge for packet-based device identification. While a common remedy is to add or balance training data, we show that packet ambiguity often matters more. A packet is ambiguous when several devices send identical feature values. In seven captures …",
+   "cves": []
+  },
+  {
+   "title": "ENS-LLM-IDS: Ensembles of Large Language Models for Network Intrusion Detection",
+   "link": "https://arxiv.org/abs/2612.45647v1",
+   "published": "2026-12-28T23:05:24Z",
+   "updated": null,
+   "summary": "Network attacks continue to grow in number and complexity, which calls for accurate and adaptable intrusion detection. Large language models (LLMs) can classify network flows from a short prompt and need little or no training data. However, the performance of a single LLM varies strongly with the model, the prompting mode and the chosen examples. In this work, we study whether ensemble learning ca…",
+   "cves": []
+  },
+  {
+   "title": "GhostRepo: Benchmarking Repository Reconstruction from Coding-Agent Sessions",
+   "link": "https://arxiv.org/abs/2612.45632v1",
+   "published": "2026-12-28T22:35:11Z",
+   "updated": null,
+   "summary": "Cloud coding agents send directory listings, searches, and code from a private repository to an inference provider that can retain and link sessions. A repository's skeleton, its file paths and definition names, shows what a team is building. GhostRepo is a benchmark that tests how much of this skeleton a provider can reconstruct. A single session exposes files and definitions it never mentions. L…",
+   "cves": []
+  },
+  {
+   "title": "ciDoS: Denial of Continuous Integration Service",
+   "link": "https://arxiv.org/abs/2612.45629v1",
+   "published": "2026-12-28T22:33:13Z",
+   "updated": null,
+   "summary": "This paper presents the first security analysis of continuous integration (CI) platforms under denial-of-service vectors (ciDoS). The key observation is that as part of the open and collaborative software development-and-operations ecosystem (DevOps), CI platforms allow speculative code execution on shared host, with code submitted from untrusted non-collaborators, which opens the door to DoS atta…",
+   "cves": []
+  },
+  {
+   "title": "Dynamic Identifier Reconfiguration for Automotive CAN Cybersecurity: A Reproducible Evaluation of Synchronization Reliability",
+   "link": "https://arxiv.org/abs/2612.45559v1",
+   "published": "2026-12-28T21:01:59Z",
+   "updated": null,
+   "summary": "Dynamic message-identifier reconfiguration is a potential moving-target defense for automotive Controller Area Networks (CAN), but inconsistent activation across electronic control units (ECUs) can undermine availability and the intended security benefit. This paper evaluates three coordination strategies abstracted from a public patent on remote-transmission-request-assisted CAN database switchin…",
+   "cves": []
+  },
+  {
+   "title": "Device-independent quantum key distribution secure against memory effects",
+   "link": "https://arxiv.org/abs/2612.45487v1",
+   "published": "2026-12-28T19:47:33Z",
+   "updated": null,
+   "summary": "Device memory poses significant challenges to the security of device-independent quantum key distribution (DI-QKD) protocols. Existing techniques, such as the entropy accumulation theorem (EAT), only work if the public announcements in a given round reveal little or nothing about prior rounds. When this condition fails, protocols which are secure against collective attacks can become insecure. To …",
+   "cves": []
+  },
+  {
+   "title": "Why Memorize When You Can Mutate? A Stateless Defense Against Query-Based Black-Box Adversarial Attacks via Learned Model Diversity",
+   "link": "https://arxiv.org/abs/2612.45480v1",
+   "published": "2026-12-28T19:31:24Z",
+   "updated": null,
+   "summary": "Stateful defenses detect query-based black-box attacks by looking for patterns in past requests. Yet an adversarial example transferred from another model can fool a classifier on the first request. We present DISSENT, a stateless defense that uses model mutation to limit adversarial transferability. Simply switching models offers little protection if the same perturbations fool them all. We there…",
+   "cves": []
+  },
   {
    "title": "Securing TEE-I/O Device Firmware through Lifecycle Conformance Checking",
    "link": "https://arxiv.org/abs/2612.45368v1",
@@ -1092,126 +1212,6 @@
    "published": "2026-12-24T06:29:17Z",
    "updated": null,
    "summary": "We introduce Sugar QUASI, a hash-based (t+g)-of-n multisignature scheme in which each party authenticates a short independently salted digest of the message. Although an individual share may verify against several messages, the probability that a valid multisignature misrepresents g or more honest voters is negligible. Consequently, in the presence of at most t corrupt voters, any t+g contribution…",
-   "cves": []
-  },
-  {
-   "title": "Demystifying Blockchain Application Attacks",
-   "link": "https://arxiv.org/abs/2612.40408v2",
-   "published": "2026-12-24T06:24:40Z",
-   "updated": "2026-12-28T03:33:06Z",
-   "summary": "Blockchain application attacks exploit weaknesses in financial services and their interactions. However, existing studies analyze vulnerabilities, funding, and disclosure separately and rely on curated aggregators, so they cannot show how these aspects of an attack relate. Further, many of these incidents are reported in non-traditional sources such as X accounts. From 5 public databases and 30 X …",
-   "cves": []
-  },
-  {
-   "title": "TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report",
-   "link": "https://arxiv.org/abs/2612.40402v1",
-   "published": "2026-12-24T06:21:22Z",
-   "updated": null,
-   "summary": "Ransomware and credential-stealing malware leave their most useful evidence in RAM: injected code, the ciphers they load, live keys and session tokens. Existing tools each answer one part of the question, and large language models (LLMs) that could write the incident report are both prone to unsupported claims and exposed to prompt injection through the evidence itself. We present TriageGuard, a p…",
-   "cves": []
-  },
-  {
-   "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
-   "link": "https://arxiv.org/abs/2612.40396v1",
-   "published": "2026-12-24T06:12:51Z",
-   "updated": null,
-   "summary": "LLM agents act through tools, making them targets for indirect prompt injection: an attacker hides an instruction in content the agent reads, and the agent runs it. Measuring robustness faces a test-oracle problem: no automatic criterion says what the agent should do with an injected tool response, and the usual alternatives (ASR, an LLM judge, human labels) each add a per-case dependency. We relo…",
-   "cves": []
-  },
-  {
-   "title": "Graphs Gossip: Structural Privacy Leakage in Federated Graph Neural Networks",
-   "link": "https://arxiv.org/abs/2612.40349v1",
-   "published": "2026-12-24T05:26:25Z",
-   "updated": null,
-   "summary": "Federated Graph Neural Networks (FedGNNs) have emerged as a promising paradigm for enabling collaborative graph learning across decentralised data sources without directly exposing raw data. While significant efforts have been devoted to improving their utility and incorporating standard privacy-preserving techniques, we argue that a deeper, structural sensitive privacy is emerging induced by the …",
-   "cves": []
-  },
-  {
-   "title": "A Computer-Assisted Lower Bound on the Distance from Inversion to APN Permutations over $\\F_{256}$",
-   "link": "https://arxiv.org/abs/2612.40314v1",
-   "published": "2026-12-24T05:00:10Z",
-   "updated": null,
-   "summary": "Let $I(0)=0$ and $I(x)=x^{-1}$ for nonzero $x\\in\\F_{256}$. We prove, with computer assistance, that every almost perfect nonlinear (APN) permutation $F$ of $\\F_{256}$ satisfies $d(F,I)\\ge51$, where $d$ counts changed lookup-table entries. An elementary argument forces at least 44 changes in a distinguished 128-element set after normalization. A hypothetical APN permutation at distance at most 50 c…",
-   "cves": []
-  },
-  {
-   "title": "Continuous Compliance and Automated Assurance for Agentic AI Systems",
-   "link": "https://arxiv.org/abs/2612.40308v1",
-   "published": "2026-12-24T04:46:10Z",
-   "updated": null,
-   "summary": "Agentic AI systems, which use language models to plan, invoke tools, and perform actions with delegated authority, evolve faster than conventional audit and certification cycles. Changes to models, prompts, tools, and retrieval corpora can invalidate previous compliance evidence, leaving periods in which compliance is asserted without adequate support. This paper examines the limitations of point-…",
-   "cves": []
-  },
-  {
-   "title": "Certified Robustness for Deep Reinforcement Learning: A Survey",
-   "link": "https://arxiv.org/abs/2612.40271v1",
-   "published": "2026-12-24T03:59:43Z",
-   "updated": null,
-   "summary": "Deep Reinforcement Learning (DRL) plays a crucial role in Artificial Intelligence (AI) and has made remarkable advances in solving sequential decision-making problems. Robustness is essential for DRL agents in defending against environmental or adversarial noise that causes misleading signals. Certified robustness represents a more powerful method, as it offers a theoretical guarantee that ensures…",
-   "cves": []
-  },
-  {
-   "title": "Don't Trust, Certify: Neuro-Symbolic Triage of Quantum-Vulnerable Cryptography",
-   "link": "https://arxiv.org/abs/2612.40263v1",
-   "published": "2026-12-24T03:52:53Z",
-   "updated": null,
-   "summary": "Fault-tolerant quantum computers running Shor's algorithm threaten widely deployed RSA and elliptic-curve cryptography. Migrating affected software to post-quantum cryptography requires identifying which source occurrences need modification and which can be dismissed. We propose SOVA-Q, a neuro-symbolic triage method that separates semantic review from dismissal authority: heuristics and large lan…",
-   "cves": []
-  },
-  {
-   "title": "Let Agents Fix It: Autonomous Safety Repair for Fine-Tuned LLMs",
-   "link": "https://arxiv.org/abs/2612.40244v1",
-   "published": "2026-12-24T03:32:24Z",
-   "updated": null,
-   "summary": "Fine-tuning large language models (LLMs) on entirely benign data can inadvertently compromise their safety alignment. Existing post-hoc repair methods typically rely on human-designed diagnostic and weight-editing strategies. We investigate whether an LLM agent can autonomously repair safety regressions while preserving the task gains from the same fine-tuning run. To this end, we propose Hypothes…",
-   "cves": []
-  },
-  {
-   "title": "LLM-Assisted Resource-Aware Online AutoML for IoT Intrusion Detection",
-   "link": "https://arxiv.org/abs/2612.40143v1",
-   "published": "2026-12-24T01:17:19Z",
-   "updated": null,
-   "summary": "IoT intrusion detection systems (IDS) must detect evolving attacks in real time while operating under strict latency and memory constraints at edge nodes and gateways. Online learning supports incremental model updating for streaming traffic, but designing an effective resource-aware online intrusion detection workflow still requires substantial expert effort, including feature selection, model se…",
-   "cves": []
-  },
-  {
-   "title": "Operationalising Cyber Threat Intelligence in Organisations: A Stakeholder-Activity Process Model",
-   "link": "https://arxiv.org/abs/2612.40085v1",
-   "published": "2026-12-23T23:51:02Z",
-   "updated": null,
-   "summary": "Organisations have invested heavily in cyber threat intelligence, yet the field describes what the practice comprises far more completely than it explains how those elements are made to work. This thesis asks how organisations operationalise cyber threat intelligence. Adopting an interpretive constructivist orientation and the four-phase intelligence cycle as kernel theory, the research follows a …",
-   "cves": []
-  },
-  {
-   "title": "Post-Quantum OpenID Connect: Measuring the Performance Overhead of ML-DSA Token Signatures and Hybrid TLS in Authorization Code Flows",
-   "link": "https://arxiv.org/abs/2612.40065v1",
-   "published": "2026-12-23T23:10:24Z",
-   "updated": null,
-   "summary": "The OpenID Foundation (OIDF) and its Connect Working Group began active work on post-quantum (PQ) migration in 2026, following the publication of ML-DSA for JOSE (RFC 9964) and hybrid ML-KEM key agreement for TLS 1.3 (RFC 10024). Most of the debate concerns interoperability and crypto agility; quantitative data on the cost of migration remains scarce. We measure that cost at three layers: JWS toke…",
-   "cves": []
-  },
-  {
-   "title": "Robust Calibration of Interactive Verification Systems for LLM Agents",
-   "link": "https://arxiv.org/abs/2612.40035v1",
-   "published": "2026-12-23T22:13:04Z",
-   "updated": null,
-   "summary": "Large language model (LLM) agents often generate their responses based on external content, such as retrieved passages and tool outputs, which an attacker can poison. We study an interactive protocol in which an uncertified verifier, such as an LLM judge, interrogates the agent over several rounds to reach a conclusion about the validity of the response. We focus on the problem of calibrating the …",
-   "cves": []
-  },
-  {
-   "title": "Beyond Voting Blocs: Clone-Invariant Metric Entropy for DAO Decentralization",
-   "link": "https://arxiv.org/abs/2612.40031v1",
-   "published": "2026-12-23T22:03:59Z",
-   "updated": null,
-   "summary": "Measuring decentralization in Decentralized Autonomous Organizations (DAOs), the governance bodies of the decentralized Web (Web3), is fundamentally challenged by pseudonymity: concentrated voting power can be hidden across many coordinated addresses. Recent work introduced the Voting-Bloc Entropy (VBE) framework to address this exact problem, but we show that it suffers from multiple theoretical,…",
-   "cves": []
-  },
-  {
-   "title": "Multimodal Agentic AI for Unified Attack Identification in ISAC Systems",
-   "link": "https://arxiv.org/abs/2612.39982v1",
-   "published": "2026-12-23T21:14:50Z",
-   "updated": null,
-   "summary": "Integrated sensing and communication (ISAC) enables simultaneous data transmission and environmental sensing by exploiting shared wireless resources, including spectrum, waveforms, and hardware. However, this integration also creates a joint attack surface, where an adversary may eavesdrop on, spoof, or jam both the communication link and the sensing function. To achieve security, attack identific…",
    "cves": []
   }
  ]
