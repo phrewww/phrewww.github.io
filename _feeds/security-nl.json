@@ -9,12 +9,36 @@
  ],
  "covers": null,
  "source": "https://www.security.nl/rss/headlines.xml",
- "fetched_at": "2026-12-30T12:13:16Z",
+ "fetched_at": "2026-12-30T13:03:40Z",
  "status": "ok",
  "items_total": 50,
  "items_14d": 50,
- "newest": "2026-12-30T12:06:13Z",
+ "newest": "2026-12-30T12:44:49Z",
  "items": [
+  {
+   "title": "Efteling getroffen door datalek, persoonsgegevens bezoekers gestolen",
+   "link": "https://www.security.nl/posting/968010/Efteling+getroffen+door+datalek%2C+persoonsgegevens+bezoekers+gestolen?channel=rss",
+   "published": "2026-12-30T12:44:49Z",
+   "updated": null,
+   "summary": "De Efteling is getroffen door een datalek, waarbij persoonsgegevens van bezoekers zijn gestolen, zo heeft het pretpark vandaag ...",
+   "cves": []
+  },
+  {
+   "title": "Belgische gemeente waarschuwt inwoners via broodzak voor phishing",
+   "link": "https://www.security.nl/posting/968004/Belgische+gemeente+waarschuwt+inwoners+via+broodzak+voor+phishing?channel=rss",
+   "published": "2026-12-30T12:30:48Z",
+   "updated": null,
+   "summary": "De Belgische gemeente Schoten is een nieuwe campagne gestart om inwoners te waarschuwen voor phishing en online oplichting. ...",
+   "cves": []
+  },
+  {
+   "title": "ASUS wijzigt advies over niet gebruiken van laptops met kwetsbare driver",
+   "link": "https://www.security.nl/posting/968003/ASUS+wijzigt+advies+over+niet+gebruiken+van+laptops+met+kwetsbare+driver?channel=rss",
+   "published": "2026-12-30T12:17:53Z",
+   "updated": null,
+   "summary": "Computerfabrikant heeft een eerder gegeven advies over het niet gebruiken van laptops met een kwetsbare driver aangepast. Er ...",
+   "cves": []
+  },
   {
    "title": "Kamervragen over cyberincidenten bij Nederlandse banken",
    "link": "https://www.security.nl/posting/967995/Kamervragen+over+cyberincidenten+bij+Nederlandse+banken?channel=rss",
@@ -389,30 +413,6 @@
    "published": "2026-12-24T07:34:22Z",
    "updated": null,
    "summary": "De gemeente Oldenzaal heeft te maken gekregen met een datalek, waarbij namen, geslacht, geboortedata en burgerservicenummers ...",
-   "cves": []
-  },
-  {
-   "title": "Australische toezichthouder haalt systemen offline tijdens feestdagen",
-   "link": "https://www.security.nl/posting/967253/Australische+toezichthouder+haalt+systemen+offline+tijdens+feestdagen?channel=rss",
-   "published": "2026-12-23T14:30:25Z",
-   "updated": null,
-   "summary": "De Australische financiële toezichthouder ASIC heeft allerlei systemen offline gehaald om cyberaanvallen tijdens de feestdagen ...",
-   "cves": []
-  },
-  {
-   "title": "Signal slaat alarm over AI-assistenten: 'Vergelijkbaar met malware'",
-   "link": "https://www.security.nl/posting/967240/Signal+slaat+alarm+over+AI-assistenten%3A+%27Vergelijkbaar+met+malware%27?channel=rss",
-   "published": "2026-12-23T13:59:02Z",
-   "updated": null,
-   "summary": "Chatapp Signal, alsmede alle andere applicaties, kunnen de privacy van hun gebruikers straks niet meer beschermen als de ...",
-   "cves": []
-  },
-  {
-   "title": "AT&T schikt zaak over twee grote datalekken voor 59 miljoen dollar",
-   "link": "https://www.security.nl/posting/967219/AT%26T+schikt+zaak+over+twee+grote+datalekken+voor+59+miljoen+dollar?channel=rss",
-   "published": "2026-12-23T12:15:18Z",
-   "updated": null,
-   "summary": "De Amerikaanse telecomprovider AT&T heeft een zaak die in de Verenigde Staten was aangespannen over twee grote datalekken ...",
    "cves": []
   }
  ]

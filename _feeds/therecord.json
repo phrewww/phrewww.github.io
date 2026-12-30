@@ -8,12 +8,20 @@
  ],
  "covers": "The Record",
  "source": "https://therecord.media/feed",
- "fetched_at": "2026-12-30T12:13:16Z",
+ "fetched_at": "2026-12-30T13:03:40Z",
  "status": "ok",
  "items_total": 5,
  "items_14d": 5,
- "newest": "2026-12-29T21:19:00Z",
+ "newest": "2026-12-30T00:00:00Z",
  "items": [
+  {
+   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+   "link": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+   "published": "2026-12-30T00:00:00Z",
+   "updated": null,
+   "summary": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
+   "cves": []
+  },
   {
    "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
    "link": "https://therecord.media/wyoming-state-government-cyberattacks",
@@ -44,14 +52,6 @@
    "published": "2026-12-29T15:45:00Z",
    "updated": null,
    "summary": "A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.",
-   "cves": []
-  },
-  {
-   "title": "Citrix says breach exposed customers’ device management credentials",
-   "link": "https://therecord.media/citrix-cyberattack-breach-cloud",
-   "published": "2026-12-29T13:30:00Z",
-   "updated": null,
-   "summary": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.",
    "cves": []
   }
  ]

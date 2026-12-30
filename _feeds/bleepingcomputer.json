@@ -9,12 +9,20 @@
  ],
  "covers": null,
  "source": "https://www.bleepingcomputer.com/feed/",
- "fetched_at": "2026-12-30T12:13:16Z",
+ "fetched_at": "2026-12-30T13:03:40Z",
  "status": "ok",
  "items_total": 15,
  "items_14d": 15,
- "newest": "2026-12-30T09:16:32Z",
+ "newest": "2026-12-30T12:51:52Z",
  "items": [
+  {
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "published": "2026-12-30T12:51:52Z",
+   "updated": null,
+   "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+   "cves": []
+  },
   {
    "title": "Coinbase says Christmas Day hack didn't affect customer funds",
    "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
@@ -127,14 +135,6 @@
    "published": "2026-12-28T19:59:35Z",
    "updated": null,
    "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-   "cves": []
-  },
-  {
-   "title": "Mistral AI discloses breach, asks users to rotate credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-   "published": "2026-12-28T15:45:22Z",
-   "updated": null,
-   "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
    "cves": []
   }
  ]
