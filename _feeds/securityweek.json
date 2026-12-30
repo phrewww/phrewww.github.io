@@ -8,12 +8,44 @@
  ],
  "covers": null,
  "source": "https://www.securityweek.com/feed/",
- "fetched_at": "2026-12-30T02:58:37Z",
+ "fetched_at": "2026-12-30T12:13:16Z",
  "status": "ok",
  "items_total": 10,
  "items_14d": 10,
- "newest": "2026-12-29T17:58:28Z",
+ "newest": "2026-12-30T09:06:43Z",
  "items": [
+  {
+   "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+   "published": "2026-12-30T09:06:43Z",
+   "updated": null,
+   "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
+   "cves": []
+  },
+  {
+   "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+   "link": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+   "published": "2026-12-30T09:03:21Z",
+   "updated": null,
+   "summary": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek .",
+   "cves": []
+  },
+  {
+   "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "link": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "published": "2026-12-30T08:22:42Z",
+   "updated": null,
+   "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+   "cves": []
+  },
+  {
+   "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "published": "2026-12-30T07:23:20Z",
+   "updated": null,
+   "summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
+   "cves": []
+  },
   {
    "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
    "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
@@ -60,38 +92,6 @@
    "published": "2026-12-29T08:42:00Z",
    "updated": null,
    "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
-   "cves": []
-  },
-  {
-   "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-   "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
-   "published": "2026-12-29T08:22:46Z",
-   "updated": null,
-   "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
-   "cves": []
-  },
-  {
-   "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-   "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
-   "published": "2026-12-28T12:15:22Z",
-   "updated": null,
-   "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
-   "cves": []
-  },
-  {
-   "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-   "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-   "published": "2026-12-28T09:57:23Z",
-   "updated": null,
-   "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
-   "cves": []
-  },
-  {
-   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-   "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-   "published": "2026-12-28T09:04:53Z",
-   "updated": null,
-   "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
    "cves": []
   }
  ]

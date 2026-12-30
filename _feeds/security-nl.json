@@ -9,12 +9,84 @@
  ],
  "covers": null,
  "source": "https://www.security.nl/rss/headlines.xml",
- "fetched_at": "2026-12-30T02:58:37Z",
+ "fetched_at": "2026-12-30T12:13:16Z",
  "status": "ok",
  "items_total": 50,
  "items_14d": 50,
- "newest": "2026-12-29T16:32:10Z",
+ "newest": "2026-12-30T12:06:13Z",
  "items": [
+  {
+   "title": "Kamervragen over cyberincidenten bij Nederlandse banken",
+   "link": "https://www.security.nl/posting/967995/Kamervragen+over+cyberincidenten+bij+Nederlandse+banken?channel=rss",
+   "published": "2026-12-30T12:06:13Z",
+   "updated": null,
+   "summary": "In de Tweede Kamer zijn vragen gesteld aan ministers Heinen van Financiën en Van Weel van Justitie en Veiligheid over de ...",
+   "cves": []
+  },
+  {
+   "title": "Tilburg haalt dienstverlening deels offline wegens risico op cyberaanvallen",
+   "link": "https://www.security.nl/posting/967980/Tilburg+haalt+dienstverlening+deels+offline+wegens+risico+op+cyberaanvallen?channel=rss",
+   "published": "2026-12-30T11:28:57Z",
+   "updated": null,
+   "summary": "De gemeente Tilburg heeft wegens het risico op cyberaanvallen besloten om de dienstverlening deels offline te halen. Hierdoor ...",
+   "cves": []
+  },
+  {
+   "title": "BNG kan door security-incident ook vandaag geen uitkeringen uitbetalen",
+   "link": "https://www.security.nl/posting/967982/BNG+kan+door+security-incident+ook+vandaag+geen+uitkeringen+uitbetalen?channel=rss",
+   "published": "2026-12-30T11:19:14Z",
+   "updated": null,
+   "summary": "De Bank Nederlandse Gemeenten (BNG) kan door een security-incident ook vandaag geen uitkeringen en leefgeld uitbetalen. Dat ...",
+   "cves": []
+  },
+  {
+   "title": "Geldmaat ziet iets meer opnames bij geldautomaten na cyberincidenten",
+   "link": "https://www.security.nl/posting/967969/Geldmaat+ziet+iets+meer+opnames+bij+geldautomaten+na+cyberincidenten?channel=rss",
+   "published": "2026-12-30T10:39:00Z",
+   "updated": null,
+   "summary": "Nederlanders lijken iets meer contant geld op te nemen naar aanleiding van de recente cyberincidenten bij banken, zo meldt ...",
+   "cves": []
+  },
+  {
+   "title": "7-Zip verhelpt meerdere bugs en kwetsbaarheden met nieuwste versie",
+   "link": "https://www.security.nl/posting/967966/7-Zip+verhelpt+meerdere+bugs+en+kwetsbaarheden+met+nieuwste+versie?channel=rss",
+   "published": "2026-12-30T10:22:31Z",
+   "updated": null,
+   "summary": "Er is een nieuwe versie van archiveringssoftware 7-Zip verschenen die meerdere bugs en kwetsbaarheden verhelpt. Details over de ...",
+   "cves": []
+  },
+  {
+   "title": "Is het legaal om mee te werken aan recompilatie van een spel als GTA VI om het geschikt te maken voor een andere omgeving?",
+   "link": "https://www.security.nl/posting/967965/Is+het+legaal+om+mee+te+werken+aan+recompilatie+van+een+spel+als+GTA+VI+om+het+geschikt+te+maken+voor+een+andere+omgeving%3F?channel=rss",
+   "published": "2026-12-30T10:17:34Z",
+   "updated": null,
+   "summary": "Juridische vraag: k ben sinds kort in het bezit van GTA VI. Veel van mijn vrienden hebben echter geen PlayStation en wachten op ...",
+   "cves": []
+  },
+  {
+   "title": "BunkerBuster-lek in Linux-kernel laat aanvallers firewall omzeilen",
+   "link": "https://www.security.nl/posting/967956/BunkerBuster-lek+in+Linux-kernel+laat+aanvallers+firewall+omzeilen?channel=rss",
+   "published": "2026-12-30T09:50:18Z",
+   "updated": null,
+   "summary": "Onderzoekers hebben in de Linux-kernel een kwetsbaarheid ontdekt waardoor het mogelijk is om firewalls te omzeilen en services ...",
+   "cves": []
+  },
+  {
+   "title": "NIBC schakelt inloggen op spaarrekening wegens 'cyberactiviteit' opnieuw uit",
+   "link": "https://www.security.nl/posting/967948/NIBC+schakelt+inloggen+op+spaarrekening+wegens+%27cyberactiviteit%27+opnieuw+uit?channel=rss",
+   "published": "2026-12-30T09:00:00Z",
+   "updated": null,
+   "summary": "NIBC heeft wegens 'aanhoudende cyberactiviteit' opnieuw besloten om het inloggen voor klanten uit te schakelen, waardoor die ...",
+   "cves": []
+  },
+  {
+   "title": "Voorspelbaar wachtwoord geeft aanvallers toegang tot koelsystemen",
+   "link": "https://www.security.nl/posting/967943/Voorspelbaar+wachtwoord+geeft+aanvallers+toegang+tot+koelsystemen?channel=rss",
+   "published": "2026-12-30T08:48:51Z",
+   "updated": null,
+   "summary": "Aanvallers maken misbruik van een voorspelbaar wachtwoord om toegang te krijgen tot koelsystemen en klimaatinstallaties die via ...",
+   "cves": []
+  },
   {
    "title": "Datalek Visma Cash raakt salarisgegevens van Nederlanders",
    "link": "https://www.security.nl/posting/967881/Datalek+Visma+Cash+raakt+salarisgegevens+van+Nederlanders?channel=rss",
@@ -341,78 +413,6 @@
    "published": "2026-12-23T12:15:18Z",
    "updated": null,
    "summary": "De Amerikaanse telecomprovider AT&T heeft een zaak die in de Verenigde Staten was aangespannen over twee grote datalekken ...",
-   "cves": []
-  },
-  {
-   "title": "Britse toezichthouder: teveel datalekken door ontbreken basismaatregelen",
-   "link": "https://www.security.nl/posting/967208/Britse+toezichthouder%3A+teveel+datalekken+door+ontbreken+basismaatregelen?channel=rss",
-   "published": "2026-12-23T11:15:51Z",
-   "updated": null,
-   "summary": "Teveel datalekken worden nog altijd veroorzaakt doordat bedrijven en organisaties nalaten de basismaatregelen te nemen voor het ...",
-   "cves": []
-  },
-  {
-   "title": "Kan een securitybedrijf juridische gevolgen ondervinden wanneer het zich niet aan een embargo houdt?",
-   "link": "https://www.security.nl/posting/967201/Kan+een+securitybedrijf+juridische+gevolgen+ondervinden+wanneer+het+zich+niet+aan+een+embargo+houdt%3F?channel=rss",
-   "published": "2026-12-23T10:48:04Z",
-   "updated": null,
-   "summary": "Juridische vraag: Recentelijk waren er twee ernstige kwetsbaarheden in PHP. Verschillende cybersecuritybedrijven hadden onder ...",
-   "cves": []
-  },
-  {
-   "title": "ID-kaartgegevens 292.000 mensen gestolen bij hack postbedrijf Bpost",
-   "link": "https://www.security.nl/posting/967193/ID-kaartgegevens+292_000+mensen+gestolen+bij+hack+postbedrijf+Bpost?channel=rss",
-   "published": "2026-12-23T10:43:36Z",
-   "updated": null,
-   "summary": "Bij de hack van het Belgische postbedrijf Bpost zijn de identiteitskaartgegevens van 292.000 mensen gestolen, zo heeft het zelf ...",
-   "cves": []
-  },
-  {
-   "title": "Roompot getroffen door datalek: 'Persoonlijke gegevens gasten gestolen'",
-   "link": "https://www.security.nl/posting/967183/Roompot+getroffen+door+datalek%3A+%27Persoonlijke+gegevens+gasten+gestolen%27?channel=rss",
-   "published": "2026-12-23T10:15:00Z",
-   "updated": null,
-   "summary": "Beheerder van vakantieparken Roompot heeft gasten gewaarschuwd voor een datalek waarbij hun persoonlijke gegevens zijn ...",
-   "cves": []
-  },
-  {
-   "title": "Microsoft waarschuwt voor hack van Ivanti-platform: 'Mailboxen doorzocht'",
-   "link": "https://www.security.nl/posting/967180/Microsoft+waarschuwt+voor+hack+van+Ivanti-platform%3A+%27Mailboxen+doorzocht%27?channel=rss",
-   "published": "2026-12-23T10:04:15Z",
-   "updated": null,
-   "summary": "Microsoft waarschuwt organisaties voor een hack van het Ivanti ITSM-platform, waarbij allerlei vertrouwelijke gegevens zijn ...",
-   "cves": []
-  },
-  {
-   "title": "ServiceNow meldt misbruik van kritiek beveiligingslek in AI-platform",
-   "link": "https://www.security.nl/posting/967169/ServiceNow+meldt+misbruik+van+kritiek+beveiligingslek+in+AI-platform?channel=rss",
-   "published": "2026-12-23T09:26:55Z",
-   "updated": null,
-   "summary": "Aanvallers maken misbruik van een kritieke kwetsbaarheid in het AI-platform van softwarebedrijf ServiceNow, zo heeft het zelf ...",
-   "cves": []
-  },
-  {
-   "title": "Japans drankenconcern Suntory staakt leveringen door cyberaanval",
-   "link": "https://www.security.nl/posting/967162/Japans+drankenconcern+Suntory+staakt+leveringen+door+cyberaanval?channel=rss",
-   "published": "2026-12-23T09:13:50Z",
-   "updated": null,
-   "summary": "Het Japanse dranken- en voedselconcern Suntory heeft door een cyberaanval leveringen gestaakt. Daarnaast zijn bij de aanval ...",
-   "cves": []
-  },
-  {
-   "title": "ECB verwacht als gevolg van cyberaanvallen meer bankstoringen",
-   "link": "https://www.security.nl/posting/967157/ECB+verwacht+als+gevolg+van+cyberaanvallen+meer+bankstoringen?channel=rss",
-   "published": "2026-12-23T08:57:00Z",
-   "updated": null,
-   "summary": "Mensen moeten als gevolg van cyberaanvallen rekening houden met meer bankstoringen, zo stelt de Europese Centrale Bank (ECB). ...",
-   "cves": []
-  },
-  {
-   "title": "OpenWrt-routers via kritiek beveiligingslek volledig over te nemen",
-   "link": "https://www.security.nl/posting/967093/OpenWrt-routers+via+kritiek+beveiligingslek+volledig+over+te+nemen?channel=rss",
-   "published": "2026-12-22T15:50:18Z",
-   "updated": null,
-   "summary": "OpenWrt-routers zijn via een kritieke kwetsbaarheid volledig door ongeauthenticeerde aanvallers over te nemen. Er is een ...",
    "cves": []
   }
  ]

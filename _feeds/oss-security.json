@@ -9,12 +9,22 @@
  ],
  "covers": "oss-security mailing list",
  "source": "https://seclists.org/rss/oss-sec.rss",
- "fetched_at": "2026-12-30T02:58:33Z",
+ "fetched_at": "2026-12-30T12:13:12Z",
  "status": "ok",
  "items_total": 15,
  "items_14d": 15,
- "newest": "2026-12-30T01:53:49Z",
+ "newest": "2026-12-30T06:02:42Z",
  "items": [
+  {
+   "title": "Re: CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
+   "link": "https://seclists.org/oss-sec/2026/q4/1395",
+   "published": "2026-12-30T06:02:42Z",
+   "updated": null,
+   "summary": "Posted by Solar Designer on Dec 29 Hi, Does triggering this issue require an IPv6 address to be configured and reachable, or can it be triggered via IPv4 as long as IPv6 is supported in the kernel (even if not configured)? Red Hat's current statement here: https://access.redhat.com/security/cve/cve-2026-157840 says \"The issue arises when IPv4 ICMP error routines process packets directed at IPv6 so…",
+   "cves": [
+    "CVE-2026-157840"
+   ]
+  },
   {
    "title": "Mojolicious for Perl (69 CVEs)",
    "link": "https://seclists.org/oss-sec/2026/q4/1394",
@@ -150,17 +160,6 @@
    "updated": null,
    "summary": "Posted by Ryan Castellucci on Dec 29 Multiple terminal emulators implement the kitty graphics protocol. The file-based image display option has a design error that allows it to be used as a file existence/size oracle. I have built a service that demonstrates this via SSH. `ssh hoopsnake.rya.nc` A sample report for kitty 0.48.2: https://hoopsnake.rya.nc/r/Lqp9gNP9rRn5/#Knq5wpJKRC2hnjxxCf This also …",
    "cves": []
-  },
-  {
-   "title": "Template-Toolkit versions before 3.107 for Perl (43 CVEs)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1380",
-   "published": "2026-12-29T01:46:54Z",
-   "updated": null,
-   "summary": "Posted by Robert Rothenberg on Dec 28 CVE-2026-155543 Template::Stash::Context versions before 3.107 for Perl allow request data to call class methods and run Perl by assigning to a member of a string CVE-2026-155544 Template::Provider versions before 3.107 for Perl allow reading files outside INCLUDE_PATH on Windows and Cygwin via backslash parent-directory elements in a template name CVE-2026-15…",
-   "cves": [
-    "CVE-2026-155543",
-    "CVE-2026-155544"
-   ]
   }
  ]
 }
