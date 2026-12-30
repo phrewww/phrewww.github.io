@@ -9,12 +9,20 @@
  ],
  "covers": "NCSC-NL beveiligingsadviezen",
  "source": "https://advisories.ncsc.nl/rss/advisories",
- "fetched_at": "2026-12-30T13:03:31Z",
+ "fetched_at": "2026-12-30T19:52:20Z",
  "status": "ok",
  "items_total": 25,
- "items_14d": 25,
- "newest": "2026-12-29T14:23:48Z",
+ "items_14d": 20,
+ "newest": "2026-12-30T15:51:42Z",
  "items": [
+  {
+   "title": "NCSC-2026-0603 [1.00] [M/H] Kwetsbaarheden verholpen in UniFi OS van Ubiquiti",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0603",
+   "published": "2026-12-30T15:51:42Z",
+   "updated": null,
+   "summary": "Ubiquiti heeft kwetsbaarheden verholpen in UniFi OS. Ubiquiti heeft tien kwetsbaarheden verholpen in UniFi OS, dat wordt gebruikt in verschillende UniFi-producten, waaronder Cloud Keys, Network Video Recorders, Dream Machines, Cloud Gateways, Enterprise Firewalls, Express 7 en UniFi OS Server. De kwetsbaarheden hebben onder andere betrekking op onjuiste verwerking van bestandspaden, ontbrekende au…",
+   "cves": []
+  },
   {
    "title": "NCSC-2026-0602 [1.00] [H/H] kwetsbaarheden verholpen in HaloPSA",
    "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0602",
@@ -180,56 +188,6 @@
    "published": "2026-12-17T07:14:48Z",
    "updated": null,
    "summary": "Oracle heeft 62 kwetsbaarheden verholpen in Oracle Fusion Middleware, waarvan er 36 zonder authenticatie op afstand via het netwerk kunnen worden misbruikt. De kwetsbaarheden treffen onder meer Oracle Forms, Oracle Internet Directory, Oracle Managed File Transfer, Service Delivery Platform en Oracle Business Process Management Suite. Van de 62 kwetsbaarheden hebben er elf een CVSS-score van 9.0 of…",
-   "cves": []
-  },
-  {
-   "title": "NCSC-2026-0569 [1.01] [M/H] Kwetsbaarheden verholpen in Apple MacOS",
-   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0569",
-   "published": "2026-12-16T15:39:18Z",
-   "updated": null,
-   "summary": "Apple heeft meerdere kwetsbaarheden verholpen in macOS Golden Gate 27.3, macOS Sequoia 15.8.4 en macOS Tahoe 26.7.4. Daarnaast zijn beveiligingsproblemen aangepakt in Safari 27.3. De beveiligingsupdates verhelpen uiteenlopende kwetsbaarheden in verschillende systeemonderdelen en applicaties, waaronder onvoldoende validatie van symbolische koppelingen, onjuiste autorisatie- en permissiecontroles, o…",
-   "cves": []
-  },
-  {
-   "title": "NCSC-2026-0584 [1.00] [M/H] Kwetsbaarheden verholpen in Apple iOS en iPadOS",
-   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0584",
-   "published": "2026-12-16T15:31:07Z",
-   "updated": null,
-   "summary": "Apple heeft meerdere kwetsbaarheden verholpen in iOS 27.3 en iPadOS 27.3. Daarnaast zijn beveiligingsproblemen aangepakt in iOS 26.7.4 en iPadOS 26.7.4. De beveiligingsupdates verhelpen uiteenlopende kwetsbaarheden in verschillende systeemonderdelen, waaronder autorisatie- en permissieproblemen, out-of-bounds lees- en schrijfbewerkingen, buffer- en stack overflows, integer overflows en underflows,…",
-   "cves": []
-  },
-  {
-   "title": "NCSC-2026-0583 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hospitality Applications",
-   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0583",
-   "published": "2026-12-16T14:57:04Z",
-   "updated": null,
-   "summary": "Oracle heeft 7 kwetsbaarheden verholpen in Oracle Hospitality Applications. Twee daarvan kunnen zonder inloggegevens op afstand worden misbruikt, deze zitten in OPERA 5 Property Services en in Cruise Shipboard Property Management (SPMS). Kwetsbaar zijn OPERA 5 versie 5.6.27.0 tot en met 5.6.28.3 en SPMS versie 23.3.4 tot en met 23.3.6 Van de 7 kwetsbaarheden heeft er 1 een CVSS-score van 9.0 of ho…",
-   "cves": []
-  },
-  {
-   "title": "NCSC-2026-0582 [1.00] [M/H] Kwetsbaarheden verholpen in diverse Oracle producten",
-   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0582",
-   "published": "2026-12-16T14:55:31Z",
-   "updated": null,
-   "summary": "Oracle heeft 6 kwetsbaarheden verholpen in Oracle Autonomous Database Serverless, Oracle Application Testing Suite en Oracle Utilities Applications. Daarvan kunnen 4 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. Het gaat om de volgende producten en versies: - Oracle Autonomous Database Serverless 26.9.4.1-26ai en 26.9.4.2 - Oracle Application Testing Suite 13.3.0…",
-   "cves": []
-  },
-  {
-   "title": "NCSC-2026-0581 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Virtualization",
-   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0581",
-   "published": "2026-12-16T14:16:28Z",
-   "updated": null,
-   "summary": "Oracle heeft 15 kwetsbaarheden verholpen in Oracle Virtualization. Daarvan kunnen 4 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. Alle kwetsbaarheden bevinden zich in de component Core van Oracle VM VirtualBox. Het gaat om Oracle VM VirtualBox 7.2.22. De 4 kwetsbaarheden die zonder authenticatie op afstand misbruikt kunnen worden, zijn CVE-2026-127413, CVE-2026-1…",
-   "cves": [
-    "CVE-2026-127413"
-   ]
-  },
-  {
-   "title": "NCSC-2026-0580 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Siebel CRM",
-   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0580",
-   "published": "2026-12-16T14:13:46Z",
-   "updated": null,
-   "summary": "Oracle heeft 19 kwetsbaarheden verholpen in Oracle Siebel CRM. Daarvan kunnen 12 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. De zwaarste kwetsbaarheden bevinden zich onder meer in Siebel CRM Deployment en Siebel CRM Development. Het gaat om Siebel CRM Deployment en Siebel CRM Development 17.0 tot en met 26.10. Van de 19 kwetsbaarheden hebben er 2 een CVSS-score…",
    "cves": []
   }
  ]

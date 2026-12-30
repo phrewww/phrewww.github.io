@@ -8,43 +8,10 @@
  ],
  "covers": "Google DeepMind blog",
  "source": "https://deepmind.google/blog/rss.xml",
- "fetched_at": "2026-12-30T13:03:46Z",
- "status": "ok",
- "items_total": 100,
- "items_14d": 4,
- "newest": "2026-12-27T14:50:31Z",
- "items": [
-  {
-   "title": "Dedicated cryptanalysis safeguards for Gemini",
-   "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "published": "2026-12-27T14:50:31Z",
-   "updated": null,
-   "summary": "",
-   "cves": []
-  },
-  {
-   "title": "Bringing real-time security oversight to AI agents",
-   "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-   "published": "2026-12-22T14:02:46Z",
-   "updated": null,
-   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-   "cves": []
-  },
-  {
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "published": "2026-12-16T20:03:38Z",
-   "updated": null,
-   "summary": "",
-   "cves": []
-  },
-  {
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "published": "2026-12-16T16:00:35Z",
-   "updated": null,
-   "summary": "",
-   "cves": []
-  }
- ]
+ "fetched_at": "2026-12-30T19:52:35Z",
+ "status": "error: not well-formed (invalid token): line 1, column 0",
+ "items_total": 0,
+ "items_14d": 0,
+ "newest": null,
+ "items": []
 }

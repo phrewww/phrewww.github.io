@@ -8,16 +8,32 @@
  ],
  "covers": "The Record",
  "source": "https://therecord.media/feed",
- "fetched_at": "2026-12-30T13:03:40Z",
+ "fetched_at": "2026-12-30T19:52:30Z",
  "status": "ok",
  "items_total": 5,
  "items_14d": 5,
- "newest": "2026-12-30T00:00:00Z",
+ "newest": "2026-12-30T18:30:00Z",
  "items": [
+  {
+   "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+   "link": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+   "published": "2026-12-30T18:30:00Z",
+   "updated": null,
+   "summary": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
+   "cves": []
+  },
+  {
+   "title": "Slovakia confirms cyberattack on government systems",
+   "link": "https://therecord.media/slovakia-cyberattack-government-office",
+   "published": "2026-12-30T13:15:00Z",
+   "updated": null,
+   "summary": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
+   "cves": []
+  },
   {
    "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
    "link": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
-   "published": "2026-12-30T00:00:00Z",
+   "published": "2026-12-30T13:00:00Z",
    "updated": null,
    "summary": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
    "cves": []
@@ -36,22 +52,6 @@
    "published": "2026-12-29T19:45:00Z",
    "updated": null,
    "summary": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.",
-   "cves": []
-  },
-  {
-   "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
-   "link": "https://therecord.media/starlink-hack-vienna-students",
-   "published": "2026-12-29T16:45:00Z",
-   "updated": null,
-   "summary": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
-   "cves": []
-  },
-  {
-   "title": "Testing environment for two AI models penetrated by attacker, Google says",
-   "link": "https://therecord.media/google-gemini-cyberattack-ai",
-   "published": "2026-12-29T15:45:00Z",
-   "updated": null,
-   "summary": "A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.",
    "cves": []
   }
  ]

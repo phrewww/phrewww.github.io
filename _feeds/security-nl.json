@@ -9,12 +9,36 @@
  ],
  "covers": null,
  "source": "https://www.security.nl/rss/headlines.xml",
- "fetched_at": "2026-12-30T13:03:40Z",
+ "fetched_at": "2026-12-30T19:52:30Z",
  "status": "ok",
  "items_total": 50,
  "items_14d": 50,
- "newest": "2026-12-30T12:44:49Z",
+ "newest": "2026-12-30T16:22:48Z",
  "items": [
+  {
+   "title": "Datalek skigigant Vail Resorts raakt gegevens van 8,9 miljoen klanten",
+   "link": "https://www.security.nl/posting/968067/Datalek+skigigant+Vail+Resorts+raakt+gegevens+van+8%2C9+miljoen+klanten?channel=rss",
+   "published": "2026-12-30T16:22:48Z",
+   "updated": null,
+   "summary": "Vail Resorts, één van de grootste beheerders van skigebieden ter wereld, waaronder in Zwitserland, is getroffen door een ...",
+   "cves": []
+  },
+  {
+   "title": "NCSC verwacht grootschalige cyberaanvallen, geeft beveiligingstips",
+   "link": "https://www.security.nl/posting/968050/NCSC+verwacht+grootschalige+cyberaanvallen%2C+geeft+beveiligingstips?channel=rss",
+   "published": "2026-12-30T15:58:33Z",
+   "updated": null,
+   "summary": "De cyberaanvallen waar Nederlandse banken op dit moment mee te maken hebben kunnen op korte termijn ook andere sectoren en ...",
+   "cves": []
+  },
+  {
+   "title": "PaperCut-lek baart opzien: 'Gebruikersnaam bepaalt toegangsrechten'",
+   "link": "https://www.security.nl/posting/967986/PaperCut-lek+baart+opzien%3A+%27Gebruikersnaam+bepaalt+toegangsrechten%27?channel=rss",
+   "published": "2026-12-30T13:19:00Z",
+   "updated": null,
+   "summary": "Een kritieke kwetsbaarheid in PaperCut heeft voor verbazing gezorgd bij beveiligingsonderzoekers, nadat PaperCut eerder nog ...",
+   "cves": []
+  },
   {
    "title": "Efteling getroffen door datalek, persoonsgegevens bezoekers gestolen",
    "link": "https://www.security.nl/posting/968010/Efteling+getroffen+door+datalek%2C+persoonsgegevens+bezoekers+gestolen?channel=rss",
@@ -389,30 +413,6 @@
    "published": "2026-12-24T09:01:02Z",
    "updated": null,
    "summary": "De gemeente Rotterdam gaat het dragen van camerabrillen in eigen gebouwen en publieke voorzieningen zoals stadskantoren, ...",
-   "cves": []
-  },
-  {
-   "title": "'Website certificaatautoriteit DigiCert bevatte creditcardsteler'",
-   "link": "https://www.security.nl/posting/967331/%27Website+certificaatautoriteit+DigiCert+bevatte+creditcardsteler%27?channel=rss",
-   "published": "2026-12-24T08:42:38Z",
-   "updated": null,
-   "summary": "De website van certificaatautoriteit DigiCert bevatte malware speciaal ontwikkeld voor het stelen van creditcardgegevens, zo ...",
-   "cves": []
-  },
-  {
-   "title": "Bits of Freedom start campagne tegen 'vergaande sluipwetten in Nederland'",
-   "link": "https://www.security.nl/posting/967318/Bits+of+Freedom+start+campagne+tegen+%27vergaande+sluipwetten+in+Nederland%27?channel=rss",
-   "published": "2026-12-24T07:49:19Z",
-   "updated": null,
-   "summary": "Burgerrechtenbeweging Bits of Freedom (BoF) is een campagne gestart tegen twee 'vergaande sluipwetten in Nederland', waardoor ...",
-   "cves": []
-  },
-  {
-   "title": "Datalek Oldenzaal raakt burgerservicenummers duizenden inwoners",
-   "link": "https://www.security.nl/posting/967315/Datalek+Oldenzaal+raakt+burgerservicenummers+duizenden+inwoners?channel=rss",
-   "published": "2026-12-24T07:34:22Z",
-   "updated": null,
-   "summary": "De gemeente Oldenzaal heeft te maken gekregen met een datalek, waarbij namen, geslacht, geboortedata en burgerservicenummers ...",
    "cves": []
   }
  ]

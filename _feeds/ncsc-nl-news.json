@@ -8,12 +8,20 @@
  ],
  "covers": "NCSC-NL nieuws",
  "source": "https://feeds.ncsc.nl/nieuws.rss",
- "fetched_at": "2026-12-30T13:03:32Z",
+ "fetched_at": "2026-12-30T19:52:21Z",
  "status": "ok",
- "items_total": 451,
- "items_14d": 19,
- "newest": "2026-12-29T16:10:22Z",
+ "items_total": 452,
+ "items_14d": 18,
+ "newest": "2026-12-30T14:24:21Z",
  "items": [
+  {
+   "title": "Cyberdreiging voor Nederlandse financiële sector",
+   "link": "https://www.ncsc.nl/nieuws/cyberdreiging-voor-nederlandse-financiele-sector",
+   "published": "2026-12-30T14:24:21Z",
+   "updated": null,
+   "summary": "Dit is een nieuwsbericht in navolging van ons eerdere bericht over de verstoring van digitale diensten bij Nederlandse banken. We zien op basis van signalen en meldingen van partners een toename van verdachte activiteit in de financiële sector. De aanvallen zijn over het algemeen verkennend van aard: aanvallers proberen met behulp van AI-tools zoals ARTEX nieuwe klantaccounts te registreren, onboa…",
+   "cves": []
+  },
   {
    "title": "Kwetsbaarheden in Papercut MF en NG: update zo snel mogelijk",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-papercut-mf-en-ng-update-zo-snel-mogelijk",
@@ -172,22 +180,6 @@
    "published": "2026-12-17T11:57:40Z",
    "updated": null,
    "summary": "In onze Flash-reports lees je actuele en toegankelijke dreigingsinformatie én welke acties je kunt ondernemen. Tot nu toe was deze informatie niet vrij beschikbaar, maar vanaf vandaag zijn de meeste Flash-reports TLP:CLEAR. Dit betekent dat je ze vrij kunt delen.",
-   "cves": []
-  },
-  {
-   "title": "Ernstige kwetsbaarheden in Oracle Database Server",
-   "link": "https://www.ncsc.nl/alerts/ernstige-kwetsbaarheden-in-oracle-database-server",
-   "published": "2026-12-16T14:09:49Z",
-   "updated": null,
-   "summary": "Er zijn drie ernstige kwetsbaarheden gevonden in Oracle Database Server waaronder in de onderdelen Oracle Text en XML Database. Twee van deze kwetsbaarheden hebben een zeer hoge risicoscore van 9,8 en 9,9 op een schaal van 10. De kans op misbruik en de mogelijke schade worden door het NCSC als 'hoog' beoordeeld.",
-   "cves": []
-  },
-  {
-   "title": "Kwetsbaarheden in Apple macOS-producten en Safari",
-   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-apple-macos-producten-en-safari",
-   "published": "2026-12-16T13:21:39Z",
-   "updated": null,
-   "summary": "Apple heeft meerdere kwetsbaarheden verholpen met het uitbrengen van macOS Golden Gate 27.3, macOS Sequoia 15.8.4 en macOS Tahoe 26.7.4. Daarnaast zijn beveiligingsproblemen aangepakt in Safari 27.3. Deze kwetsbaarheden hebben een gemiddeld risico op misbruik en kunnen leiden tot ernstige schade. Het NCSC adviseert om de beschikbare software-updates zo snel mogelijk te installeren om risico's te b…",
    "cves": []
   }
  ]

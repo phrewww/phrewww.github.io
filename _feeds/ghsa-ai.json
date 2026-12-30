@@ -8,31 +8,10 @@
  ],
  "covers": "GitHub security advisories of major AI projects",
  "source": "vllm, langchain, langchain-core, langchain-community, langgraph, litellm, llama-index, llama-index-core, mcp, @modelcontextprotocol/sdk, transformers, torch, gradio, mlflow, chromadb, ray, open-webui, ollama, github.com/ollama/ollama, crewai, autogen-agentchat, haystack-ai, pymilvus, langflow, flowise, dify, n8n",
- "fetched_at": "2026-12-30T13:03:41Z",
+ "fetched_at": "2026-12-30T19:52:30Z",
  "status": "ok",
  "items_total": 2,
- "items_14d": 2,
+ "items_14d": 0,
  "newest": "2026-12-16T18:30:48Z",
- "items": [
-  {
-   "title": "GHSA-v267-gpq6-pvhv / CVE-2026-59719: vllm: Oversized images can exhaust server memory and disrupt service",
-   "link": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
-   "published": "2026-12-16T18:30:48Z",
-   "updated": "2026-12-16T18:30:51Z",
-   "summary": "Severity high. Packages: vllm. ## Summary The vLLM multimodal image loader can exhaust server memory when it decodes an image with excessive dimensions. Deployments that accept user-supplied images are affected. ## Details The loader opened images with Pillow and proceeded to normalization and pixel decoding without enforcing a vLLM pixel limit. Decoding can allocate substantially more memory than…",
-   "cves": [
-    "CVE-2026-59719"
-   ]
-  },
-  {
-   "title": "GHSA-984c-w4rc-mv87 / CVE-2026-59718: vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
-   "link": "https://github.com/advisories/GHSA-984c-w4rc-mv87",
-   "published": "2026-12-16T18:29:17Z",
-   "updated": "2026-12-16T18:29:20Z",
-   "summary": "Severity medium. Packages: vllm. ## Summary An explicit prompt truncation side can cause the vLLM frontend to tokenize more text than the configured context requires. ## Details The frontend performed truncation after tokenization when a request selected a truncation side explicitly. That path skipped an earlier text-length check, leaving the amount of tokenizer work dependent on the full prompt t…",
-   "cves": [
-    "CVE-2026-59718"
-   ]
-  }
- ]
+ "items": []
 }

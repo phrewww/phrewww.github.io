@@ -8,19 +8,10 @@
  ],
  "covers": "CERT/CC vulnerability notes",
  "source": "https://www.kb.cert.org/vuls/atomfeed/",
- "fetched_at": "2026-12-30T13:03:33Z",
+ "fetched_at": "2026-12-30T19:52:22Z",
  "status": "ok",
  "items_total": 15,
- "items_14d": 1,
+ "items_14d": 0,
  "newest": "2026-12-16T17:32:48Z",
- "items": [
-  {
-   "title": "VU#234332: Rowhammer-based fault-injection attacks can expose keys in CRYSTALS-Kyber and CRYSTALS-Dilithium",
-   "link": "https://kb.cert.org/vuls/id/234332",
-   "published": "2026-12-16T17:32:48Z",
-   "updated": "2026-12-16T17:32:48Z",
-   "summary": "Overview A Rowhammer-based fault-injection vulnerability exists in the key generation process of CRYSTALS-Kyber (FIPS 203) and CRYSTALS-Dilithium (FIPS 204). An attacker running code (even unprivileged) on the target system can exploit this vulnerability during the secret vector sampling phase of key generation, which could allow them to recover the secret key. Exploitation could compromise the co…",
-   "cves": []
-  }
- ]
+ "items": []
 }
