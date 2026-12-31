@@ -9,12 +9,20 @@
  ],
  "covers": null,
  "source": "https://www.bleepingcomputer.com/feed/",
- "fetched_at": "2026-12-31T01:17:57Z",
+ "fetched_at": "2026-12-31T09:49:43Z",
  "status": "ok",
  "items_total": 15,
  "items_14d": 15,
- "newest": "2026-12-30T22:47:28Z",
+ "newest": "2026-12-31T08:15:23Z",
  "items": [
+  {
+   "title": "Vim flaw lets a crafted text file run commands when opened",
+   "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "published": "2026-12-31T08:15:23Z",
+   "updated": null,
+   "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+   "cves": []
+  },
   {
    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
    "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
@@ -127,14 +135,6 @@
    "published": "2026-12-29T12:28:42Z",
    "updated": null,
    "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-   "cves": []
-  },
-  {
-   "title": "Microsoft Defender fails to block malicious sites on iPhones",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-   "published": "2026-12-29T10:56:50Z",
-   "updated": null,
-   "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
    "cves": []
   }
  ]

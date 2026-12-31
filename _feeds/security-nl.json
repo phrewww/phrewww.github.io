@@ -9,12 +9,60 @@
  ],
  "covers": null,
  "source": "https://www.security.nl/rss/headlines.xml",
- "fetched_at": "2026-12-31T01:17:57Z",
+ "fetched_at": "2026-12-31T09:49:43Z",
  "status": "ok",
  "items_total": 50,
  "items_14d": 50,
- "newest": "2026-12-30T16:22:48Z",
+ "newest": "2026-12-31T09:41:17Z",
  "items": [
+  {
+   "title": "Franse minister meldt hack van rijbewijzensysteem: 'Geen gegevens stolen'",
+   "link": "https://www.security.nl/posting/968148/Franse+minister+meldt+hack+van+rijbewijzensysteem%3A+%27Geen+gegevens+stolen%27?channel=rss",
+   "published": "2026-12-31T09:41:17Z",
+   "updated": null,
+   "summary": "Aanvallers zijn erin geslaagd om in te breken op het Franse rijbewijzensysteem, zo heeft de Franse minister van Binnenlandse ...",
+   "cves": []
+  },
+  {
+   "title": "VS roept op tot uitfaseren van encryptie-algoritmes wegens AI-ontdekkingen",
+   "link": "https://www.security.nl/posting/968146/VS+roept+op+tot+uitfaseren+van+encryptie-algoritmes+wegens+AI-ontdekkingen?channel=rss",
+   "published": "2026-12-31T09:23:48Z",
+   "updated": null,
+   "summary": "Amerikaanse overheidsdiensten roepen bedrijven en organisaties op om verschillende encryptie-algoritmes versneld uit te ...",
+   "cves": []
+  },
+  {
+   "title": "NIBC laat klanten ook vandaag niet inloggen op spaarrekening",
+   "link": "https://www.security.nl/posting/968141/NIBC+laat+klanten+ook+vandaag+niet+inloggen+op+spaarrekening?channel=rss",
+   "published": "2026-12-31T08:54:41Z",
+   "updated": null,
+   "summary": "NIBC laat klanten wegens 'aanhoudende cyberactiviteiten' ook vandaag niet inloggen op hun spaarrekening, zo heeft de bank net ...",
+   "cves": []
+  },
+  {
+   "title": "Datalek Goudwisselkantoor raakt gegevens van tienduizenden klanten",
+   "link": "https://www.security.nl/posting/968134/Datalek+Goudwisselkantoor+raakt+gegevens+van+tienduizenden+klanten?channel=rss",
+   "published": "2026-12-31T08:35:15Z",
+   "updated": null,
+   "summary": "Het Goudwisselkantoor is getroffen door een datalek, waarbij aanvallers toegang tot de persoonlijke gegevens van tienduizenden ...",
+   "cves": []
+  },
+  {
+   "title": "ASN Bank laat nieuwe klanten wegens cyberdreiging geen rekening openen",
+   "link": "https://www.security.nl/posting/968131/ASN+Bank+laat+nieuwe+klanten+wegens+cyberdreiging+geen+rekening+openen?channel=rss",
+   "published": "2026-12-31T08:21:34Z",
+   "updated": null,
+   "summary": "ASN Bank heeft wegens 'de aanhoudende dreiging van cybercriminaliteit in de financiële sector' de dienstverlening voor nieuwe ...",
+   "cves": []
+  },
+  {
+   "title": "NS waarschuwt tienduizenden sollicitanten voor datalek",
+   "link": "https://www.security.nl/posting/968129/NS+waarschuwt+tienduizenden+sollicitanten+voor+datalek?channel=rss",
+   "published": "2026-12-31T08:12:10Z",
+   "updated": null,
+   "summary": "De NS heeft tienduizenden sollicitanten en mensen die geïnteresseerd waren in een baan bij het bedrijf gewaarschuwd voor een ...",
+   "cves": []
+  },
   {
    "title": "Datalek skigigant Vail Resorts raakt gegevens van 8,9 miljoen klanten",
    "link": "https://www.security.nl/posting/968067/Datalek+skigigant+Vail+Resorts+raakt+gegevens+van+8%2C9+miljoen+klanten?channel=rss",
@@ -365,54 +413,6 @@
    "published": "2026-12-24T11:28:03Z",
    "updated": null,
    "summary": "Microsoft waarschuwt voor een kwetsbaarheid in de SMB-implementatie in Windows en werkt aan een beveiligingsupdate. Wanneer de ...",
-   "cves": []
-  },
-  {
-   "title": "Rechtbank verbiedt verkoop van Meta-camerabril in Nederland",
-   "link": "https://www.security.nl/posting/967362/Rechtbank+verbiedt+verkoop+van+Meta-camerabril+in+Nederland?channel=rss",
-   "published": "2026-12-24T11:09:00Z",
-   "updated": null,
-   "summary": "De rechtbank Amsterdam heeft vandaag de verkoop van de Meta-camerabril in Nederland verboden. Ook mag Meta geen opnamen meer ...",
-   "cves": []
-  },
-  {
-   "title": "MoneyGram schikt datalek veroorzaakt door social engineering van helpdesk",
-   "link": "https://www.security.nl/posting/967355/MoneyGram+schikt+datalek+veroorzaakt+door+social+engineering+van+helpdesk?channel=rss",
-   "published": "2026-12-24T10:37:33Z",
-   "updated": null,
-   "summary": "Betalingsverwerker MoneyGram heeft in de Verenigde Staten een zaak over een datalek geschikt dat werd veroorzaakt door social ...",
-   "cves": []
-  },
-  {
-   "title": "Kamervragen over cyberweerbaarheid van het Nederlandse spoor",
-   "link": "https://www.security.nl/posting/967348/Kamervragen+over+cyberweerbaarheid+van+het+Nederlandse+spoor?channel=rss",
-   "published": "2026-12-24T10:12:33Z",
-   "updated": null,
-   "summary": "In de Tweede Kamer zijn vragen gesteld aan staatssecretaris Bertram van Infrastructuur en Waterstaat over de cyberweerbaarheid ...",
-   "cves": []
-  },
-  {
-   "title": "Data 4,6 miljoen klanten Stanley Black & Decker gelekt op internet",
-   "link": "https://www.security.nl/posting/967343/Data+4%2C6+miljoen+klanten+Stanley+Black+%26+Decker+gelekt+op+internet?channel=rss",
-   "published": "2026-12-24T09:35:26Z",
-   "updated": null,
-   "summary": "Criminelen hebben de persoonlijke gegevens van 4,6 miljoen klanten van gereedschapfabrikant Stanley Black & Decker, het ...",
-   "cves": []
-  },
-  {
-   "title": "Woonbond start meldpunt voor problemen met digitale sloten",
-   "link": "https://www.security.nl/posting/967338/Woonbond+start+meldpunt+voor+problemen+met+digitale+sloten?channel=rss",
-   "published": "2026-12-24T09:15:09Z",
-   "updated": null,
-   "summary": "Woonbond Jongeren, het Landelijk Overleg Studentenhuurders (LOS) en de Landelijke Studentenvakbond (LSVb) zijn een meldpunt ...",
-   "cves": []
-  },
-  {
-   "title": "Rotterdam verbiedt camerabrillen in gebouwen en publieke voorzieningen",
-   "link": "https://www.security.nl/posting/967332/Rotterdam+verbiedt+camerabrillen+in+gebouwen+en+publieke+voorzieningen?channel=rss",
-   "published": "2026-12-24T09:01:02Z",
-   "updated": null,
-   "summary": "De gemeente Rotterdam gaat het dragen van camerabrillen in eigen gebouwen en publieke voorzieningen zoals stadskantoren, ...",
    "cves": []
   }
  ]

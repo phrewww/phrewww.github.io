@@ -9,10 +9,10 @@
  ],
  "covers": "NCSC-NL beveiligingsadviezen",
  "source": "https://advisories.ncsc.nl/rss/advisories",
- "fetched_at": "2026-12-31T01:17:47Z",
+ "fetched_at": "2026-12-31T09:49:33Z",
  "status": "ok",
  "items_total": 25,
- "items_14d": 20,
+ "items_14d": 19,
  "newest": "2026-12-30T15:51:42Z",
  "items": [
   {
@@ -181,14 +181,6 @@
    "cves": [
     "CVE-2026-151754"
    ]
-  },
-  {
-   "title": "NCSC-2026-0586 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Fusion Middleware",
-   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0586",
-   "published": "2026-12-17T07:14:48Z",
-   "updated": null,
-   "summary": "Oracle heeft 62 kwetsbaarheden verholpen in Oracle Fusion Middleware, waarvan er 36 zonder authenticatie op afstand via het netwerk kunnen worden misbruikt. De kwetsbaarheden treffen onder meer Oracle Forms, Oracle Internet Directory, Oracle Managed File Transfer, Service Delivery Platform en Oracle Business Process Management Suite. Van de 62 kwetsbaarheden hebben er elf een CVSS-score van 9.0 of…",
-   "cves": []
   }
  ]
 }

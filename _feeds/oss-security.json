@@ -9,12 +9,57 @@
  ],
  "covers": "oss-security mailing list",
  "source": "https://seclists.org/rss/oss-sec.rss",
- "fetched_at": "2026-12-31T01:17:52Z",
+ "fetched_at": "2026-12-31T09:49:39Z",
  "status": "ok",
  "items_total": 15,
  "items_14d": 15,
- "newest": "2026-12-30T22:38:37Z",
+ "newest": "2026-12-31T08:14:25Z",
  "items": [
+  {
+   "title": "Re: NoisyTCP — CVE-2026-99288 (Was Re: [oss-security] Backports available - cBPF JIT spray hardening)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1413",
+   "published": "2026-12-31T08:14:25Z",
+   "updated": null,
+   "summary": "Posted by Greg KH on Dec 31 The 5.15.y kernel branch is end-of-life, as can be seen on the front page of kernel.org which always lists the actively supported branches, which is why this, and thousands of other known kernel CVEs, are not fixed in that branch. thanks, greg k-h",
+   "cves": [
+    "CVE-2026-99288"
+   ]
+  },
+  {
+   "title": "Re: The GNU C Library security advisories update for 2026-12-08",
+   "link": "https://seclists.org/oss-sec/2026/q4/1412",
+   "published": "2026-12-31T06:37:32Z",
+   "updated": null,
+   "summary": "Posted by Solar Designer on Dec 30 Dmitry V. Levin patched this for Owl and ALT Linux over 21 years ago: https://github.com/openwall/Owl/commit/03b1fd005496961bd951c3e794861884455e61ca commit 03b1fd005496961bd951c3e794861884455e61ca Author: Dmitry V. Levin <ldv () altlinux org> Date: Sun May 15 19:44:16 2005 +0000 - Reworked sanitize-env patch to take into account AT_SECURE value of the auxiliary …",
+   "cves": []
+  },
+  {
+   "title": "lz4 1.12.0 released with security fixes",
+   "link": "https://seclists.org/oss-sec/2026/q4/1411",
+   "published": "2026-12-31T04:35:06Z",
+   "updated": null,
+   "summary": "Posted by Alan Coopersmith on Dec 30 https://github.com/lz4/lz4/releases/tag/v1.12.0 states:",
+   "cves": []
+  },
+  {
+   "title": "Re: NoisyTCP — CVE-2026-99288 (Was Re: [oss-security] Backports available - cBPF JIT spray hardening)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1410",
+   "published": "2026-12-31T04:30:38Z",
+   "updated": null,
+   "summary": "Posted by Jose R Rodriguez on Dec 30 Fact is there are no reiser4 patches for 6.x.y, much less 7.x.y. Accordingly, looking at 5.15.227 LTS even CVE-2026-157840 \"ConfusedTCP\" has not made it yet. Thus, I have, as well, backported a patch to address referenced vulnerability (as I have resources online running LTS): From 8154a65d7b126d62d20bb6d92ee472979e3820cd Mon Sep 17 00:00:00 2001 From: Metztli …",
+   "cves": [
+    "CVE-2026-157840",
+    "CVE-2026-99288"
+   ]
+  },
+  {
+   "title": "Re: The GNU C Library security advisories update for 2026-12-08",
+   "link": "https://seclists.org/oss-sec/2026/q4/1409",
+   "published": "2026-12-31T02:40:01Z",
+   "updated": null,
+   "summary": "Posted by Steffen Nurpmeso on Dec 30 Collin Funk wrote in <m17bgqo1eu.fsf () gmail com>: |Donald Buczek <buczek () molgen mpg de> writes: |> I hate that nowadays everything assumes you are using a distribution. |> The report mentions several distribution versions but omits the basic |> information: which glibc releases are affected. The major vendors |> coordinate everything among themselves while…",
+   "cves": []
+  },
   {
    "title": "Re: The GNU C Library security advisories update for 2026-12-08",
    "link": "https://seclists.org/oss-sec/2026/q4/1408",
@@ -108,51 +153,6 @@
    "updated": null,
    "summary": "Posted by Sam James on Dec 30 Sam James <sam () gentoo org> writes: The format does allow Fix-Commits for each branch but I think at the time Sid sent this, it wasn't yet backported to the various branches.",
    "cves": []
-  },
-  {
-   "title": "Re: The GNU C Library security advisories update for 2026-12-08",
-   "link": "https://seclists.org/oss-sec/2026/q4/1398",
-   "published": "2026-12-30T21:31:35Z",
-   "updated": null,
-   "summary": "Posted by Sam James on Dec 30 Donald Buczek <buczek () molgen mpg de> writes: The information is there: the Fix-Commit is one you can cherry-pick, the Fix-Commit also has a version after it, it's also on the e.g. release/2.44/master branch, and upstream have encouraged using that branch on a rolling basis (per-release) for a few cycles now in the announcements. (Vulnerable-Commit too has the first…",
-   "cves": []
-  },
-  {
-   "title": "Re: The GNU C Library security advisories update for 2026-12-08",
-   "link": "https://seclists.org/oss-sec/2026/q4/1397",
-   "published": "2026-12-30T21:29:44Z",
-   "updated": null,
-   "summary": "Posted by Donald Buczek on Dec 30 Just to avoid misunderstanding: I'm grateful that you've sent the id of the fix commit here! Again: Not aimed at author, just a general note. D.",
-   "cves": []
-  },
-  {
-   "title": "Re: The GNU C Library security advisories update for 2026-12-08",
-   "link": "https://seclists.org/oss-sec/2026/q4/1396",
-   "published": "2026-12-30T21:27:43Z",
-   "updated": null,
-   "summary": "Posted by Donald Buczek on Dec 30 I hate that nowadays everything assumes you are using a distribution. The report mentions several distribution versions but omits the basic information: which glibc releases are affected. The major vendors coordinate everything among themselves while the embargo is still active, yet upstream (glibc) doesn't even publish a release or a patch. If you are not using a…",
-   "cves": []
-  },
-  {
-   "title": "Re: CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
-   "link": "https://seclists.org/oss-sec/2026/q4/1395",
-   "published": "2026-12-30T06:02:42Z",
-   "updated": null,
-   "summary": "Posted by Solar Designer on Dec 29 Hi, Does triggering this issue require an IPv6 address to be configured and reachable, or can it be triggered via IPv4 as long as IPv6 is supported in the kernel (even if not configured)? Red Hat's current statement here: https://access.redhat.com/security/cve/cve-2026-157840 says \"The issue arises when IPv4 ICMP error routines process packets directed at IPv6 so…",
-   "cves": [
-    "CVE-2026-157840"
-   ]
-  },
-  {
-   "title": "Mojolicious for Perl (69 CVEs)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1394",
-   "published": "2026-12-30T01:53:49Z",
-   "updated": null,
-   "summary": "Posted by Robert Rothenberg on Dec 29 Mojolicious is a real-time web framework. CVE-2026-16483 Mojo::UserAgent versions before 9.55 for Perl do not apply max_response_size to decompressed content, allowing memory exhaustion via compressed responses CVE-2026-110272 Mojo::Message::Request versions before 9.51 for Perl remove a SCRIPT_NAME prefix from PATH_INFO under CGI and PSGI even if the server h…",
-   "cves": [
-    "CVE-2026-110272",
-    "CVE-2026-16483"
-   ]
   }
  ]
 }

@@ -8,12 +8,20 @@
  ],
  "covers": null,
  "source": "https://www.securityweek.com/feed/",
- "fetched_at": "2026-12-31T01:17:57Z",
+ "fetched_at": "2026-12-31T09:49:43Z",
  "status": "ok",
  "items_total": 10,
  "items_14d": 10,
- "newest": "2026-12-30T17:34:33Z",
+ "newest": "2026-12-31T08:33:19Z",
  "items": [
+  {
+   "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+   "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+   "published": "2026-12-31T08:33:19Z",
+   "updated": null,
+   "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
+   "cves": []
+  },
   {
    "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
    "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
@@ -84,14 +92,6 @@
    "published": "2026-12-29T10:50:00Z",
    "updated": null,
    "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
-   "cves": []
-  },
-  {
-   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-   "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-   "published": "2026-12-29T10:25:43Z",
-   "updated": null,
-   "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
    "cves": []
   }
  ]

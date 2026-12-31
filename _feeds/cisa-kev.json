@@ -9,7 +9,7 @@
  ],
  "covers": "CISA Known Exploited Vulnerabilities additions",
  "source": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
- "fetched_at": "2026-12-31T01:17:47Z",
+ "fetched_at": "2026-12-31T09:49:33Z",
  "status": "ok",
  "catalogVersion": "2026.12.30",
  "dateReleased": "2026-12-30T15:51:05.4745Z",
