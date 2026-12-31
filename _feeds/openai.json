@@ -8,10 +8,10 @@
  ],
  "covers": "OpenAI security news",
  "source": "https://openai.com/news/rss.xml",
- "fetched_at": "2026-12-31T13:24:15Z",
+ "fetched_at": "2026-12-31T18:06:32Z",
  "status": "ok",
  "items_total": 1492,
- "items_14d": 18,
+ "items_14d": 17,
  "newest": "2026-12-23T00:00:00Z",
  "items": [
   {
@@ -148,14 +148,6 @@
    "published": "2026-12-18T00:00:00Z",
    "updated": null,
    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-   "cves": []
-  },
-  {
-   "title": "Global post-election report",
-   "link": "https://openai.com/index/global-post-election-report",
-   "published": "2026-12-17T17:00:00Z",
-   "updated": null,
-   "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
    "cves": []
   }
  ]

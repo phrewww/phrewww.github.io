@@ -8,7 +8,7 @@
  ],
  "covers": "Palo Alto Networks security advisories",
  "source": "https://security.paloaltonetworks.com/rss.xml",
- "fetched_at": "2026-12-31T13:24:04Z",
+ "fetched_at": "2026-12-31T18:06:23Z",
  "status": "ok",
  "items_total": 25,
  "items_14d": 6,
@@ -44,13 +44,13 @@
    ]
   },
   {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+   "link": "https://security.paloaltonetworks.com/CVE-2026-0340",
    "published": "2026-12-19T00:20:00Z",
    "updated": null,
    "summary": "",
    "cves": [
-    "CVE-2026-0339"
+    "CVE-2026-0340"
    ]
   },
   {
@@ -64,13 +64,13 @@
    ]
   },
   {
-   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-0340",
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "link": "https://security.paloaltonetworks.com/CVE-2026-0339",
    "published": "2026-12-19T00:20:00Z",
    "updated": null,
    "summary": "",
    "cves": [
-    "CVE-2026-0340"
+    "CVE-2026-0339"
    ]
   }
  ]

@@ -8,10 +8,10 @@
  ],
  "covers": "Hugging Face blog",
  "source": "https://huggingface.co/blog/feed.xml",
- "fetched_at": "2026-12-31T13:24:15Z",
+ "fetched_at": "2026-12-31T18:06:33Z",
  "status": "ok",
  "items_total": 100,
- "items_14d": 5,
+ "items_14d": 4,
  "newest": "2026-12-21T18:12:39Z",
  "items": [
   {
@@ -42,14 +42,6 @@
    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
    "published": "2026-12-17T19:24:18Z",
-   "updated": null,
-   "summary": "",
-   "cves": []
-  },
-  {
-   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-   "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "published": "2026-12-17T17:52:43Z",
    "updated": null,
    "summary": "",
    "cves": []

@@ -9,12 +9,20 @@
  ],
  "covers": null,
  "source": "https://www.security.nl/rss/headlines.xml",
- "fetched_at": "2026-12-31T13:24:10Z",
+ "fetched_at": "2026-12-31T18:06:27Z",
  "status": "ok",
  "items_total": 50,
  "items_14d": 50,
- "newest": "2026-12-31T13:18:58Z",
+ "newest": "2026-12-31T13:45:21Z",
  "items": [
+  {
+   "title": "Odido opnieuw getroffen door datalek na hack van sollicitatiesysteem",
+   "link": "https://www.security.nl/posting/968227/Odido+opnieuw+getroffen+door+datalek+na+hack+van+sollicitatiesysteem?channel=rss",
+   "published": "2026-12-31T13:45:21Z",
+   "updated": null,
+   "summary": "Odido heeft opnieuw te maken gekregen met een datalek, nadat aanvallers wisten in te breken op het sollicitatiesysteem dat het ...",
+   "cves": []
+  },
   {
    "title": "Mozilla: 8 miljoen Europese Firefox-gebruikers dankzij keuzescherm DMA",
    "link": "https://www.security.nl/posting/968219/Mozilla%3A+8+miljoen+Europese+Firefox-gebruikers+dankzij+keuzescherm+DMA?channel=rss",
@@ -405,14 +413,6 @@
    "published": "2026-12-28T07:04:00Z",
    "updated": null,
    "summary": "Onderwijsplatform Blackboard, dat onder andere hogescholen en universiteiten gebruiken voor het aanbieden van lesmateriaal, is ...",
-   "cves": []
-  },
-  {
-   "title": "'Malafide NCSC-app fraudeert via NFC met betaalpas van slachtoffers'",
-   "link": "https://www.security.nl/posting/967518/%27Malafide+NCSC-app+fraudeert+via+NFC+met+betaalpas+van+slachtoffers%27?channel=rss",
-   "published": "2026-12-26T15:07:06Z",
-   "updated": null,
-   "summary": "De malafide app van het Nationaal Cyber Security Centrum (NCSC) waarvoor de Fraudehelpdesk laatst waarschuwde fraudeert via NFC ...",
    "cves": []
   }
  ]

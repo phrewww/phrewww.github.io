@@ -9,10 +9,10 @@
  ],
  "covers": "NCSC-NL beveiligingsadviezen",
  "source": "https://advisories.ncsc.nl/rss/advisories",
- "fetched_at": "2026-12-31T13:23:58Z",
+ "fetched_at": "2026-12-31T18:06:15Z",
  "status": "ok",
  "items_total": 25,
- "items_14d": 18,
+ "items_14d": 15,
  "newest": "2026-12-30T15:51:42Z",
  "items": [
   {
@@ -144,32 +144,6 @@
    "summary": "Ping Identity heeft een kwetsbaarheid verholpen in PingAM. De kwetsbaarheid treft standaard, niet-geharde self-hosted omgevingen van PingAM, waaronder standalone PingAM met PingIDM en ForgeOps-omgevingen, als self-service registratie in de top-level realm beschikbaar is gesteld. Het gaat om PingAM 7.0.0 tot en met 8.1.1. De kwetsbaarheid met kenmerk CVE-2026-133146 heeft een CVSS-score van 9.5 en …",
    "cves": [
     "CVE-2026-133146"
-   ]
-  },
-  {
-   "title": "NCSC-2026-0588 [1.00] [M/H] Kwetsbaarheden verholpen in PHP",
-   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0588",
-   "published": "2026-12-17T15:08:50Z",
-   "updated": null,
-   "summary": "De PHP-group heeft 15 kwetsbaarheden verholpen in PHP. De kwetsbaarheden treffen verschillende versies van PHP 8.2, 8.3, 8.4, 8.5 en 8.6. Van de 15 kwetsbaarheden heeft het PHP-ontwikkelteam er vijf als kritiek aangemerkt. De kwetsbaarheden hebben CVSS-basisscores variërend van 5.3 tot 9.3. Volgens de CVSS-vectoren kunnen alle 15 kwetsbaarheden via het netwerk worden misbruikt zonder vooraf vereis…",
-   "cves": []
-  },
-  {
-   "title": "NCSC-2026-0585 [1.02] [H/H] Kwetsbaarheden verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
-   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0585",
-   "published": "2026-12-17T14:12:53Z",
-   "updated": null,
-   "summary": "Cisco heeft vijf kwetsbaarheden verholpen in Cisco Secure Firewall Adaptive Security Appliance (ASA) en Secure Firewall Threat Defense (FTD). De kwetsbaarheden bevinden zich in de VPN-webserver en de authenticatiefunctionaliteit van Remote Access SSL VPN. Een kwaadwillende kan de kwetsbaarheden misbruiken om willekeurige code met rootrechten uit te voeren, authenticatie te omzeilen, VPN-sessies ov…",
-   "cves": []
-  },
-  {
-   "title": "NCSC-2026-0550 [1.01] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
-   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
-   "published": "2026-12-17T14:03:03Z",
-   "updated": null,
-   "summary": "Microsoft heeft kwetsbaarheden verholpen in .NET Framework en in de Windows HTTP.sys component. De kwetsbaarheid met kenmerk CVE-2026-142748 heeft een CVSS-score van 9.8 en betreft code-injectie binnen de dynamische compilatiefunctionaliteit van ASP.NET. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om willekeurige code uit te voeren op een kwetsbare IIS-server…",
-   "cves": [
-    "CVE-2026-142748"
    ]
   }
  ]

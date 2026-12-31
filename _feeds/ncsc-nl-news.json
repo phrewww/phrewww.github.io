@@ -8,10 +8,10 @@
  ],
  "covers": "NCSC-NL nieuws",
  "source": "https://feeds.ncsc.nl/nieuws.rss",
- "fetched_at": "2026-12-31T13:23:59Z",
+ "fetched_at": "2026-12-31T18:06:16Z",
  "status": "ok",
  "items_total": 452,
- "items_14d": 16,
+ "items_14d": 12,
  "newest": "2026-12-30T14:24:21Z",
  "items": [
   {
@@ -127,44 +127,6 @@
    "updated": null,
    "summary": "Momenteel zijn er oplichters actief die zich telefonisch voordoen als bankmedewerker en doorverwijzen naar een nagemaakte website van het Nationaal Cyber Security Centrum (NCSC). Het NCSC heeft hier aangifte van gedaan.",
    "cves": []
-  },
-  {
-   "title": "Meerdere kwetsbaarheden in PHP 8.2 t/m 8.6 met risico op misbruik",
-   "link": "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-php-82-tm-86-met-risico-op-misbruik",
-   "published": "2026-12-17T15:30:54Z",
-   "updated": null,
-   "summary": "Er zijn 15 kwetsbaarheden gevonden in PHP, een veelgebruikte programmeertaal voor websites. Deze kwetsbaarheden treffen de versies 8.2 tot en met 8.6 en hebben CVSS-scores tot 9,3, wat wijst op een hoog risico. De kans op misbruik wordt als middelmatig beoordeeld, maar de mogelijke schade is groot. Het NCSC adviseert om de beschikbare updates zo snel mogelijk te installeren om risico's te beperken…",
-   "cves": []
-  },
-  {
-   "title": "Casus: Microsoft .NET Framework (NemesIIS)",
-   "link": "https://www.ncsc.nl/alerts/casus-microsoft-net-framework-nemesiis",
-   "published": "2026-12-17T15:00:00Z",
-   "updated": null,
-   "summary": "Er is grootschalig misbruik van de kwetsbaarheid CVE-2026-142748. Ook is er een NemesIIS-worm waargenomen waardoor aanvallen ook vanuit gecompromitteerde systemen plaatsvinden. Om het risico te beperken moeten beide patches worden geïnstalleerd en servers worden herstart. Systemen die niet zijn geüpdatet moeten behandeld worden als gecompromitteerd en moeten worden onderzocht op misbruik. Het NCSC…",
-   "cves": [
-    "CVE-2026-142748"
-   ]
-  },
-  {
-   "title": "Kwetsbaarheid in Barracuda Email Security Gateway met actief misbruik",
-   "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-barracuda-email-security-gateway-met-actief-misbruik",
-   "published": "2026-12-17T13:39:02Z",
-   "updated": null,
-   "summary": "Er is een ernstige kwetsbaarheid gevonden in Barracuda Email Security Gateway met het kenmerk CVE-2026-151754. Deze kwetsbaarheid heeft een hoge risicoscore van 9,2 en wordt actief misbruikt. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de kans op misbruik en de mogelijke schade als groot. Het advies is om de beveiligingsupdates zo snel mogelijk te installeren en de toegang tot de webint…",
-   "cves": [
-    "CVE-2026-151754"
-   ]
-  },
-  {
-   "title": "Kwetsbaarheden in Cisco Secure Firewall ASA en FTD VPN-webservers",
-   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-cisco-secure-firewall-asa-en-ftd-vpn-webservers",
-   "published": "2026-12-17T13:26:12Z",
-   "updated": null,
-   "summary": "Er zijn vijf kwetsbaarheden gevonden in Cisco Secure Firewall Adaptive Security Appliance (ASA) en Threat Defense (FTD). De belangrijkste kwetsbaarheid heeft het nummer CVE-2026-131524 en een maximale CVSS-score van 10.0. Deze kwetsbaarheden kunnen zonder wachtwoord op afstand worden misbruikt en vormen een hoog risico voor organisaties.",
-   "cves": [
-    "CVE-2026-131524"
-   ]
   }
  ]
 }

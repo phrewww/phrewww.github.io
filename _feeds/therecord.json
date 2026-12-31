@@ -8,12 +8,36 @@
  ],
  "covers": "The Record",
  "source": "https://therecord.media/feed",
- "fetched_at": "2026-12-31T13:24:09Z",
+ "fetched_at": "2026-12-31T18:06:27Z",
  "status": "ok",
  "items_total": 5,
  "items_14d": 5,
- "newest": "2026-12-31T11:00:00Z",
+ "newest": "2026-12-31T14:37:00Z",
  "items": [
+  {
+   "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+   "link": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+   "published": "2026-12-31T14:37:00Z",
+   "updated": null,
+   "summary": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.",
+   "cves": []
+  },
+  {
+   "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+   "link": "https://therecord.media/france-cyberattacks-website-offline",
+   "published": "2026-12-31T14:15:00Z",
+   "updated": null,
+   "summary": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is disrupting public services.",
+   "cves": []
+  },
+  {
+   "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+   "link": "https://therecord.media/spain-football-rfef-cyberattack",
+   "published": "2026-12-31T13:15:00Z",
+   "updated": null,
+   "summary": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
+   "cves": []
+  },
   {
    "title": "European banks shut off online services as cyberattacks surge",
    "link": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
@@ -28,30 +52,6 @@
    "published": "2026-12-30T22:00:00Z",
    "updated": null,
    "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
-   "cves": []
-  },
-  {
-   "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
-   "link": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
-   "published": "2026-12-30T20:52:00Z",
-   "updated": null,
-   "summary": "A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.",
-   "cves": []
-  },
-  {
-   "title": "Rhode Island cancels New Year court dates after cyberattack",
-   "link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
-   "published": "2026-12-30T19:55:00Z",
-   "updated": null,
-   "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
-   "cves": []
-  },
-  {
-   "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
-   "link": "https://therecord.media/singapore-cyberattacks-hiv-ai",
-   "published": "2026-12-30T18:30:00Z",
-   "updated": null,
-   "summary": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
    "cves": []
   }
  ]
