@@ -8,10 +8,10 @@
  ],
  "covers": "NCSC-NL nieuws",
  "source": "https://feeds.ncsc.nl/nieuws.rss",
- "fetched_at": "2026-12-31T09:49:34Z",
+ "fetched_at": "2026-12-31T13:23:59Z",
  "status": "ok",
  "items_total": 452,
- "items_14d": 18,
+ "items_14d": 16,
  "newest": "2026-12-30T14:24:21Z",
  "items": [
   {
@@ -165,22 +165,6 @@
    "cves": [
     "CVE-2026-131524"
    ]
-  },
-  {
-   "title": "Hoge druk op incidentresponscapaciteit door AI",
-   "link": "https://www.ncsc.nl/nieuws/hoge-druk-op-incidentresponscapaciteit-door-ai",
-   "published": "2026-12-17T13:01:53Z",
-   "updated": null,
-   "summary": "Door de opkomst van kunstmatige intelligentie (AI) is er een sterke stijging in het aantal datalekken door cyberaanvallen. Mede daardoor hebben incidentresponsbedrijven (bedrijven die organisaties in Nederland helpen om tijdens een cyberincident passend te reageren) het zeer druk.",
-   "cves": []
-  },
-  {
-   "title": "NCSC Flash-reports: cyberinformatie nu breed beschikbaar",
-   "link": "https://www.ncsc.nl/nieuws/ncsc-flash-reports-cyberinformatie-nu-breed-beschikbaar",
-   "published": "2026-12-17T11:57:40Z",
-   "updated": null,
-   "summary": "In onze Flash-reports lees je actuele en toegankelijke dreigingsinformatie én welke acties je kunt ondernemen. Tot nu toe was deze informatie niet vrij beschikbaar, maar vanaf vandaag zijn de meeste Flash-reports TLP:CLEAR. Dit betekent dat je ze vrij kunt delen.",
-   "cves": []
   }
  ]
 }

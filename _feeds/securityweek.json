@@ -8,12 +8,38 @@
  ],
  "covers": null,
  "source": "https://www.securityweek.com/feed/",
- "fetched_at": "2026-12-31T09:49:43Z",
+ "fetched_at": "2026-12-31T13:24:09Z",
  "status": "ok",
  "items_total": 10,
  "items_14d": 10,
- "newest": "2026-12-31T08:33:19Z",
+ "newest": "2026-12-31T10:47:21Z",
  "items": [
+  {
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+   "published": "2026-12-31T10:47:21Z",
+   "updated": null,
+   "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWeek .",
+   "cves": []
+  },
+  {
+   "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+   "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+   "published": "2026-12-31T10:30:44Z",
+   "updated": null,
+   "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
+   "cves": [
+    "CVE-2026-149566"
+   ]
+  },
+  {
+   "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+   "published": "2026-12-31T10:11:07Z",
+   "updated": null,
+   "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
+   "cves": []
+  },
   {
    "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
    "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
@@ -68,30 +94,6 @@
    "published": "2026-12-29T17:58:28Z",
    "updated": null,
    "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
-   "cves": []
-  },
-  {
-   "title": "CISO Conversations: James Blake, CISO of CISOs",
-   "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-   "published": "2026-12-29T13:02:30Z",
-   "updated": null,
-   "summary": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
-   "cves": []
-  },
-  {
-   "title": "Red Hat Investigating Ansible Galaxy Hack",
-   "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-   "published": "2026-12-29T13:00:19Z",
-   "updated": null,
-   "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
-   "cves": []
-  },
-  {
-   "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-   "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-   "published": "2026-12-29T10:50:00Z",
-   "updated": null,
-   "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
    "cves": []
   }
  ]

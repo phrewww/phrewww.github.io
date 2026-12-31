@@ -9,10 +9,10 @@
  ],
  "covers": "NCSC-NL beveiligingsadviezen",
  "source": "https://advisories.ncsc.nl/rss/advisories",
- "fetched_at": "2026-12-31T09:49:33Z",
+ "fetched_at": "2026-12-31T13:23:58Z",
  "status": "ok",
  "items_total": 25,
- "items_14d": 19,
+ "items_14d": 18,
  "newest": "2026-12-30T15:51:42Z",
  "items": [
   {
@@ -170,16 +170,6 @@
    "summary": "Microsoft heeft kwetsbaarheden verholpen in .NET Framework en in de Windows HTTP.sys component. De kwetsbaarheid met kenmerk CVE-2026-142748 heeft een CVSS-score van 9.8 en betreft code-injectie binnen de dynamische compilatiefunctionaliteit van ASP.NET. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om willekeurige code uit te voeren op een kwetsbare IIS-server…",
    "cves": [
     "CVE-2026-142748"
-   ]
-  },
-  {
-   "title": "NCSC-2026-0587 [1.00] [H/H] Kwetsbaarheid verholpen in Barracuda Email Security Gateway",
-   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0587",
-   "published": "2026-12-17T13:01:13Z",
-   "updated": null,
-   "summary": "Barracuda heeft een kritieke kwetsbaarheid verholpen in Barracuda Email Security Gateway (ESG). De kwetsbaarheid treft firmwareversies 9.4.x en ouder. Barracuda heeft succesvol misbruik van de kwetsbaarheid waargenomen op een beperkt aantal ESG-appliances. De kwetsbaarheid met kenmerk CVE-2026-151754, met CVSS-score 9.2, betreft OS-command-injectie in de webinterface van ESG. Een kwaadwillende kan…",
-   "cves": [
-    "CVE-2026-151754"
    ]
   }
  ]

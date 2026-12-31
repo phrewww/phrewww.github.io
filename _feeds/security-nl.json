@@ -9,16 +9,56 @@
  ],
  "covers": null,
  "source": "https://www.security.nl/rss/headlines.xml",
- "fetched_at": "2026-12-31T09:49:43Z",
+ "fetched_at": "2026-12-31T13:24:10Z",
  "status": "ok",
  "items_total": 50,
  "items_14d": 50,
- "newest": "2026-12-31T09:41:17Z",
+ "newest": "2026-12-31T13:18:58Z",
  "items": [
   {
-   "title": "Franse minister meldt hack van rijbewijzensysteem: 'Geen gegevens stolen'",
-   "link": "https://www.security.nl/posting/968148/Franse+minister+meldt+hack+van+rijbewijzensysteem%3A+%27Geen+gegevens+stolen%27?channel=rss",
-   "published": "2026-12-31T09:41:17Z",
+   "title": "Mozilla: 8 miljoen Europese Firefox-gebruikers dankzij keuzescherm DMA",
+   "link": "https://www.security.nl/posting/968219/Mozilla%3A+8+miljoen+Europese+Firefox-gebruikers+dankzij+keuzescherm+DMA?channel=rss",
+   "published": "2026-12-31T13:18:58Z",
+   "updated": null,
+   "summary": "Het scherm dat partijen als Apple en Google als gevolg van de Europese DMA-wet aan gebruikers moeten tonen voor het kiezen van ...",
+   "cves": []
+  },
+  {
+   "title": "Belgisch Centrum voor Cybersecurity krijgt 5 miljoen euro extra budget",
+   "link": "https://www.security.nl/posting/968216/Belgisch+Centrum+voor+Cybersecurity+krijgt+5+miljoen+euro+extra+budget?channel=rss",
+   "published": "2026-12-31T12:48:01Z",
+   "updated": null,
+   "summary": "Het Centrum voor Cybersecurity België (CCB) krijgt voor de strijd tegen cybercrime vijf miljoen euro extra budget. Daarnaast ...",
+   "cves": []
+  },
+  {
+   "title": "Zalando, Pearle en Marktplaats stoppen met verkoop Meta-camerabril",
+   "link": "https://www.security.nl/posting/968211/Zalando%2C+Pearle+en+Marktplaats+stoppen+met+verkoop+Meta-camerabril?channel=rss",
+   "published": "2026-12-31T12:27:25Z",
+   "updated": null,
+   "summary": "Zalando, Pearle, GrandOptical, de Bijenkorf en Marktplaats hebben besloten om met de verkoop van de Meta-camerabril in ...",
+   "cves": []
+  },
+  {
+   "title": "DNB: cyberincidenten bij banken hebben verschillende oorzaken",
+   "link": "https://www.security.nl/posting/968208/DNB%3A+cyberincidenten+bij+banken+hebben+verschillende+oorzaken?channel=rss",
+   "published": "2026-12-31T12:06:02Z",
+   "updated": null,
+   "summary": "De cyberincidenten waar verschillende Nederlandse banken door zijn getroffen hebben voor zover bekend verschillende oorzaken, ...",
+   "cves": []
+  },
+  {
+   "title": "'WhatsApp ondermijnt end-to-end encryptie met verzamelen van metadata'",
+   "link": "https://www.security.nl/posting/968161/%27WhatsApp+ondermijnt+end-to-end+encryptie+met+verzamelen+van+metadata%27?channel=rss",
+   "published": "2026-12-31T10:09:00Z",
+   "updated": null,
+   "summary": "WhatsApp ondermijnt de end-to-end encryptie van de eigen chatapp door alle metadata die het verzamelt, zo claimt ...",
+   "cves": []
+  },
+  {
+   "title": "Franse minister meldt hack van rijbewijzensysteem: 'Geen gegevens gestolen'",
+   "link": "https://www.security.nl/posting/968148/Franse+minister+meldt+hack+van+rijbewijzensysteem%3A+%27Geen+gegevens+gestolen%27?channel=rss",
+   "published": "2026-12-31T09:41:00Z",
    "updated": null,
    "summary": "Aanvallers zijn erin geslaagd om in te breken op het Franse rijbewijzensysteem, zo heeft de Franse minister van Binnenlandse ...",
    "cves": []
@@ -373,46 +413,6 @@
    "published": "2026-12-26T15:07:06Z",
    "updated": null,
    "summary": "De malafide app van het Nationaal Cyber Security Centrum (NCSC) waarvoor de Fraudehelpdesk laatst waarschuwde fraudeert via NFC ...",
-   "cves": []
-  },
-  {
-   "title": "Apple-lek maakt zero-click-aanval via AirDrop mogelijk",
-   "link": "https://www.security.nl/posting/967512/Apple-lek+maakt+zero-click-aanval+via+AirDrop+mogelijk?channel=rss",
-   "published": "2026-12-26T14:39:12Z",
-   "updated": null,
-   "summary": "Een kwetsbaarheid in iOS en macOS maakt een zero-click-aanval via AirDrop mogelijk, ook als gebruikers AirDrop hebben ingesteld ...",
-   "cves": []
-  },
-  {
-   "title": "Consumentenbond: 'Verbod Meta-camerabril fantastisch nieuws voor samenleving'",
-   "link": "https://www.security.nl/posting/967509/Consumentenbond%3A+%27Verbod+Meta-camerabril+fantastisch+nieuws+voor+samenleving%27?channel=rss",
-   "published": "2026-12-26T14:17:28Z",
-   "updated": null,
-   "summary": "Het verbod op camerabrillen van Meta is fantastisch nieuws voor de samenleving, zo reageert de Consumentenbond op de uitspraak ...",
-   "cves": []
-  },
-  {
-   "title": "Coinbase meldt diefstal van 'corporate cash' via bug in platform",
-   "link": "https://www.security.nl/posting/967507/Coinbase+meldt+diefstal+van+%27corporate+cash%27+via+bug+in+platform?channel=rss",
-   "published": "2026-12-26T14:08:23Z",
-   "updated": null,
-   "summary": "Aanvallers zijn erin geslaagd om bij cryptobeurs Coinbase een niet nader genoemd bedrag aan 'corporate cash' te stelen. Dat ...",
-   "cves": []
-  },
-  {
-   "title": "Achmea, Menzis en DELA waarschuwen 350.000 klanten voor datalek",
-   "link": "https://www.security.nl/posting/967502/Achmea%2C+Menzis+en+DELA+waarschuwen+350_000+klanten+voor+datalek?channel=rss",
-   "published": "2026-12-26T13:50:01Z",
-   "updated": null,
-   "summary": "Verzekeringsmaatschappen Achmea, Menzis en DELA hebben 350.000 klanten gewaarschuwd voor een datalek, nadat er een hack bij ...",
-   "cves": []
-  },
-  {
-   "title": "Microsoft waarschuwt voor Windows SMB-lek, werkt aan beveiligingsupdate",
-   "link": "https://www.security.nl/posting/967360/Microsoft+waarschuwt+voor+Windows+SMB-lek%2C+werkt+aan+beveiligingsupdate?channel=rss",
-   "published": "2026-12-24T11:28:03Z",
-   "updated": null,
-   "summary": "Microsoft waarschuwt voor een kwetsbaarheid in de SMB-implementatie in Windows en werkt aan een beveiligingsupdate. Wanneer de ...",
    "cves": []
   }
  ]
