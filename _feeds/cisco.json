@@ -8,10 +8,10 @@
  ],
  "covers": "Cisco security advisories",
  "source": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
- "fetched_at": "2026-12-31T18:06:21Z",
+ "fetched_at": "2026-12-31T23:52:30Z",
  "status": "ok",
  "items_total": 50,
- "items_14d": 2,
+ "items_14d": 1,
  "newest": "2026-12-21T21:31:42Z",
  "items": [
   {
@@ -23,14 +23,6 @@
    "cves": [
     "CVE-2026-113425"
    ]
-  },
-  {
-   "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
-   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1",
-   "published": "2026-12-17T19:43:20Z",
-   "updated": null,
-   "summary": "Multiple vulnerabilities in the remote access SSL VPN feature of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to bypass authentication and obtain a valid VPN connection. For more information about these vulnerabilities, see the Details section of this advisory. Cisco has rele…",
-   "cves": []
   }
  ]
 }

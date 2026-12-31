@@ -9,12 +9,20 @@
  ],
  "covers": null,
  "source": "https://www.bleepingcomputer.com/feed/",
- "fetched_at": "2026-12-31T18:06:27Z",
+ "fetched_at": "2026-12-31T23:52:36Z",
  "status": "ok",
  "items_total": 15,
  "items_14d": 15,
- "newest": "2026-12-31T16:14:11Z",
+ "newest": "2026-12-31T20:56:54Z",
  "items": [
+  {
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "published": "2026-12-31T20:56:54Z",
+   "updated": null,
+   "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+   "cves": []
+  },
   {
    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
    "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
@@ -128,14 +136,6 @@
    "cves": [
     "CVE-2026-81735"
    ]
-  },
-  {
-   "title": "Wyoming declares state of emergency after flood of cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-   "published": "2026-12-29T16:32:43Z",
-   "updated": null,
-   "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
-   "cves": []
   }
  ]
 }

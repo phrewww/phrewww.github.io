@@ -8,12 +8,20 @@
  ],
  "covers": "Hugging Face blog",
  "source": "https://huggingface.co/blog/feed.xml",
- "fetched_at": "2026-12-31T18:06:33Z",
+ "fetched_at": "2026-12-31T23:52:40Z",
  "status": "ok",
  "items_total": 100,
  "items_14d": 4,
- "newest": "2026-12-21T18:12:39Z",
+ "newest": "2026-12-30T00:00:00Z",
  "items": [
+  {
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "link": "https://huggingface.co/blog/agentic-resource-discovery",
+   "published": "2026-12-30T00:00:00Z",
+   "updated": null,
+   "summary": "",
+   "cves": []
+  },
   {
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -34,14 +42,6 @@
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
    "published": "2026-12-18T00:00:00Z",
-   "updated": null,
-   "summary": "",
-   "cves": []
-  },
-  {
-   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-   "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "published": "2026-12-17T19:24:18Z",
    "updated": null,
    "summary": "",
    "cves": []

@@ -9,12 +9,128 @@
  ],
  "covers": "oss-security mailing list",
  "source": "https://seclists.org/rss/oss-sec.rss",
- "fetched_at": "2026-12-31T18:06:23Z",
+ "fetched_at": "2026-12-31T23:52:32Z",
  "status": "ok",
  "items_total": 15,
  "items_14d": 15,
- "newest": "2026-12-31T08:14:25Z",
+ "newest": "2026-12-31T21:37:14Z",
  "items": [
+  {
+   "title": "Qt 5.9 to 6.12.1: TLS certificate check can be bypassed for IPv6 addresses",
+   "link": "https://seclists.org/oss-sec/2026/q4/1425",
+   "published": "2026-12-31T21:37:14Z",
+   "updated": null,
+   "summary": "Posted by Mohammed al-Ramadany on Dec 31 Hello, when a Qt program connects to an IPv6 address, somebody on the network path can pose as the server. Qt 5.9 to 6.12.1 are affected. There is no fix yet, but a patch is attached. All they need is a certificate for an IPv6 address of their own, with that address in the CN. GlobalSign, DigiCert and SSL.com issue such certificates, one of each is attached…",
+   "cves": []
+  },
+  {
+   "title": "gst123 0.1.3 through 0.5.0: stack-based buffer overflow in HTTP playlist handling",
+   "link": "https://seclists.org/oss-sec/2026/q4/1424",
+   "published": "2026-12-31T21:35:14Z",
+   "updated": null,
+   "summary": "Posted by Stefan Westerfeld on Dec 31 Hi! I'm the upstream maintainer of gst123. I've released gst123 0.5.1 and 1.0.0, which both fix a security vulnerability affecting gst123 versions 0.1.3 through 0.5.0. A stack-based buffer overflow in HTTP response parsing allows a malicious server, or an attacker able to modify network traffic, to crash gst123 and potentially execute arbitrary code when a use…",
+   "cves": []
+  },
+  {
+   "title": "Fwd: Security vulnerabilities fixed in WeeChat 4.10.7",
+   "link": "https://seclists.org/oss-sec/2026/q4/1423",
+   "published": "2026-12-31T21:33:17Z",
+   "updated": null,
+   "summary": "Posted by Sam James on Dec 31 -------------------- Start of forwarded message -------------------- Date: Thu, 31 Dec 2026 14:17:12 +0100 From: Sébastien Helleu <flashcode () flashtux org> To: weechat-security () nongnu org Subject: Security vulnerabilities fixed in WeeChat 4.10.7 Hi all, 32 security vulnerabilities have been fixed in WeeChat 4.10.7, which was released on December 31, 2026: - WSA-2…",
+   "cves": []
+  },
+  {
+   "title": "Cpanel-JSON-XS for Perl (23 CVEs)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1422",
+   "published": "2026-12-31T21:31:16Z",
+   "updated": null,
+   "summary": "Posted by Stig Palmquist on Dec 31 CVE-2026-130881 Cpanel::JSON::XS versions from 3.0103 before 4.82 for Perl read outside the incremental buffer when the saved parse position underflows in incr_parse CVE-2026-130882 Cpanel::JSON::XS versions from 4.13 before 4.82 for Perl write past the output buffer when encoding an integer as JSON_TYPE_FLOAT with allow_bignum in encode_sv CVE-2026-130883 Cpanel…",
+   "cves": [
+    "CVE-2026-130881",
+    "CVE-2026-130882",
+    "CVE-2026-130883"
+   ]
+  },
+  {
+   "title": "libnet for Perl (6 CVEs)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1421",
+   "published": "2026-12-31T21:29:04Z",
+   "updated": null,
+   "summary": "Posted by Stig Palmquist on Dec 31 CVE-2026-93469 Net::Cmd versions before 3.16 for Perl buffer server responses of any size in memory CVE-2026-140091 Net::FTP versions before 3.18 for Perl accept an active mode data connection from any peer CVE-2026-160808 Net::FTP versions from 1.28 before 3.19 for Perl accept plaintext replies sent before the TLS handshake as TLS replies in starttls CVE-2026-16…",
+   "cves": [
+    "CVE-2026-140091",
+    "CVE-2026-160808",
+    "CVE-2026-93469"
+   ]
+  },
+  {
+   "title": "CVE-2026-162426: Data::Dig versions before 1.001 for Perl allow a step that names a package to call any loaded function or CORE builtin in dig and dig_m",
+   "link": "https://seclists.org/oss-sec/2026/q4/1420",
+   "published": "2026-12-31T21:27:09Z",
+   "updated": null,
+   "summary": "Posted by Robert Rothenberg on Dec 31 ======================================================================== CVE-2026-162426 CPAN Security Group ======================================================================== CVE ID: CVE-2026-162426 Distribution: Data-Dig Versions: before 1.001 MetaCPAN: https://metacpan.org/dist/Data-Dig VCS Repo: ...",
+   "cves": [
+    "CVE-2026-162426"
+   ]
+  },
+  {
+   "title": "Re: CVE-2026-162488: Time::Local versions before 1.37 for Perl return a wrong epoch for a valid date after a call with an out-of-range or fractional year poisons the day count cache",
+   "link": "https://seclists.org/oss-sec/2026/q4/1419",
+   "published": "2026-12-31T21:25:28Z",
+   "updated": null,
+   "summary": "Posted by Robert Rothenberg on Dec 31 Note updated distribution and workarounds below. ======================================================================== CVE-2026-162488 CPAN Security Group ======================================================================== CVE ID: CVE-2026-162488 Distribution: Time-Local Versions: before 1.37 MetaCPAN: ...",
+   "cves": [
+    "CVE-2026-162488"
+   ]
+  },
+  {
+   "title": "CVE-2026-162488: Time::Local versions before 1.37 for Perl return a wrong epoch for a valid date after a call with an out-of-range or fractional year poisons the day count cache",
+   "link": "https://seclists.org/oss-sec/2026/q4/1418",
+   "published": "2026-12-31T21:23:43Z",
+   "updated": null,
+   "summary": "Posted by Robert Rothenberg on Dec 31 ======================================================================== CVE-2026-162488 CPAN Security Group ======================================================================== CVE ID: CVE-2026-162488 Distribution: Time-Local Versions: before 1.37 MetaCPAN: https://metacpan.org/dist/Time-Local VCS Repo: ...",
+   "cves": [
+    "CVE-2026-162488"
+   ]
+  },
+  {
+   "title": "JSON::PP versions before 4.19 for Perl (7 CVEs)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1417",
+   "published": "2026-12-31T21:21:54Z",
+   "updated": null,
+   "summary": "Posted by Stig Palmquist on Dec 31 CVE-2026-118860 JSON::PP versions from 3.99_01 before 4.19 for Perl let input chunking change the decoded value of top-level numbers in incr_parse CVE-2026-118861 JSON::PP versions before 4.19 for Perl allow memory exhaustion by encoding exponent notation as full decimal digits under allow_bignum CVE-2026-118862 JSON::PP versions from 3.99_01 before 4.19 for Perl…",
+   "cves": [
+    "CVE-2026-118860",
+    "CVE-2026-118861",
+    "CVE-2026-118862"
+   ]
+  },
+  {
+   "title": "[NotCVE-2026-0022] oFono 1.22 through 2.19 MBIM command_read_handler Heap-based Buffer Overflow Allows Code Execution via Malicious MBIM Device",
+   "link": "https://seclists.org/oss-sec/2026/q4/1416",
+   "published": "2026-12-31T21:19:55Z",
+   "updated": null,
+   "summary": "Posted by advisories on Dec 31 ---------------------------------------------------------------------------- NotCVE Advisory — NotCVE-2026-0022 ---------------------------------------------------------------------------- [-] Summary: A heap-based buffer overflow exists in command_read_handler() of the MBIM modem driver (drivers/mbimmodem/mbim.c) in oFono. A device that presents itself as an MBIM mo…",
+   "cves": [
+    "CVE-2026-0022"
+   ]
+  },
+  {
+   "title": "Re: US Government advisory on cryptographic algorithms",
+   "link": "https://seclists.org/oss-sec/2026/q4/1415",
+   "published": "2026-12-31T21:18:00Z",
+   "updated": null,
+   "summary": "Posted by Steffen Nurpmeso on Dec 31 Alan Coopersmith wrote in <aa240249-5fd3-4ece-93bc-602b0af5d357 () oracle com>: |[While the below is not about a specific piece of open source software, | since it involves algorithms implemented by a fair number of open source | cryptography providers, and used by an even larger number of open source | cryptography consumers, I believe it's on topic here - but…",
+   "cves": []
+  },
+  {
+   "title": "US Government advisory on cryptographic algorithms",
+   "link": "https://seclists.org/oss-sec/2026/q4/1414",
+   "published": "2026-12-31T18:26:36Z",
+   "updated": null,
+   "summary": "Posted by Alan Coopersmith on Dec 31 [While the below is not about a specific piece of open source software, since it involves algorithms implemented by a fair number of open source cryptography providers, and used by an even larger number of open source cryptography consumers, I believe it's on topic here - but please don't bring tangents on how these issues were disclosed in general or other imp…",
+   "cves": []
+  },
   {
    "title": "Re: NoisyTCP — CVE-2026-99288 (Was Re: [oss-security] Backports available - cBPF JIT spray hardening)",
    "link": "https://seclists.org/oss-sec/2026/q4/1413",
@@ -39,119 +155,6 @@
    "published": "2026-12-31T04:35:06Z",
    "updated": null,
    "summary": "Posted by Alan Coopersmith on Dec 30 https://github.com/lz4/lz4/releases/tag/v1.12.0 states:",
-   "cves": []
-  },
-  {
-   "title": "Re: NoisyTCP — CVE-2026-99288 (Was Re: [oss-security] Backports available - cBPF JIT spray hardening)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1410",
-   "published": "2026-12-31T04:30:38Z",
-   "updated": null,
-   "summary": "Posted by Jose R Rodriguez on Dec 30 Fact is there are no reiser4 patches for 6.x.y, much less 7.x.y. Accordingly, looking at 5.15.227 LTS even CVE-2026-157840 \"ConfusedTCP\" has not made it yet. Thus, I have, as well, backported a patch to address referenced vulnerability (as I have resources online running LTS): From 8154a65d7b126d62d20bb6d92ee472979e3820cd Mon Sep 17 00:00:00 2001 From: Metztli …",
-   "cves": [
-    "CVE-2026-157840",
-    "CVE-2026-99288"
-   ]
-  },
-  {
-   "title": "Re: The GNU C Library security advisories update for 2026-12-08",
-   "link": "https://seclists.org/oss-sec/2026/q4/1409",
-   "published": "2026-12-31T02:40:01Z",
-   "updated": null,
-   "summary": "Posted by Steffen Nurpmeso on Dec 30 Collin Funk wrote in <m17bgqo1eu.fsf () gmail com>: |Donald Buczek <buczek () molgen mpg de> writes: |> I hate that nowadays everything assumes you are using a distribution. |> The report mentions several distribution versions but omits the basic |> information: which glibc releases are affected. The major vendors |> coordinate everything among themselves while…",
-   "cves": []
-  },
-  {
-   "title": "Re: The GNU C Library security advisories update for 2026-12-08",
-   "link": "https://seclists.org/oss-sec/2026/q4/1408",
-   "published": "2026-12-30T22:38:37Z",
-   "updated": null,
-   "summary": "Posted by Collin Funk on Dec 30 Donald Buczek <buczek () molgen mpg de> writes: I don't really understand the criticism here. If every package were required to be released whenever a vulnerability was discovered, the cadence would be unsustainable, especially in current year. Maybe it would be possible for certain severe vulnerabilities, but then inevitably someone will be unhappy when they consid…",
-   "cves": []
-  },
-  {
-   "title": "Re: The GNU C Library security advisories update for 2026-12-08",
-   "link": "https://seclists.org/oss-sec/2026/q4/1407",
-   "published": "2026-12-30T21:49:24Z",
-   "updated": null,
-   "summary": "Posted by Siddhesh Poyarekar on Dec 30 I'm not sure I understand the problem you're trying to express; the announcement I sent out was on 8-Dec-2026, here[1] as well as on libc-announce[2] and the advisory we published has all of the information you claim is missing. Is there something I've misunderstood in your complaint? I'd like to understand so that I can fix it in our future advisories. Thank…",
-   "cves": []
-  },
-  {
-   "title": "CVE-2026-126372: Vvveb <= 1.0.8.6: incomplete CVE-2026-41934 fix (vciy-2026-0009)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1406",
-   "published": "2026-12-30T21:47:03Z",
-   "updated": null,
-   "summary": "Posted by Jonathan Corners on Dec 30 Advisory ID: vciy-2026-0009 Assigned CVE: CVE-2026-126372 ( https://www.google.com/url?q=https://vciy.com/cve/CVE-2026-126372&source=gmail&ust=1798734236813000&sa=E ) Vendor advisory: GHSA-7h6v-ww3f-24pp Canonical URL: https://www.google.com/url?q=https://vciy.com/advisories/vciy-2026-0009&source=gmail&ust=1798734236813000&sa=E Technical analysis:...",
-   "cves": [
-    "CVE-2026-126372",
-    "CVE-2026-41934"
-   ]
-  },
-  {
-   "title": "rustypaste <= 0.18.1: incomplete fix for CVE-2026-90774 and sibling path traversal (fixed in v0.18.2, vciy-2026-0001)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1405",
-   "published": "2026-12-30T21:45:09Z",
-   "updated": null,
-   "summary": "Posted by Jonathan Corners on Dec 30 Advisory ID: vciy-2026-0001 Canonical URL: https://www.google.com/url?q=https://vciy.com/advisories/vciy-2026-0001&source=gmail&ust=1798734237289000&sa=E Technical analysis: https://www.google.com/url?q=https://vciy.com/articles/sibling-handlers-incomplete-cve-fixes&source=gmail&ust=1798734237289000&sa=E Related CVE: CVE-2026-90774 (...",
-   "cves": [
-    "CVE-2026-90774"
-   ]
-  },
-  {
-   "title": "Nightingale <= v9.3.0: unauthenticated OpenSearch proxy routes and dashboard annotations (vciy-2026-0004)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1404",
-   "published": "2026-12-30T21:43:11Z",
-   "updated": null,
-   "summary": "Posted by Jonathan Corners on Dec 30 Advisory ID: vciy-2026-0004 Canonical URL: https://www.google.com/url?q=https://vciy.com/advisories/vciy-2026-0004&source=gmail&ust=1798734238248000&sa=E Related CVE: CVE-2026-58167 ( https://www.google.com/url?q=https://vciy.com/cve/CVE-2026-58167&source=gmail&ust=1798734238248000&sa=E ) Upstream project: https://www.google.com/url?q=https://github.com/ccfos/n…",
-   "cves": [
-    "CVE-2026-58167"
-   ]
-  },
-  {
-   "title": "Modoboa < 2.12.0: incomplete CVE-2026-56780 fix (vciy-2026-0005)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1403",
-   "published": "2026-12-30T21:41:16Z",
-   "updated": null,
-   "summary": "Posted by Jonathan Corners on Dec 30 Advisory ID: vciy-2026-0005 Canonical URL: https://www.google.com/url?q=https://vciy.com/advisories/vciy-2026-0005&source=gmail&ust=1798734237740000&sa=E Technical analysis: https://www.google.com/url?q=https://vciy.com/articles/cve-2026-56780-modoboa-drf-viewset-bypass-teardown&source=gmail&ust=1798734237740000&sa=E ...",
-   "cves": [
-    "CVE-2026-56780"
-   ]
-  },
-  {
-   "title": "CVE-2026-141983: CordysCRM <= v1.9.7: incomplete CVE-2026-108692 fix in ModuleFieldController (vciy-2026-0006)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1402",
-   "published": "2026-12-30T21:39:16Z",
-   "updated": null,
-   "summary": "Posted by Jonathan Corners on Dec 30 Advisory ID: vciy-2026-0006 Assigned CVE: CVE-2026-141983 (covers Finding 2 getSourceRefDetail; Findings 1 and 3 remain unassigned) Canonical URL: https://www.google.com/url?q=https://vciy.com/advisories/vciy-2026-0006&source=gmail&ust=1798734238704000&sa=E Related CVE: CVE-2026-108692 ( https://www.google.com/url?q=https://vciy.com/cve/CVE-2026-108692&source=g…",
-   "cves": [
-    "CVE-2026-108692",
-    "CVE-2026-141983"
-   ]
-  },
-  {
-   "title": "CVE-2026-160795 SOGo/SOPE web server path traversal allows unauthenticated file read",
-   "link": "https://seclists.org/oss-sec/2026/q4/1401",
-   "published": "2026-12-30T21:37:14Z",
-   "updated": null,
-   "summary": "Posted by Alexander Bochmann on Dec 30 Hi - not affiliated with either of the projects nor bug discovery, just writing here for some more visibility. SOGo is a webmail / calendar / contacts application that also provides CalDAV and CardDAV sync. Two days ago, the Mailcow project discovered that a vulnerability in the SOGo SOPE framework was actively used in attacks. They identified a fix in the SO…",
-   "cves": [
-    "CVE-2026-160795"
-   ]
-  },
-  {
-   "title": "Re: The GNU C Library security advisories update for 2026-12-08",
-   "link": "https://seclists.org/oss-sec/2026/q4/1400",
-   "published": "2026-12-30T21:35:16Z",
-   "updated": null,
-   "summary": "Posted by Donald Buczek on Dec 30 We just packaged upstream master which includes the fix for our inhouse systems. These are not unsolvable problems. But looking at the fact, that this is a glibc problem I think it is a bit disappointing that there is nothing (yet) on < https://sourceware.org/glibc/ > and the suggestion on the authors website is \"Update glibc using your distribution’s package mana…",
-   "cves": []
-  },
-  {
-   "title": "Re: The GNU C Library security advisories update for 2026-12-08",
-   "link": "https://seclists.org/oss-sec/2026/q4/1399",
-   "published": "2026-12-30T21:33:22Z",
-   "updated": null,
-   "summary": "Posted by Sam James on Dec 30 Sam James <sam () gentoo org> writes: The format does allow Fix-Commits for each branch but I think at the time Sid sent this, it wasn't yet backported to the various branches.",
    "cves": []
   }
  ]

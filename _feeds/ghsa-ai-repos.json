@@ -8,7 +8,7 @@
  ],
  "covers": "GitHub security advisories of major AI projects",
  "source": "vllm-project/vllm, langchain-ai/langchain, ollama/ollama, BerriAI/litellm, ggml-org/llama.cpp, run-llama/llama_index, modelcontextprotocol/servers",
- "fetched_at": "2026-12-31T18:06:28Z",
+ "fetched_at": "2026-12-31T23:52:37Z",
  "status": "ok",
  "items_total": 112,
  "items_14d": 23,

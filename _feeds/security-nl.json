@@ -9,12 +9,20 @@
  ],
  "covers": null,
  "source": "https://www.security.nl/rss/headlines.xml",
- "fetched_at": "2026-12-31T18:06:27Z",
+ "fetched_at": "2026-12-31T23:52:36Z",
  "status": "ok",
  "items_total": 50,
  "items_14d": 50,
- "newest": "2026-12-31T13:45:21Z",
+ "newest": "2026-12-31T23:01:00Z",
  "items": [
+  {
+   "title": "Security.NL wenst iedereen een gelukkig nieuwjaar!",
+   "link": "https://www.security.nl/posting/968036/Security_NL+wenst+iedereen+een+gelukkig+nieuwjaar%21?channel=rss",
+   "published": "2026-12-31T23:01:00Z",
+   "updated": null,
+   "summary": "2027 is officieel gereleased, wat inhoudt dat Security.NL iedereen traditiegetrouw een gelukkig en veilig nieuwjaar mag wensen! ...",
+   "cves": []
+  },
   {
    "title": "Odido opnieuw getroffen door datalek na hack van sollicitatiesysteem",
    "link": "https://www.security.nl/posting/968227/Odido+opnieuw+getroffen+door+datalek+na+hack+van+sollicitatiesysteem?channel=rss",
@@ -405,14 +413,6 @@
    "published": "2026-12-28T08:12:00Z",
    "updated": null,
    "summary": "Softwarebedrijf PaperCut waarschuwt dat aanvallers actief misbruik maken van een beveiligingslek in PaperCut NG/MF-servers en ...",
-   "cves": []
-  },
-  {
-   "title": "Onderwijsplatform Blackboard wereldwijd offline wegens cyberaanval",
-   "link": "https://www.security.nl/posting/967595/Onderwijsplatform+Blackboard+wereldwijd+offline+wegens+cyberaanval?channel=rss",
-   "published": "2026-12-28T07:04:00Z",
-   "updated": null,
-   "summary": "Onderwijsplatform Blackboard, dat onder andere hogescholen en universiteiten gebruiken voor het aanbieden van lesmateriaal, is ...",
    "cves": []
   }
  ]

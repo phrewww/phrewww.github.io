@@ -9,12 +9,20 @@
  ],
  "covers": null,
  "source": "https://www.microsoft.com/en-us/security/blog/feed/",
- "fetched_at": "2026-12-31T18:06:25Z",
+ "fetched_at": "2026-12-31T23:52:34Z",
  "status": "ok",
  "items_total": 10,
  "items_14d": 9,
- "newest": "2026-12-30T21:00:00Z",
+ "newest": "2026-12-31T20:00:00Z",
  "items": [
+  {
+   "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+   "published": "2026-12-31T20:00:00Z",
+   "updated": null,
+   "summary": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog .",
+   "cves": []
+  },
   {
    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
@@ -79,14 +87,6 @@
    "published": "2026-12-18T17:00:00Z",
    "updated": null,
    "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog .",
-   "cves": []
-  },
-  {
-   "title": "How Project Hyenas found a missing reference in ksmbd",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
-   "published": "2026-12-17T21:07:16Z",
-   "updated": null,
-   "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .",
    "cves": []
   }
  ]

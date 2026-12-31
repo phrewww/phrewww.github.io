@@ -8,7 +8,7 @@
  ],
  "covers": "Palo Alto Networks security advisories",
  "source": "https://security.paloaltonetworks.com/rss.xml",
- "fetched_at": "2026-12-31T18:06:23Z",
+ "fetched_at": "2026-12-31T23:52:32Z",
  "status": "ok",
  "items_total": 25,
  "items_14d": 6,
@@ -23,16 +23,6 @@
    "cves": []
   },
   {
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "published": "2026-12-23T00:00:00Z",
-   "updated": null,
-   "summary": "",
-   "cves": [
-    "CVE-2026-111497"
-   ]
-  },
-  {
    "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
    "link": "https://security.paloaltonetworks.com/CVE-2026-109618",
    "published": "2026-12-23T00:00:00Z",
@@ -41,6 +31,16 @@
    "cves": [
     "CVE-2026-109618",
     "CVE-2026-109619"
+   ]
+  },
+  {
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "link": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "published": "2026-12-23T00:00:00Z",
+   "updated": null,
+   "summary": "",
+   "cves": [
+    "CVE-2026-111497"
    ]
   },
   {

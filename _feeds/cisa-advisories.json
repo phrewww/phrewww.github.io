@@ -8,12 +8,22 @@
  ],
  "covers": null,
  "source": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
- "fetched_at": "2026-12-31T18:06:15Z",
+ "fetched_at": "2026-12-31T23:52:27Z",
  "status": "ok",
  "items_total": 30,
- "items_14d": 6,
- "newest": "2026-12-30T12:00:00Z",
+ "items_14d": 7,
+ "newest": "2026-12-31T12:00:00Z",
  "items": [
+  {
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "published": "2026-12-31T12:00:00Z",
+   "updated": null,
+   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Ope…",
+   "cves": [
+    "CVE-2026-160777"
+   ]
+  },
   {
    "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",

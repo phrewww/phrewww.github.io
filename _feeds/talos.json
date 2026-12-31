@@ -8,19 +8,10 @@
  ],
  "covers": "Cisco Talos blog",
  "source": "https://blog.talosintelligence.com/rss/",
- "fetched_at": "2026-12-31T18:06:23Z",
+ "fetched_at": "2026-12-31T23:52:32Z",
  "status": "ok",
  "items_total": 15,
- "items_14d": 1,
+ "items_14d": 0,
  "newest": "2026-12-17T19:00:00Z",
- "items": [
-  {
-   "title": "Pour one out for our incident response friends",
-   "link": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
-   "published": "2026-12-17T19:00:00Z",
-   "updated": null,
-   "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
-   "cves": []
-  }
- ]
+ "items": []
 }
