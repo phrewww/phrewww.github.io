@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T19:52:20Z",
+ "generated_at": "2026-12-31T01:17:47Z",
  "window_days": 14,
  "feeds": [
   {
@@ -12,8 +12,8 @@
    ],
    "covers": "CISA Known Exploited Vulnerabilities additions",
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:20Z",
-   "items_14d": 34,
+   "fetched_at": "2026-12-31T01:17:47Z",
+   "items_14d": 31,
    "newest": "2026-12-30T00:00:00Z"
   },
   {
@@ -25,7 +25,7 @@
    ],
    "covers": null,
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:20Z",
+   "fetched_at": "2026-12-31T01:17:47Z",
    "items_14d": 18,
    "newest": "2026-12-30T12:00:00Z"
   },
@@ -39,7 +39,7 @@
    ],
    "covers": "NCSC-NL beveiligingsadviezen",
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:20Z",
+   "fetched_at": "2026-12-31T01:17:47Z",
    "items_14d": 20,
    "newest": "2026-12-30T15:51:42Z"
   },
@@ -52,7 +52,7 @@
    ],
    "covers": "NCSC-NL nieuws",
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:21Z",
+   "fetched_at": "2026-12-31T01:17:48Z",
    "items_14d": 18,
    "newest": "2026-12-30T14:24:21Z"
   },
@@ -65,7 +65,7 @@
    ],
    "covers": "CERT-EU security advisories",
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:22Z",
+   "fetched_at": "2026-12-31T01:17:49Z",
    "items_14d": 2,
    "newest": "2026-12-21T16:48:57Z"
   },
@@ -78,7 +78,7 @@
    ],
    "covers": "CERT/CC vulnerability notes",
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:22Z",
+   "fetched_at": "2026-12-31T01:17:49Z",
    "items_14d": 0,
    "newest": "2026-12-16T17:32:48Z"
   },
@@ -91,9 +91,9 @@
    ],
    "covers": null,
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:23Z",
+   "fetched_at": "2026-12-31T01:17:50Z",
    "items_14d": 150,
-   "newest": "2026-12-29T16:00:00Z"
+   "newest": "2026-12-30T16:00:00Z"
   },
   {
    "id": "cisco",
@@ -104,7 +104,7 @@
    ],
    "covers": "Cisco security advisories",
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:23Z",
+   "fetched_at": "2026-12-31T01:17:50Z",
    "items_14d": 2,
    "newest": "2026-12-21T21:31:42Z"
   },
@@ -117,7 +117,7 @@
    ],
    "covers": "Fortinet PSIRT advisories",
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:24Z",
+   "fetched_at": "2026-12-31T01:17:51Z",
    "items_14d": 0,
    "newest": "2026-12-14T07:00:00Z"
   },
@@ -130,7 +130,7 @@
    ],
    "covers": "Palo Alto Networks security advisories",
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:26Z",
+   "fetched_at": "2026-12-31T01:17:52Z",
    "items_14d": 6,
    "newest": "2026-12-24T10:14:00Z"
   },
@@ -144,9 +144,9 @@
    ],
    "covers": "oss-security mailing list",
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:26Z",
+   "fetched_at": "2026-12-31T01:17:52Z",
    "items_14d": 15,
-   "newest": "2026-12-30T06:02:42Z"
+   "newest": "2026-12-30T22:38:37Z"
   },
   {
    "id": "talos",
@@ -157,7 +157,7 @@
    ],
    "covers": "Cisco Talos blog",
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:26Z",
+   "fetched_at": "2026-12-31T01:17:53Z",
    "items_14d": 1,
    "newest": "2026-12-17T19:00:00Z"
   },
@@ -170,7 +170,7 @@
    ],
    "covers": "Google Threat Intelligence blog",
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:26Z",
+   "fetched_at": "2026-12-31T01:17:53Z",
    "items_14d": 0,
    "newest": "2026-12-10T10:00:00Z"
   },
@@ -184,9 +184,9 @@
    ],
    "covers": null,
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:28Z",
-   "items_14d": 8,
-   "newest": "2026-12-23T22:22:29Z"
+   "fetched_at": "2026-12-31T01:17:55Z",
+   "items_14d": 9,
+   "newest": "2026-12-30T21:00:00Z"
   },
   {
    "id": "zdi",
@@ -198,7 +198,7 @@
    ],
    "covers": "Zero Day Initiative published advisories",
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:28Z",
+   "fetched_at": "2026-12-31T01:17:55Z",
    "items_14d": 17,
    "newest": "2026-12-18T06:00:00Z"
   },
@@ -211,9 +211,9 @@
    ],
    "covers": "The Record",
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:30Z",
+   "fetched_at": "2026-12-31T01:17:57Z",
    "items_14d": 5,
-   "newest": "2026-12-30T18:30:00Z"
+   "newest": "2026-12-30T22:00:00Z"
   },
   {
    "id": "bleepingcomputer",
@@ -225,9 +225,9 @@
    ],
    "covers": null,
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:30Z",
+   "fetched_at": "2026-12-31T01:17:57Z",
    "items_14d": 15,
-   "newest": "2026-12-30T16:31:42Z"
+   "newest": "2026-12-30T22:47:28Z"
   },
   {
    "id": "securityweek",
@@ -238,7 +238,7 @@
    ],
    "covers": null,
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:30Z",
+   "fetched_at": "2026-12-31T01:17:57Z",
    "items_14d": 10,
    "newest": "2026-12-30T17:34:33Z"
   },
@@ -252,7 +252,7 @@
    ],
    "covers": null,
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:30Z",
+   "fetched_at": "2026-12-31T01:17:57Z",
    "items_14d": 50,
    "newest": "2026-12-30T16:22:48Z"
   },
@@ -265,9 +265,9 @@
    ],
    "covers": "GitHub security advisories of major AI projects",
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:30Z",
+   "fetched_at": "2026-12-31T01:17:58Z",
    "items_14d": 0,
-   "newest": "2026-12-16T18:30:48Z"
+   "newest": null
   },
   {
    "id": "ghsa-ai-repos",
@@ -278,8 +278,8 @@
    ],
    "covers": "GitHub security advisories of major AI projects",
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:31Z",
-   "items_14d": 39,
+   "fetched_at": "2026-12-31T01:17:58Z",
+   "items_14d": 23,
    "newest": "2026-12-28T16:18:00Z"
   },
   {
@@ -291,7 +291,7 @@
    ],
    "covers": "arXiv cs.CR new submissions",
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:33Z",
+   "fetched_at": "2026-12-31T01:18:03Z",
    "items_14d": 150,
    "newest": "2026-12-29T18:47:22Z"
   },
@@ -305,7 +305,7 @@
    ],
    "covers": "Trail of Bits blog",
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:34Z",
+   "fetched_at": "2026-12-31T01:18:03Z",
    "items_14d": 2,
    "newest": "2026-12-23T12:00:00Z"
   },
@@ -318,7 +318,7 @@
    ],
    "covers": "Simon Willison's weblog",
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:34Z",
+   "fetched_at": "2026-12-31T01:18:03Z",
    "items_14d": 0,
    "newest": "2026-12-11T08:30:19Z"
   },
@@ -331,7 +331,7 @@
    ],
    "covers": "Embrace The Red",
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:34Z",
+   "fetched_at": "2026-12-31T01:18:03Z",
    "items_14d": 1,
    "newest": "2026-12-29T06:17:26Z"
   },
@@ -344,8 +344,8 @@
    ],
    "covers": "OpenAI security news",
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:34Z",
-   "items_14d": 19,
+   "fetched_at": "2026-12-31T01:18:03Z",
+   "items_14d": 18,
    "newest": "2026-12-23T00:00:00Z"
   },
   {
@@ -356,10 +356,10 @@
     "watch"
    ],
    "covers": "Google DeepMind blog",
-   "status": "error: not well-formed (invalid token): line 1, column 0",
-   "fetched_at": "2026-12-30T19:52:35Z",
-   "items_14d": 0,
-   "newest": null
+   "status": "ok",
+   "fetched_at": "2026-12-31T01:18:04Z",
+   "items_14d": 2,
+   "newest": "2026-12-27T14:50:31Z"
   },
   {
    "id": "huggingface",
@@ -370,8 +370,8 @@
    ],
    "covers": "Hugging Face blog",
    "status": "ok",
-   "fetched_at": "2026-12-30T19:52:35Z",
-   "items_14d": 7,
+   "fetched_at": "2026-12-31T01:18:04Z",
+   "items_14d": 5,
    "newest": "2026-12-21T18:12:39Z"
   }
  ]

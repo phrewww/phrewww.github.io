@@ -8,10 +8,10 @@
  ],
  "covers": "GitHub security advisories of major AI projects",
  "source": "vllm-project/vllm, langchain-ai/langchain, ollama/ollama, BerriAI/litellm, ggml-org/llama.cpp, run-llama/llama_index, modelcontextprotocol/servers",
- "fetched_at": "2026-12-30T19:52:31Z",
+ "fetched_at": "2026-12-31T01:17:58Z",
  "status": "ok",
  "items_total": 112,
- "items_14d": 39,
+ "items_14d": 23,
  "newest": "2026-12-28T16:18:00Z",
  "items": [
   {
@@ -198,134 +198,6 @@
    "published": "2026-12-18T07:15:20Z",
    "updated": "2026-12-18T07:15:20Z",
    "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Private registry This issue was under a two-week embargo, and during that time the fix was available only in LiteLLM images from our [private registry](https://docs.litellm.ai/blog/litellm-private-registry). Deployments running `v1.108.23-lts-enterprise.1`, `v1.112.1-enterprise.1`, or a later private registry image already have the …",
-   "cves": []
-  },
-  {
-   "title": "GHSA-4qv7-pqh5-76j2: OAuth2 Proxy sign-in lets internal users read other users' spend logs and activity",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-4qv7-pqh5-76j2",
-   "published": "2026-12-16T22:23:45Z",
-   "updated": "2026-12-16T22:23:45Z",
-   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary When `general_settings.enable_oauth2_proxy_auth` is on, the proxy takes the user's identity from the headers set by OAuth2 Proxy. The proxy used the user's role from the database to decide which routes the request could reach, but the request object passed on to the endpoint did not carry that role. The spend, tag, and act…",
-   "cves": []
-  },
-  {
-   "title": "GHSA-c66c-rh2j-r8qc: Organization admins can delete global proxy admin accounts through /user/delete",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-c66c-rh2j-r8qc",
-   "published": "2026-12-16T22:23:37Z",
-   "updated": "2026-12-16T22:23:37Z",
-   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary An organization admin can delete users who belong only to organizations they administer. `POST /user/delete` and bulk user deletion decided this from the target's organization memberships alone and did not look at the target's global role. If a user with the `proxy_admin` or `proxy_admin_viewer` role belonged only to organ…",
-   "cves": []
-  },
-  {
-   "title": "GHSA-4m97-2326-7ghj: x-litellm-mcp-debug header discloses the full upstream URL of MCP servers to unauthorized callers",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-4m97-2326-7ghj",
-   "published": "2026-12-16T22:23:28Z",
-   "updated": "2026-12-16T22:23:28Z",
-   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary When a request to a LiteLLM MCP endpoint carries the header `x-litellm-mcp-debug: true`, the proxy adds diagnostic headers to its response. One of them, `x-mcp-debug-outbound-url`, contained the full configured URL of the upstream MCP server, including its path and query string. The debug headers were built before the prox…",
-   "cves": []
-  },
-  {
-   "title": "GHSA-cj9v-83wf-546w: Onboarding invitation links stay valid until the end of the UTC day they expire on",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-cj9v-83wf-546w",
-   "published": "2026-12-16T22:23:19Z",
-   "updated": "2026-12-16T22:23:19Z",
-   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary An onboarding invitation is stored with an exact expiry time, seven days after it is created. `/onboarding/get_token` and `/onboarding/claim_token` compared only the calendar date of that expiry with the current UTC date, so an invitation was still accepted after its expiry time, until midnight UTC on the same day. A link …",
-   "cves": []
-  },
-  {
-   "title": "GHSA-hpwv-qgxp-c4rw: /v2/user/info shows a team admin every team that a member of their team belongs to",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-hpwv-qgxp-c4rw",
-   "published": "2026-12-16T22:23:11Z",
-   "updated": "2026-12-16T22:23:11Z",
-   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary A team admin can look up a user with `GET /v2/user/info` when that user is a member of a team they administer. The response included the user's full list of team IDs, not only the teams the caller shares with them. A team admin who shared one team with a user could therefore see every other team that user belongs to. For a…",
-   "cves": []
-  },
-  {
-   "title": "GHSA-hhhc-pw35-9c3m: Non-admin users can opt their keys out of default-on guardrails with opted_out_global_guardrails",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-hhhc-pw35-9c3m",
-   "published": "2026-12-16T22:23:02Z",
-   "updated": "2026-12-16T22:23:02Z",
-   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary A guardrail configured with `default_on: true` runs on every request. Key metadata has two settings that can skip such guardrails, `disable_global_guardrails` and `opted_out_global_guardrails`. Only proxy admins could set `disable_global_guardrails`, but that check did not cover `opted_out_global_guardrails`. A non-admin u…",
-   "cves": []
-  },
-  {
-   "title": "GHSA-66f6-xwjj-2w44: Custom auth with custom_auth_run_common_checks does not enforce a key's model list",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-66f6-xwjj-2w44",
-   "published": "2026-12-16T22:22:48Z",
-   "updated": "2026-12-16T22:22:48Z",
-   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary With custom auth, the function you supply returns a `UserAPIKeyAuth` object for each request, and that object can carry a `models` list that limits which models the key may call. Setting `general_settings.custom_auth_run_common_checks: true` is documented as applying the proxy's standard checks to that object, including th…",
-   "cves": []
-  },
-  {
-   "title": "GHSA-j6xq-gq5v-jr64: /models lists every model on the proxy for a personal key created without a model list",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-j6xq-gq5v-jr64",
-   "published": "2026-12-16T22:22:33Z",
-   "updated": "2026-12-16T22:22:33Z",
-   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary An internal user can be limited to a set of models. When such a user created a personal key without a model list, the models endpoints, such as `/models` and `/v1/models`, answered that key with every model configured on the proxy. The listing looked only at the key's and the team's model lists and did not apply the owning…",
-   "cves": []
-  },
-  {
-   "title": "GHSA-jq5f-ffpw-xj7v: Non-admin users can bypass a key's model list by setting the key's config field",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-jq5f-ffpw-xj7v",
-   "published": "2026-12-16T22:22:24Z",
-   "updated": "2026-12-16T22:22:24Z",
-   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary A virtual key can be limited to a list of models. Keys also have a deprecated `config` field, and the proxy skipped the key's model list check whenever that field was not empty. `POST /key/generate`, `POST /key/update`, and `POST /key/regenerate` accepted `config` from any caller allowed to create or edit the key, includin…",
-   "cves": []
-  },
-  {
-   "title": "GHSA-32cr-5g4j-jxgv: /user/info returns a team's encrypted logging callback credentials to any team member",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-32cr-5g4j-jxgv",
-   "published": "2026-12-16T22:22:16Z",
-   "updated": "2026-12-16T22:22:16Z",
-   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary A team can have its own logging callbacks, with credentials stored encrypted in the team's metadata. Reading them through `GET /team/{team_id}/callback` requires more than ordinary team membership. `GET /user/info` returns the caller's teams, and it included each team's metadata as stored, callback settings included. Any m…",
-   "cves": []
-  },
-  {
-   "title": "GHSA-64mg-x7c3-hgj7: Team admins can read back the ciphertext of a chosen value from POST /model/new",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-64mg-x7c3-hgj7",
-   "published": "2026-12-16T22:22:02Z",
-   "updated": "2026-12-16T22:22:02Z",
-   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary On a proxy that stores models in the database, a team admin can add a model for their own team with `POST /model/new`. The proxy encrypts every string in the model's `litellm_params` with its salt key before storing it. The response to a team admin returned the stored row without redacting those values, so a team admin cou…",
-   "cves": []
-  },
-  {
-   "title": "GHSA-9g9p-q4rr-2ch5: Exact response cache returns cached responses to callers on other teams",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-9g9p-q4rr-2ch5",
-   "published": "2026-12-16T22:21:53Z",
-   "updated": "2026-12-16T22:21:53Z",
-   "summary": "Repository BerriAI/litellm. Severity medium. Packages: litellm. ### Summary When response caching is enabled, the proxy stores each response under a cache key built from the request, such as the model, the messages, and the other request parameters. For the exact cache, that key did not include who made the request. Two callers with different keys, teams, or organizations who sent the same request…",
-   "cves": []
-  },
-  {
-   "title": "GHSA-3r6x-69x7-386g: Project vector store allowlists are accepted but not enforced on requests",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-3r6x-69x7-386g",
-   "published": "2026-12-16T22:21:37Z",
-   "updated": "2026-12-16T22:21:37Z",
-   "summary": "Repository BerriAI/litellm. Severity low. Packages: litellm. ### Summary `/project/new` and `/project/update` accept an `object_permission` for a project, which can list the vector stores that keys in the project may use. The proxy stored this setting, but it did not load it when it authenticated a request. The vector store access check looked only at the key's and the team's permissions, so the p…",
-   "cves": []
-  },
-  {
-   "title": "GHSA-88j6-m55w-9whj: Lakera guardrail ignores Lakera's flagged verdict when category thresholds are set",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-88j6-m55w-9whj",
-   "published": "2026-12-16T22:21:28Z",
-   "updated": "2026-12-16T22:21:28Z",
-   "summary": "Repository BerriAI/litellm. Severity low. Packages: litellm. ### Summary The Lakera guardrail blocks a request when Lakera's response marks it as `flagged`. The guardrail also accepts `category_thresholds`, which let you set your own score threshold for the `jailbreak` and `prompt_injection` categories. Once any threshold was configured, the guardrail only compared those category scores and stoppe…",
-   "cves": []
-  },
-  {
-   "title": "GHSA-grcm-25j3-jhgf: Organization admins can read the audit log of the whole proxy through /audit",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-grcm-25j3-jhgf",
-   "published": "2026-12-16T22:21:20Z",
-   "updated": "2026-12-16T22:21:20Z",
-   "summary": "Repository BerriAI/litellm. Severity low. Packages: litellm. ### Summary `GET /audit` and `GET /audit/{id}` return the proxy's audit log. These routes were reachable by organization admins, a role that is limited to one organization, and the endpoints did not check the caller's role or limit the results to the caller's organization. An organization admin could list and read audit entries for every…",
-   "cves": []
-  },
-  {
-   "title": "GHSA-qrcj-4j5h-p4h3: Approved team-submitted guardrails could read proxy secrets and receive other teams' requests",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-qrcj-4j5h-p4h3",
-   "published": "2026-12-16T22:21:11Z",
-   "updated": "2026-12-16T22:21:11Z",
-   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Summary A team can submit a guardrail with `POST /guardrails/register`, and it becomes active once a proxy admin approves it. Two problems affected these guardrails after approval. First, the proxy resolved `os.environ/NAME` references in the guardrail's `api_key` and `api_base` from its own environment. This lookup is meant for con…",
    "cves": []
   }
  ]

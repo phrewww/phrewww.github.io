@@ -9,12 +9,130 @@
  ],
  "covers": "oss-security mailing list",
  "source": "https://seclists.org/rss/oss-sec.rss",
- "fetched_at": "2026-12-30T19:52:26Z",
+ "fetched_at": "2026-12-31T01:17:52Z",
  "status": "ok",
  "items_total": 15,
  "items_14d": 15,
- "newest": "2026-12-30T06:02:42Z",
+ "newest": "2026-12-30T22:38:37Z",
  "items": [
+  {
+   "title": "Re: The GNU C Library security advisories update for 2026-12-08",
+   "link": "https://seclists.org/oss-sec/2026/q4/1408",
+   "published": "2026-12-30T22:38:37Z",
+   "updated": null,
+   "summary": "Posted by Collin Funk on Dec 30 Donald Buczek <buczek () molgen mpg de> writes: I don't really understand the criticism here. If every package were required to be released whenever a vulnerability was discovered, the cadence would be unsustainable, especially in current year. Maybe it would be possible for certain severe vulnerabilities, but then inevitably someone will be unhappy when they consid…",
+   "cves": []
+  },
+  {
+   "title": "Re: The GNU C Library security advisories update for 2026-12-08",
+   "link": "https://seclists.org/oss-sec/2026/q4/1407",
+   "published": "2026-12-30T21:49:24Z",
+   "updated": null,
+   "summary": "Posted by Siddhesh Poyarekar on Dec 30 I'm not sure I understand the problem you're trying to express; the announcement I sent out was on 8-Dec-2026, here[1] as well as on libc-announce[2] and the advisory we published has all of the information you claim is missing. Is there something I've misunderstood in your complaint? I'd like to understand so that I can fix it in our future advisories. Thank…",
+   "cves": []
+  },
+  {
+   "title": "CVE-2026-126372: Vvveb <= 1.0.8.6: incomplete CVE-2026-41934 fix (vciy-2026-0009)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1406",
+   "published": "2026-12-30T21:47:03Z",
+   "updated": null,
+   "summary": "Posted by Jonathan Corners on Dec 30 Advisory ID: vciy-2026-0009 Assigned CVE: CVE-2026-126372 ( https://www.google.com/url?q=https://vciy.com/cve/CVE-2026-126372&source=gmail&ust=1798734236813000&sa=E ) Vendor advisory: GHSA-7h6v-ww3f-24pp Canonical URL: https://www.google.com/url?q=https://vciy.com/advisories/vciy-2026-0009&source=gmail&ust=1798734236813000&sa=E Technical analysis:...",
+   "cves": [
+    "CVE-2026-126372",
+    "CVE-2026-41934"
+   ]
+  },
+  {
+   "title": "rustypaste <= 0.18.1: incomplete fix for CVE-2026-90774 and sibling path traversal (fixed in v0.18.2, vciy-2026-0001)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1405",
+   "published": "2026-12-30T21:45:09Z",
+   "updated": null,
+   "summary": "Posted by Jonathan Corners on Dec 30 Advisory ID: vciy-2026-0001 Canonical URL: https://www.google.com/url?q=https://vciy.com/advisories/vciy-2026-0001&source=gmail&ust=1798734237289000&sa=E Technical analysis: https://www.google.com/url?q=https://vciy.com/articles/sibling-handlers-incomplete-cve-fixes&source=gmail&ust=1798734237289000&sa=E Related CVE: CVE-2026-90774 (...",
+   "cves": [
+    "CVE-2026-90774"
+   ]
+  },
+  {
+   "title": "Nightingale <= v9.3.0: unauthenticated OpenSearch proxy routes and dashboard annotations (vciy-2026-0004)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1404",
+   "published": "2026-12-30T21:43:11Z",
+   "updated": null,
+   "summary": "Posted by Jonathan Corners on Dec 30 Advisory ID: vciy-2026-0004 Canonical URL: https://www.google.com/url?q=https://vciy.com/advisories/vciy-2026-0004&source=gmail&ust=1798734238248000&sa=E Related CVE: CVE-2026-58167 ( https://www.google.com/url?q=https://vciy.com/cve/CVE-2026-58167&source=gmail&ust=1798734238248000&sa=E ) Upstream project: https://www.google.com/url?q=https://github.com/ccfos/n…",
+   "cves": [
+    "CVE-2026-58167"
+   ]
+  },
+  {
+   "title": "Modoboa < 2.12.0: incomplete CVE-2026-56780 fix (vciy-2026-0005)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1403",
+   "published": "2026-12-30T21:41:16Z",
+   "updated": null,
+   "summary": "Posted by Jonathan Corners on Dec 30 Advisory ID: vciy-2026-0005 Canonical URL: https://www.google.com/url?q=https://vciy.com/advisories/vciy-2026-0005&source=gmail&ust=1798734237740000&sa=E Technical analysis: https://www.google.com/url?q=https://vciy.com/articles/cve-2026-56780-modoboa-drf-viewset-bypass-teardown&source=gmail&ust=1798734237740000&sa=E ...",
+   "cves": [
+    "CVE-2026-56780"
+   ]
+  },
+  {
+   "title": "CVE-2026-141983: CordysCRM <= v1.9.7: incomplete CVE-2026-108692 fix in ModuleFieldController (vciy-2026-0006)",
+   "link": "https://seclists.org/oss-sec/2026/q4/1402",
+   "published": "2026-12-30T21:39:16Z",
+   "updated": null,
+   "summary": "Posted by Jonathan Corners on Dec 30 Advisory ID: vciy-2026-0006 Assigned CVE: CVE-2026-141983 (covers Finding 2 getSourceRefDetail; Findings 1 and 3 remain unassigned) Canonical URL: https://www.google.com/url?q=https://vciy.com/advisories/vciy-2026-0006&source=gmail&ust=1798734238704000&sa=E Related CVE: CVE-2026-108692 ( https://www.google.com/url?q=https://vciy.com/cve/CVE-2026-108692&source=g…",
+   "cves": [
+    "CVE-2026-108692",
+    "CVE-2026-141983"
+   ]
+  },
+  {
+   "title": "CVE-2026-160795 SOGo/SOPE web server path traversal allows unauthenticated file read",
+   "link": "https://seclists.org/oss-sec/2026/q4/1401",
+   "published": "2026-12-30T21:37:14Z",
+   "updated": null,
+   "summary": "Posted by Alexander Bochmann on Dec 30 Hi - not affiliated with either of the projects nor bug discovery, just writing here for some more visibility. SOGo is a webmail / calendar / contacts application that also provides CalDAV and CardDAV sync. Two days ago, the Mailcow project discovered that a vulnerability in the SOGo SOPE framework was actively used in attacks. They identified a fix in the SO…",
+   "cves": [
+    "CVE-2026-160795"
+   ]
+  },
+  {
+   "title": "Re: The GNU C Library security advisories update for 2026-12-08",
+   "link": "https://seclists.org/oss-sec/2026/q4/1400",
+   "published": "2026-12-30T21:35:16Z",
+   "updated": null,
+   "summary": "Posted by Donald Buczek on Dec 30 We just packaged upstream master which includes the fix for our inhouse systems. These are not unsolvable problems. But looking at the fact, that this is a glibc problem I think it is a bit disappointing that there is nothing (yet) on < https://sourceware.org/glibc/ > and the suggestion on the authors website is \"Update glibc using your distribution’s package mana…",
+   "cves": []
+  },
+  {
+   "title": "Re: The GNU C Library security advisories update for 2026-12-08",
+   "link": "https://seclists.org/oss-sec/2026/q4/1399",
+   "published": "2026-12-30T21:33:22Z",
+   "updated": null,
+   "summary": "Posted by Sam James on Dec 30 Sam James <sam () gentoo org> writes: The format does allow Fix-Commits for each branch but I think at the time Sid sent this, it wasn't yet backported to the various branches.",
+   "cves": []
+  },
+  {
+   "title": "Re: The GNU C Library security advisories update for 2026-12-08",
+   "link": "https://seclists.org/oss-sec/2026/q4/1398",
+   "published": "2026-12-30T21:31:35Z",
+   "updated": null,
+   "summary": "Posted by Sam James on Dec 30 Donald Buczek <buczek () molgen mpg de> writes: The information is there: the Fix-Commit is one you can cherry-pick, the Fix-Commit also has a version after it, it's also on the e.g. release/2.44/master branch, and upstream have encouraged using that branch on a rolling basis (per-release) for a few cycles now in the announcements. (Vulnerable-Commit too has the first…",
+   "cves": []
+  },
+  {
+   "title": "Re: The GNU C Library security advisories update for 2026-12-08",
+   "link": "https://seclists.org/oss-sec/2026/q4/1397",
+   "published": "2026-12-30T21:29:44Z",
+   "updated": null,
+   "summary": "Posted by Donald Buczek on Dec 30 Just to avoid misunderstanding: I'm grateful that you've sent the id of the fix commit here! Again: Not aimed at author, just a general note. D.",
+   "cves": []
+  },
+  {
+   "title": "Re: The GNU C Library security advisories update for 2026-12-08",
+   "link": "https://seclists.org/oss-sec/2026/q4/1396",
+   "published": "2026-12-30T21:27:43Z",
+   "updated": null,
+   "summary": "Posted by Donald Buczek on Dec 30 I hate that nowadays everything assumes you are using a distribution. The report mentions several distribution versions but omits the basic information: which glibc releases are affected. The major vendors coordinate everything among themselves while the embargo is still active, yet upstream (glibc) doesn't even publish a release or a patch. If you are not using a…",
+   "cves": []
+  },
   {
    "title": "Re: CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
    "link": "https://seclists.org/oss-sec/2026/q4/1395",
@@ -35,131 +153,6 @@
     "CVE-2026-110272",
     "CVE-2026-16483"
    ]
-  },
-  {
-   "title": "OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs",
-   "link": "https://seclists.org/oss-sec/2026/q4/1393",
-   "published": "2026-12-30T00:40:22Z",
-   "updated": null,
-   "summary": "Posted by Rich Felker on Dec 29 OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs Overview: The netlink backend using to implement if_nameindex and getifaddrs in musl libc does not validate netlink data structures, assuming they originate from a trusted source (the kernel). However, Linux allows a process with CAP_NET_ADMIN capa…",
-   "cves": []
-  },
-  {
-   "title": "Re: [musl] CVE-2026-107891: musl libc: multiple integer overflow in regcomp, possibly leading to incorrect allocation sizes and out-of-bounds heap writes",
-   "link": "https://seclists.org/oss-sec/2026/q4/1392",
-   "published": "2026-12-30T00:38:27Z",
-   "updated": null,
-   "summary": "Posted by Rich Felker on Dec 29 The original fix for CVE-2026-107891 was incomplete and left some avenues for integer overflow unfixed. The attached patch should be applied on top of the original patch to close them off. From: Szabolcs Nagy <nsz () port70 net> Date: Sat, 5 Dec 2026 02:04:28 +0000 Subject: [PATCH] regex: fix missed int overflow check in regcomp the transition counter grows as n*n*k…",
-   "cves": [
-    "CVE-2026-107891"
-   ]
-  },
-  {
-   "title": "CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag",
-   "link": "https://seclists.org/oss-sec/2026/q4/1391",
-   "published": "2026-12-30T00:36:04Z",
-   "updated": null,
-   "summary": "Posted by Timothy Legge on Dec 29 ======================================================================== CVE-2026-114632 CPAN Security Group ======================================================================== CVE ID: CVE-2026-114632 Distribution: Audio-Scan Versions: before 1.15 MetaCPAN: https://metacpan.org/dist/Audio-Scan VCS Repo: https://github.com/LMS-Community/Audio-Scan Audio::Scan.…",
-   "cves": [
-    "CVE-2026-114632"
-   ]
-  },
-  {
-   "title": "IO-Socket-SSL versions before 2.100 for Perl (3 CVEs)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1390",
-   "published": "2026-12-29T22:09:16Z",
-   "updated": null,
-   "summary": "Posted by Robert Rothenberg on Dec 29 CVE-2026-161326 IO::Socket::SSL versions from 2.091 before 2.100 for Perl leak memory when a TLS handshake error occurs in start_SSL CVE-2026-161327 IO::Socket::SSL versions before 2.100 for Perl allow a TLS server to trigger OCSP requests to arbitrary URLs via certificates outside the verified chain when SSL_OCSP_FULL_CHAIN is set CVE-2026-161328 IO::Socket::…",
-   "cves": [
-    "CVE-2026-161326",
-    "CVE-2026-161327",
-    "CVE-2026-161328"
-   ]
-  },
-  {
-   "title": "Re: The GNU C Library security advisories update for 2026-12-08",
-   "link": "https://seclists.org/oss-sec/2026/q4/1389",
-   "published": "2026-12-29T21:54:49Z",
-   "updated": null,
-   "summary": "Posted by Sam James on Dec 29 Siddhesh Poyarekar <siddhesh.poyarekar () gmail com> writes: The writeup for this one is now available: https://wakefield.co/research/glibc-local-privilege-escalation sam",
-   "cves": []
-  },
-  {
-   "title": "Re: CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
-   "link": "https://seclists.org/oss-sec/2026/q4/1388",
-   "published": "2026-12-29T19:37:49Z",
-   "updated": null,
-   "summary": "Posted by Juan Agustin Niccolini on Dec 29 Hello, The web archive altered the iptables rule in my message, because it mistook part of it for an email address. Please do not copy the rule from the archive. The correct command is here: https://agus.red/ConfusedTCP#mitigation Best, Juan Agustin Niccolini",
-   "cves": [
-    "CVE-2026-157840"
-   ]
-  },
-  {
-   "title": "OpenSSL: 4 Low severity fixes merged publicly",
-   "link": "https://seclists.org/oss-sec/2026/q4/1387",
-   "published": "2026-12-29T19:22:26Z",
-   "updated": null,
-   "summary": "Posted by Tomas Mraz on Dec 29 OpenSSL Security Advisory [29th December 2026] ============================================== The issues listed below have been fixed in the public openssl/openssl repository on GitHub. Releases containing these fixes are scheduled for 26th January 2027. Nonce Truncation in Provider CCM Ciphers After Post-Key Parameter Changes (CVE-2026-72896) =======================…",
-   "cves": [
-    "CVE-2026-72896"
-   ]
-  },
-  {
-   "title": "CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
-   "link": "https://seclists.org/oss-sec/2026/q4/1386",
-   "published": "2026-12-29T19:20:20Z",
-   "updated": null,
-   "summary": "Posted by Juan Agustin Niccolini on Dec 29 Hello everyone, I am writing to inform you about CVE-2026-157840, \"ConfusedTCP\", a flaw in the Linux IP/TCP stack that allows a remote unauthenticated attacker to trigger an out-of-bounds read of a value that the kernel uses as a pointer for an increment. Servers that support both IPv4 and IPv6 are vulnerable. The flaw is remotely reachable in three diffe…",
-   "cves": [
-    "CVE-2026-157840"
-   ]
-  },
-  {
-   "title": "DateTime versions before 1.69 for Perl (2 CVEs)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1385",
-   "published": "2026-12-29T18:19:53Z",
-   "updated": null,
-   "summary": "Posted by Robert Rothenberg on Dec 29 CVE-2026-161367 DateTime versions before 1.69 for Perl allow CPU exhaustion via a per-day loop when adding or subtracting seconds CVE-2026-161368 DateTime versions before 1.69 for Perl return wrong dates and read out of bounds via integer overflow for very large years ======================================================================== CVE-2026-161367 CPAN…",
-   "cves": [
-    "CVE-2026-161367",
-    "CVE-2026-161368"
-   ]
-  },
-  {
-   "title": "CVE-2026-161366: MIME::Lite versions from 3.039 before 3.040 for Perl send mail to an address hidden after an escaped quote in a display name when Mail::Address is not installed",
-   "link": "https://seclists.org/oss-sec/2026/q4/1384",
-   "published": "2026-12-29T18:18:04Z",
-   "updated": null,
-   "summary": "Posted by Robert Rothenberg on Dec 29 ======================================================================== CVE-2026-161366 CPAN Security Group ======================================================================== CVE ID: CVE-2026-161366 Distribution: MIME-Lite Versions: from 3.039 before 3.040 MetaCPAN: https://metacpan.org/dist/MIME-Lite VCS Repo: ...",
-   "cves": [
-    "CVE-2026-161366"
-   ]
-  },
-  {
-   "title": "rsyslog: 5 security advisories published 2026-12-29",
-   "link": "https://seclists.org/oss-sec/2026/q4/1383",
-   "published": "2026-12-29T18:16:05Z",
-   "updated": null,
-   "summary": "Posted by rgerhards on Dec 29 Hello, rsyslog has published the following security advisory(ies). Fix: https://github.com/rsyslog/rsyslog/commit/bb9ba91adcd25b9720acabc82c1b742dccebb89c GHSA-wff6-g33m-whhp: imdtls: closed sessions stay open, which can use a full CPU core and lock out new clients Advisory: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-wff6-g33m-whhp ### Summary When a …",
-   "cves": []
-  },
-  {
-   "title": "CVE-2026-144985: Tie::RangeHash versions through 1.05 for Perl return the value of an arbitrary range when a numeric range hash is given a NaN key",
-   "link": "https://seclists.org/oss-sec/2026/q4/1382",
-   "published": "2026-12-29T18:13:58Z",
-   "updated": null,
-   "summary": "Posted by Robert Rothenberg on Dec 29 ======================================================================== CVE-2026-144985 CPAN Security Group ======================================================================== CVE ID: CVE-2026-144985 Distribution: Tie-RangeHash Versions: through 1.05 MetaCPAN: https://metacpan.org/dist/Tie-RangeHash Tie::RangeHash versions through 1.05...",
-   "cves": [
-    "CVE-2026-144985"
-   ]
-  },
-  {
-   "title": "Multiple terminal emulators: Kitty Graphics protocol size/existence oracle",
-   "link": "https://seclists.org/oss-sec/2026/q4/1381",
-   "published": "2026-12-29T18:10:11Z",
-   "updated": null,
-   "summary": "Posted by Ryan Castellucci on Dec 29 Multiple terminal emulators implement the kitty graphics protocol. The file-based image display option has a design error that allows it to be used as a file existence/size oracle. I have built a service that demonstrates this via SSH. `ssh hoopsnake.rya.nc` A sample report for kitty 0.48.2: https://hoopsnake.rya.nc/r/Lqp9gNP9rRn5/#Knq5wpJKRC2hnjxxCf This also …",
-   "cves": []
   }
  ]
 }

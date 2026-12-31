@@ -8,10 +8,10 @@
  ],
  "covers": "Hugging Face blog",
  "source": "https://huggingface.co/blog/feed.xml",
- "fetched_at": "2026-12-30T19:52:35Z",
+ "fetched_at": "2026-12-31T01:18:04Z",
  "status": "ok",
  "items_total": 100,
- "items_14d": 7,
+ "items_14d": 5,
  "newest": "2026-12-21T18:12:39Z",
  "items": [
   {
@@ -50,22 +50,6 @@
    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
    "published": "2026-12-17T17:52:43Z",
-   "updated": null,
-   "summary": "",
-   "cves": []
-  },
-  {
-   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "published": "2026-12-17T00:00:00Z",
-   "updated": null,
-   "summary": "",
-   "cves": []
-  },
-  {
-   "title": "SmolSwarm: learning to collaborate through self-distillation",
-   "link": "https://huggingface.co/blog/smolswarm",
-   "published": "2026-12-17T00:00:00Z",
    "updated": null,
    "summary": "",
    "cves": []

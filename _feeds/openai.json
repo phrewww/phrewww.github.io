@@ -8,10 +8,10 @@
  ],
  "covers": "OpenAI security news",
  "source": "https://openai.com/news/rss.xml",
- "fetched_at": "2026-12-30T19:52:34Z",
+ "fetched_at": "2026-12-31T01:18:03Z",
  "status": "ok",
  "items_total": 1492,
- "items_14d": 19,
+ "items_14d": 18,
  "newest": "2026-12-23T00:00:00Z",
  "items": [
   {
@@ -156,14 +156,6 @@
    "published": "2026-12-17T17:00:00Z",
    "updated": null,
    "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-   "cves": []
-  },
-  {
-   "title": "PerfectTed is making AI everyone’s advantage",
-   "link": "https://openai.com/business/customer-stories/perfectted",
-   "published": "2026-12-17T00:00:00Z",
-   "updated": null,
-   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
    "cves": []
   }
  ]

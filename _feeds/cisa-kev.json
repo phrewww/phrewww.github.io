@@ -9,12 +9,12 @@
  ],
  "covers": "CISA Known Exploited Vulnerabilities additions",
  "source": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
- "fetched_at": "2026-12-30T19:52:20Z",
+ "fetched_at": "2026-12-31T01:17:47Z",
  "status": "ok",
  "catalogVersion": "2026.12.30",
  "dateReleased": "2026-12-30T15:51:05.4745Z",
  "items_total": 1882,
- "items_14d": 34,
+ "items_14d": 31,
  "newest": "2026-12-30T00:00:00Z",
  "items": [
   {
@@ -299,33 +299,6 @@
    "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and av…",
    "cves": [
     "CVE-2026-155112"
-   ]
-  },
-  {
-   "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG), Barracuda Email Security Gateway OS Command Injection Vulnerability",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-151754",
-   "published": "2026-12-17T00:00:00Z",
-   "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance. Due date: 2026-12-20. Known ransomware use: Unknown.",
-   "cves": [
-    "CVE-2026-151754"
-   ]
-  },
-  {
-   "title": "CVE-2026-154269: Drupal Core, Drupal Core Missing Authorization Vulnerability",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-154269",
-   "published": "2026-12-17T00:00:00Z",
-   "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted. Due date: 2026-12-20. Known ransomware use: Unknown.",
-   "cves": [
-    "CVE-2026-154269"
-   ]
-  },
-  {
-   "title": "CVE-2026-133146: Ping Identity PingAM, Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-133146",
-   "published": "2026-12-17T00:00:00Z",
-   "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps. Du…",
-   "cves": [
-    "CVE-2026-133146"
    ]
   }
  ]

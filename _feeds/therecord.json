@@ -8,12 +8,36 @@
  ],
  "covers": "The Record",
  "source": "https://therecord.media/feed",
- "fetched_at": "2026-12-30T19:52:30Z",
+ "fetched_at": "2026-12-31T01:17:57Z",
  "status": "ok",
  "items_total": 5,
  "items_14d": 5,
- "newest": "2026-12-30T18:30:00Z",
+ "newest": "2026-12-30T22:00:00Z",
  "items": [
+  {
+   "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+   "link": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+   "published": "2026-12-30T22:00:00Z",
+   "updated": null,
+   "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
+   "cves": []
+  },
+  {
+   "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+   "link": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+   "published": "2026-12-30T20:52:00Z",
+   "updated": null,
+   "summary": "A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.",
+   "cves": []
+  },
+  {
+   "title": "Rhode Island cancels New Year court dates after cyberattack",
+   "link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+   "published": "2026-12-30T19:55:00Z",
+   "updated": null,
+   "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
+   "cves": []
+  },
   {
    "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
    "link": "https://therecord.media/singapore-cyberattacks-hiv-ai",
@@ -28,30 +52,6 @@
    "published": "2026-12-30T13:15:00Z",
    "updated": null,
    "summary": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
-   "cves": []
-  },
-  {
-   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
-   "link": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
-   "published": "2026-12-30T13:00:00Z",
-   "updated": null,
-   "summary": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
-   "cves": []
-  },
-  {
-   "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
-   "link": "https://therecord.media/wyoming-state-government-cyberattacks",
-   "published": "2026-12-29T21:19:00Z",
-   "updated": null,
-   "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
-   "cves": []
-  },
-  {
-   "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
-   "link": "https://therecord.media/playstation-privacy-policy-ai",
-   "published": "2026-12-29T19:45:00Z",
-   "updated": null,
-   "summary": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.",
    "cves": []
   }
  ]
