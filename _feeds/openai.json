@@ -8,10 +8,10 @@
  ],
  "covers": "OpenAI security news",
  "source": "https://openai.com/news/rss.xml",
- "fetched_at": "2026-12-31T23:52:40Z",
+ "fetched_at": "2027-01-01T07:35:01Z",
  "status": "ok",
  "items_total": 1492,
- "items_14d": 17,
+ "items_14d": 13,
  "newest": "2026-12-23T00:00:00Z",
  "items": [
   {
@@ -116,38 +116,6 @@
    "published": "2026-12-18T08:00:00Z",
    "updated": null,
    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-   "cves": []
-  },
-  {
-   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "link": "https://openai.com/business/customer-stories/qodo",
-   "published": "2026-12-18T00:00:00Z",
-   "updated": null,
-   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-   "cves": []
-  },
-  {
-   "title": "Market beyond your means",
-   "link": "https://openai.com/index/market-beyond-your-means",
-   "published": "2026-12-18T00:00:00Z",
-   "updated": null,
-   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-   "cves": []
-  },
-  {
-   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "published": "2026-12-18T00:00:00Z",
-   "updated": null,
-   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-   "cves": []
-  },
-  {
-   "title": "From better models to faster inference with Etched",
-   "link": "https://openai.com/index/faster-inference-with-etched",
-   "published": "2026-12-18T00:00:00Z",
-   "updated": null,
-   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
    "cves": []
   }
  ]

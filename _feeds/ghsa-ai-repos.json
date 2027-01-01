@@ -8,10 +8,10 @@
  ],
  "covers": "GitHub security advisories of major AI projects",
  "source": "vllm-project/vllm, langchain-ai/langchain, ollama/ollama, BerriAI/litellm, ggml-org/llama.cpp, run-llama/llama_index, modelcontextprotocol/servers",
- "fetched_at": "2026-12-31T23:52:37Z",
+ "fetched_at": "2027-01-01T07:34:57Z",
  "status": "ok",
  "items_total": 112,
- "items_14d": 23,
+ "items_14d": 16,
  "newest": "2026-12-28T16:18:00Z",
  "items": [
   {
@@ -142,62 +142,6 @@
    "published": "2026-12-23T21:59:46Z",
    "updated": "2026-12-23T21:59:46Z",
    "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Summary Before version 1.77.5, the LiteLLM proxy treated any `GET /sso/callback` request whose `state` parameter began with the `litellm-session-token:` prefix as a CLI login, and it minted a virtual API key before any SSO authentication ran. The key's value was taken straight from the attacker-supplied state parameter, so an unauth…",
-   "cves": []
-  },
-  {
-   "title": "GHSA-3vc8-qc33-7g2j: mcp-server-git: git_remote leaks credentials in ext:: remote-helper commands",
-   "link": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3vc8-qc33-7g2j",
-   "published": "2026-12-18T07:27:43Z",
-   "updated": "2026-12-18T07:27:43Z",
-   "summary": "Repository modelcontextprotocol/servers. Severity low. Packages: mcp-server-git. ### Summary `git_remote` runs remote URLs through `redact_url()`, which strips ` ::` prefixes and redacts the remainder as a URL. When a remote uses an `ext::` shell command (for example `ext::sh -c '... --token %S'`), no URL pattern matches, so the full command and any credential arguments are returned in plain text …",
-   "cves": []
-  },
-  {
-   "title": "GHSA-rppc-7pwm-qf4p: server-filesystem: read_text_file with head or tail takes time quadratic in the file size",
-   "link": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-rppc-7pwm-qf4p",
-   "published": "2026-12-18T07:27:24Z",
-   "updated": "2026-12-18T07:27:25Z",
-   "summary": "Repository modelcontextprotocol/servers. Severity low. Packages: @modelcontextprotocol/server-filesystem. ### Summary In `@modelcontextprotocol/server-filesystem` through 2.4.3, `read_text_file` with `head` or `tail` took time quadratic in the size of the file it read. On a file with very long lines, or no line break at all, one call held the server at 100% CPU for tens of seconds to minutes: `hea…",
-   "cves": []
-  },
-  {
-   "title": "GHSA-pr9m-xfj5-j534: Unauthenticated proxy_admin takeover via failed-authentication spend-log query injection",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-pr9m-xfj5-j534",
-   "published": "2026-12-18T07:16:12Z",
-   "updated": "2026-12-18T07:16:12Z",
-   "summary": "Repository BerriAI/litellm. Severity critical. Packages: litellm. ### Summary This advisory is not a separate vulnerability. It covers the unauthenticated path to the issue described in [GHSA-w3rf-r5cc-8jcg](https://github.com/berriAI/litellm/security/advisories/GHSA-w3rf-r5cc-8jcg), where that issue could be reached by a request that failed authentication, with no credentials. We closed off this …",
-   "cves": []
-  },
-  {
-   "title": "GHSA-6g5v-v6mm-qqfv: Mixed-case form Content-Type header lets any virtual key bypass request body checks and read the proxy's credentials",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv",
-   "published": "2026-12-18T07:16:00Z",
-   "updated": "2026-12-18T07:16:00Z",
-   "summary": "Repository BerriAI/litellm. Severity critical. Packages: litellm. ### Private registry This issue was under a two-week embargo, and during that time the fix was available only in LiteLLM images from our [private registry](https://docs.litellm.ai/blog/litellm-private-registry). Deployments running `v1.108.23-lts-enterprise.1`, `v1.112.1-enterprise.1`, or a later private registry image already have …",
-   "cves": []
-  },
-  {
-   "title": "GHSA-w3rf-r5cc-8jcg: Authenticated spend-log query injection yields proxy_admin, and a custom_code guardrail escapes its sandbox to the container",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-w3rf-r5cc-8jcg",
-   "published": "2026-12-18T07:15:47Z",
-   "updated": "2026-12-18T07:15:47Z",
-   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Private registry This issue was under a two-week embargo, and during that time the fix was available only in LiteLLM images from our [private registry](https://docs.litellm.ai/blog/litellm-private-registry). Deployments running `v1.108.23-lts-enterprise.1`, `v1.112.1-enterprise.1`, or a later private registry image already have the …",
-   "cves": []
-  },
-  {
-   "title": "GHSA-9wxp-g93x-vmcv: Unauthenticated requests can add arbitrary spend to the proxy's ledger through a guardrail cost in request metadata",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-9wxp-g93x-vmcv",
-   "published": "2026-12-18T07:15:34Z",
-   "updated": "2026-12-18T07:15:34Z",
-   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Private registry This issue was under a two-week embargo, and during that time the fix was available only in LiteLLM images from our [private registry](https://docs.litellm.ai/blog/litellm-private-registry). Deployments running `v1.108.23-lts-enterprise.1`, `v1.112.1-enterprise.1`, or a later private registry image already have the …",
-   "cves": []
-  },
-  {
-   "title": "GHSA-p8hg-wgxh-3m7x: OAuth endpoints taken from an MCP server's discovery document let unauthenticated callers send proxy requests to internal hosts",
-   "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-p8hg-wgxh-3m7x",
-   "published": "2026-12-18T07:15:20Z",
-   "updated": "2026-12-18T07:15:20Z",
-   "summary": "Repository BerriAI/litellm. Severity high. Packages: litellm. ### Private registry This issue was under a two-week embargo, and during that time the fix was available only in LiteLLM images from our [private registry](https://docs.litellm.ai/blog/litellm-private-registry). Deployments running `v1.108.23-lts-enterprise.1`, `v1.112.1-enterprise.1`, or a later private registry image already have the …",
    "cves": []
   }
  ]
