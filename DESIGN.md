@@ -647,3 +647,12 @@ Where this section and an older one differ, this one applies.
 - **Status line:** tests the catch-up text, not its presence, because an empty
   string is truthy in Liquid (it drew an empty chip from 15 December).
 - **Time wording:** "daily", not "every morning", because runs vary.
+
+## Published stories stay (added 1 January 2027)
+
+Approved by the owner. A same-day rerun keeps every story already on the page
+and removes one only when a source shows it is wrong (untrue, or its date was
+misread). A better source corrects the item; it does not remove it. The
+eight-item limit applies to the first run of the day only, so a rerun may take
+the page past eight. The `updates` entry names what was added, and what was
+removed and why it was wrong.
