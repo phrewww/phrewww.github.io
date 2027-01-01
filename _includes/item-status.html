@@ -41,4 +41,4 @@
   {%- capture st_html -%}<div class="item-status item-status--multi"><p class="vh">Status of each flaw in this item:</p><ul>{{ st_rows }}</ul>{% if st_cu_text != "" %}<p class="item-status-cu">{{ st_cu_chip }}</p>{% endif %}</div>{%- endcapture -%}
   {%- assign st_text = st_texts | remove_first: "~" | split: "~" | join: ". " -%}
 {%- endif -%}
-{%- if st_cu_text != "" and st_n > 0 -%}{%- assign st_text = st_text | append: ". " | append: st_cu_text -%}{%- assign st_short = st_short | append: ", " | append: st_cu_text | downcase -%}{%- endif -%}
+{%- if st_cu_text != "" and st_n > 0 -%}{%- assign st_text = st_text | append: ". " | append: st_cu_text -%}{%- assign st_short = st_short | append: ", " | append: st_cu_text | downcase | capitalize -%}{%- endif -%}
