@@ -31,6 +31,9 @@
     <p class="gauge-level"><span class="gauge-name">{{ p_name }}</span> <span class="gauge-num"><span class="vh">Level </span>{{ p_level }} of 5</span></p>
   </div>
   <p class="gauge-summary">{{ p_summary }}</p>
+  {%- if include.place != "cover" %}
+  <details class="gauge-why"><summary>Why this level</summary>
+  {%- endif %}
   {%- if p_driver != "" %}
   {%- if p_driver_ref != "-" %}
   <p class="gauge-driver">Main driver: <a href="{{ ia_href }}">{{ p_driver | escape }}</a> <span class="gauge-day">(still open; last write-up <span class="nw">{{ p_driver_ref | date: "%-d %b" }})</span></span></p>
@@ -77,5 +80,8 @@
       <span class="gauge-cal">Calibration v{{ site.data.pressure.version }}, provisional</span>
     </p>
   </div>
+  {%- if include.place != "cover" %}
+  </details>
+  {%- endif %}
 </div>
 {%- endif -%}

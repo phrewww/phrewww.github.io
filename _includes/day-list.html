@@ -13,6 +13,9 @@
 </div>
 {%- else %}
 {%- assign dl_months = dl_entries | group_by_exp: "e", "e.day | slice: 0, 7" %}
+{%- if dl_months.size > 1 %}
+<nav class="months" aria-label="Months">{% for m in dl_months %}<a href="#m-{{ m.name }}">{{ m.items.first.day | date: "%B %Y" }}</a>{% endfor %}</nav>
+{%- endif %}
 <div class="days">
   {%- for m in dl_months %}
   <section class="days-month" aria-labelledby="m-{{ m.name }}">
@@ -28,7 +31,7 @@
           </span>
           <span class="day-what">
             <span class="day-headline">{{ e.headline | default: e.title | escape }}</span>
-            <span class="day-count">{{ n_label }}</span>
+            {%- include stamp.html pg=e -%}<span class="day-count">{{ n_label }}{% if stamp_html != "" %}. {{ stamp_html }}{% endif %}</span>
           </span>
         </a>
         {%- assign dl_html = e.content -%}

@@ -28,17 +28,17 @@
 {%- assign st_cu_text = include.cu | default: "" -%}{%- if include.cu == true -%}{%- assign st_cu_text = "Catch-up" -%}{%- endif -%}
 {%- capture st_cu_chip -%}<span class="st st--cu">{{ st_cu_text }}</span>{%- endcapture -%}
 {%- if st_n == 0 -%}
-  {%- if include.cu -%}
+  {%- if st_cu_text != "" -%}
     {%- capture st_html -%}<p class="item-status"><span class="vh">Status: </span>{{ st_cu_chip }}</p>{%- endcapture -%}
     {%- assign st_text = st_cu_text -%}{%- assign st_short = st_cu_text -%}
   {%- else -%}
     {%- assign st_html = "" -%}{%- assign st_text = "" -%}
   {%- endif -%}
 {%- elsif st_n == 1 -%}
-  {%- capture st_html -%}<p class="item-status"><span class="vh">Status: </span>{{ st_one }}{% if include.cu %}<span class="vh">, </span>{{ st_cu_chip }}{% endif %}</p>{%- endcapture -%}
+  {%- capture st_html -%}<p class="item-status"><span class="vh">Status: </span>{{ st_one }}{% if st_cu_text != "" %}<span class="vh">, </span>{{ st_cu_chip }}{% endif %}</p>{%- endcapture -%}
   {%- assign st_text = st_one_text -%}
 {%- else -%}
-  {%- capture st_html -%}<div class="item-status item-status--multi"><p class="vh">Status of each flaw in this item:</p><ul>{{ st_rows }}</ul>{% if include.cu %}<p class="item-status-cu">{{ st_cu_chip }}</p>{% endif %}</div>{%- endcapture -%}
+  {%- capture st_html -%}<div class="item-status item-status--multi"><p class="vh">Status of each flaw in this item:</p><ul>{{ st_rows }}</ul>{% if st_cu_text != "" %}<p class="item-status-cu">{{ st_cu_chip }}</p>{% endif %}</div>{%- endcapture -%}
   {%- assign st_text = st_texts | remove_first: "~" | split: "~" | join: ". " -%}
 {%- endif -%}
-{%- if include.cu and st_n > 0 -%}{%- assign st_text = st_text | append: ". " | append: st_cu_text -%}{%- assign st_short = st_short | append: ", " | append: st_cu_text | downcase -%}{%- endif -%}
+{%- if st_cu_text != "" and st_n > 0 -%}{%- assign st_text = st_text | append: ". " | append: st_cu_text -%}{%- assign st_short = st_short | append: ", " | append: st_cu_text | downcase -%}{%- endif -%}

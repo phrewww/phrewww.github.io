@@ -2,4 +2,4 @@
 layout: null
 permalink: /feed.xml
 ---
-{% include atom.xml sections="watch,cyber" title="phrewww: both publications" subtitle="The AI & ML security watch and the Cyber security brief, one entry per publication per morning." self="/feed.xml" home="/" %}
+{% include atom.xml sections="watch,cyber" title="phrewww: both publications" subtitle="The AI & ML security watch and the Cyber security brief, one entry per publication per day." self="/feed.xml" home="/" %}

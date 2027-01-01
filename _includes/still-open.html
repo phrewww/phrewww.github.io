@@ -37,12 +37,12 @@
 {%- if include.mode == "feed" -%}
 {%- capture so_html -%}<h3>Still open</h3><p>Exploited in an earlier issue and without a full fix when this issue was compiled; still counted in the pressure level.</p><ul>{{ so_lis }}</ul>{%- endcapture -%}
 {%- else -%}
-{%- capture so_html -%}<section class="still-open" aria-labelledby="still-open-title">
-      <h2 class="still-open-title" id="still-open-title">Still open</h2>
+{%- capture so_html -%}<details class="still-open">
+      <summary><h2 class="still-open-title" id="still-open-title">Still open from earlier issues: {{ so_items.size }}</h2></summary>
       <div class="still-open-body">
         <p class="still-open-note">Exploited in an earlier issue and without a full fix when this issue was compiled. No new write-up today; each still counts in the pressure level.</p>
         <ul class="still-open-list">{{ so_lis }}</ul>
       </div>
-    </section>{%- endcapture -%}
+    </details>{%- endcapture -%}
 {%- endif -%}
 {%- endif -%}

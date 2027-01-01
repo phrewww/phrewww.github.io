@@ -101,13 +101,15 @@ layout: base
 <h2 class="item-title"{{ h_head }} <span class="item-date">{{ h_num }}</span></h2>{{ st_html }}{{ h_tail }}
   {%- endif -%}
   {%- if h_id != '' %}
-<p class="item-back"><a href="#toc-title">Back to contents</a></p>
+<p class="item-back"><a href="#toc-title">Back to contents</a> <a href="#{{ h_id }}">Link to this item</a></p>
   {%- endif -%}
   {%- comment -%} Contents entry: the title text, linked to kramdown's heading id, with the status in short. {%- endcomment -%}
   {%- assign toc_text = h_title | remove_first: h_attrs | remove_first: '>' | strip_html | strip -%}
   {%- capture toc_st -%}{% if st_short != "" %}<span class="toc-status"><span class="vh">: </span>{{ st_short }}</span>{% endif %}{%- endcapture -%}
+  {%- assign toc_do = "" -%}
+  {%- if ck contains '<p class="item-do">' -%}{%- assign do_txt = ck | split: '<p class="item-do">' | last | split: '</p>' | first | split: '</span></span>' | last | strip_html | strip -%}{%- capture toc_do -%}<span class="toc-do">{{ do_txt }}</span>{%- endcapture -%}{%- endif -%}
   {%- if h_id != '' -%}
-    {%- capture toc -%}{{ toc }}<li><a href="#{{ h_id }}"><span class="toc-text">{{ toc_text }}</span>{{ toc_st }}{{ toc_cn }}</a></li>{%- endcapture -%}
+    {%- capture toc -%}{{ toc }}<li><a href="#{{ h_id }}"><span class="toc-text">{{ toc_text }}</span>{{ toc_st }}{{ toc_cn }}</a>{{ toc_do }}</li>{%- endcapture -%}
   {%- else -%}
     {%- capture toc -%}{{ toc }}<li><span class="toc-text">{{ toc_text }}</span>{{ toc_st }}{{ toc_cn }}</li>{%- endcapture -%}
   {%- endif -%}
@@ -131,20 +133,25 @@ layout: base
 {%- for r in day_rows -%}{%- assign c = r | split: "^" -%}{%- if c[0] == page.day -%}{%- assign day_lv = c[3] | plus: 0 -%}{%- break -%}{%- endif -%}{%- endfor -%}
 {%- include still-open.html pg=page -%}
 
-<article class="frame digest{% if n_items == 0 %} digest--quiet{% endif %}" aria-labelledby="dateline">
+{%- include stamp.html pg=page -%}
+<article class="digest{% if n_items == 0 %} digest--quiet{% endif %}" aria-labelledby="dateline">
+  <div class="cover-wrap band">
+    <div class="frame claim">
+      <p class="claim-when"><time datetime="{{ page.day }}">{{ page.day | date: "%A %-d %B %Y" }}</time>{% if stamp_html != "" %} <span class="claim-stamp">{{ stamp_html }} <span class="nw">Amsterdam time</span></span>{% endif %}</p>
+      <h1 class="claim-title" id="dateline"><span class="vh">{{ sec.name | escape }}, {{ page.day }}: </span>{{ standfirst }}</h1>
+      {%- if stamp_note != "" %}
+      <p class="claim-note"><strong>Changed since {{ stamp_pub | date: "%H:%M" }}:</strong> {{ stamp_note }}</p>
+      {%- endif %}
+    </div>
+  </div>
+  <div class="frame">
   <header class="digest-head">
-    <h1 class="dateline" id="dateline"><span class="vh">{{ sec.name | escape }}, </span><time datetime="{{ page.day }}">{{ dateline }}</time></h1>
     <p class="digest-when">
-      <span class="digest-weekday">{{ page.day | date: "%A" }}</span>
-      <span class="digest-date">{{ page.day | date: "%-d %B %Y" }}</span>
       <span class="digest-count">{{ n_label }}</span>
       {%- if day_lv > 0 %}{% assign day_li = day_lv | minus: 1 %}
       <a class="digest-level" href="/pressure/#ms-{{ sec_key }}"><span class="pm-glyph" aria-hidden="true">{% for s in (1..5) %}<span{% if s <= day_lv %} class="is-on"{% endif %}></span>{% endfor %}</span>Pressure: {{ site.data.pressure.levels[day_li].name }}<span class="vh">, level {{ day_lv }} of 5</span></a>
       {%- endif %}
     </p>
-    {%- if standfirst != '' %}
-    <p class="standfirst">{{ standfirst }}</p>
-    {%- endif %}
     {%- if latest_day and latest_day.url != page.url %}
     <p class="digest-stale">This is an older issue: facts may have changed. Latest: <a href="{{ latest_day.url }}">{{ latest_day.day | date: "%A %-d %B" }}</a>.</p>
     {%- endif %}
@@ -188,5 +195,6 @@ layout: base
     {%- endif %}
     <a class="day-nav-all" href="{{ sec.url }}">All days<span class="vh"> of the {{ sec.name | escape }}</span></a>
   </nav>
+  </div>
 </article>
 {%- endunless -%}

@@ -1,11 +1,11 @@
 ---
 layout: watch
-title: "Sources checked every morning"
+title: "Sources checked every day"
 ---
 {%- assign src = site.data.sources -%}{%- assign freqs = "daily,weekly" | split: "," -%}
 <article class="pm">
-<h1 class="pm-title">Sources checked every morning</h1>
-<p class="pm-lede">Before searching the web, each morning run checks a fixed list of primary sources: government and CERT bulletins, vendor advisories and research teams' publications, plus three news sites for discovery. Sources marked weekly are checked on Mondays. Every audit log records what each check found or why it failed.</p>
+<h1 class="pm-title">Sources checked every day</h1>
+<p class="pm-lede">Before searching the web, each daily run checks a fixed list of primary sources: government and CERT bulletins, vendor advisories and research teams' publications, plus three news sites for discovery. Sources marked weekly are checked on Mondays. Every audit log records what each check found or why it failed.</p>
 {%- for pub in site.data.sections %}
 {%- assign key = pub[0] -%}{%- assign s = pub[1] -%}{%- assign lst = src[key] -%}
 <h2>{{ s.name }}</h2>

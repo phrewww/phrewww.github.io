@@ -6,13 +6,12 @@
 {%- assign f_latest = site.pages | where: f.key, true | sort: "day" | last -%}
 <article class="front band series-{{ include.id }}" aria-labelledby="front-{{ include.id }}">
   <h2 class="front-name" id="front-{{ include.id }}"><a href="{{ f.url }}">{{ f.name | escape }}</a></h2>
-  <p class="front-summary">{{ f.summary }}</p>
-  {%- include pressure-gauge.html id=include.id %}
   {%- if f_latest %}
   {%- include count-items.html page=f_latest %}
   <div class="front-latest">
-    <p class="front-date"><time datetime="{{ f_latest.day }}">{{ f_latest.day }}</time> <span class="front-weekday">{{ f_latest.day | date: "%A" }}, {{ n_label | downcase }}</span></p>
-    <p class="front-headline"><a href="{{ f_latest.url }}">{{ f_latest.headline | default: f_latest.title | escape }}</a></p>
+    {%- include stamp.html pg=f_latest %}
+    <p class="front-date"><time datetime="{{ f_latest.day }}">{{ f_latest.day | date: "%A %-d %B" }}</time>{% if stamp_html != "" %} <span class="front-stamp">{{ stamp_html }}</span>{% endif %} <span class="front-count">{{ n_label }}</span></p>
+    <p class="front-headline"><a href="{{ f_latest.url }}">{{ f_latest.headline | default: f_latest.title | escape | replace: "&#39;", "’" }}</a></p>
     <p class="front-actions">
       <a class="action action--primary" href="{{ f_latest.url }}">Read {{ f_latest.day | date: "%-d %B" }}<span class="vh"> in the {{ f.name | escape }}</span></a>
       <a class="action" href="{{ f.url }}">All days<span class="vh"> of the {{ f.name | escape }}</span></a>
@@ -23,4 +22,5 @@
     <p class="front-empty">{{ f.empty }}</p>
   </div>
   {%- endif %}
+  {%- include pressure-gauge.html id=include.id %}
 </article>

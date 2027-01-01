@@ -1,0 +1,24 @@
+{%- comment -%}
+  When an issue was published, from the day file's own clock times.
+  Optional front matter, all ISO 8601, quoted, with the Amsterdam offset:
+    published_at: "2027-01-01T11:17:06+01:00"   first publication; reruns keep it
+    updates:                                    one entry per same-day rerun
+      - time: "2027-01-01T11:57:22+01:00"
+        text: "what changed for the reader"
+  Missing or unreadable values show nothing, so older issues keep only a date.
+  Usage: {% include stamp.html pg=page %}
+  Sets stamp_html, stamp_note, stamp_pub and stamp_upd (ISO or "") .
+{%- endcomment -%}
+{%- assign stamp_html = "" -%}{%- assign stamp_note = "" -%}{%- assign stamp_pub = "" -%}{%- assign stamp_upd = "" -%}
+{%- assign stamp_n = include.pg.published_at | date: "%s" | plus: 0 -%}
+{%- if include.pg.published_at and stamp_n > 0 -%}
+{%- assign stamp_pub = include.pg.published_at -%}{%- assign stamp_upd = stamp_pub -%}
+{%- assign stamp_u = include.pg.updates | last -%}
+{%- assign stamp_un = stamp_u.time | date: "%s" | plus: 0 -%}
+{%- if stamp_u and stamp_un >= stamp_n -%}
+{%- assign stamp_upd = stamp_u.time -%}{%- assign stamp_note = stamp_u.text | escape -%}
+{%- capture stamp_html -%}Updated <time datetime="{{ stamp_upd }}">{{ stamp_upd | date: "%H:%M" }}</time>, first published <time datetime="{{ stamp_pub }}">{{ stamp_pub | date: "%H:%M" }}</time>{%- endcapture -%}
+{%- else -%}
+{%- capture stamp_html -%}Published <time datetime="{{ stamp_pub }}">{{ stamp_pub | date: "%H:%M" }}</time>{%- endcapture -%}
+{%- endif -%}
+{%- endif -%}

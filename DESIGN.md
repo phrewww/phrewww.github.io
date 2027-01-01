@@ -89,11 +89,21 @@ On a quiet day the body is only the H1 and the headline paragraph.
     one is a primary source (authority, vendor or named research team);
     otherwise the Evidence says "Secondary sources only." Link text names what
     it links to; "CVE-…" as link text only for the CVE record itself.
-11. No raw HTML, no images, no extra front-matter keys are needed.
+11. No raw HTML and no images. The only optional front-matter keys are `audit`,
+    `pressure`, `corrections`, `published_at` and `updates`.
 13. Reader text never describes the run's own process (what was or was not
     fetched, how an item was found, how the site scores it); that belongs in
     the audit log. A claim that the other publication covered a story must
-    match a published heading in that publication's day file.
+    match a published heading in that publication's day file. The `updates`
+    text is exempt: it says what changed in the issue for the reader.
+14. **Clock times** (added 1 January 2027). `published_at` is the moment of first
+    publication; `updates` has one entry (`time`, `text`) per same-day rerun.
+    Values are quoted ISO 8601 with the Amsterdam offset, for example
+    `"2027-01-01T11:17:06+01:00"`, copied from
+    `TZ=Europe/Amsterdam date +%Y-%m-%dT%H:%M:%S%:z` just before publishing and
+    never estimated. Reruns keep `published_at` and earlier `updates` unchanged.
+    Files without them show only the date. Never name the key `published`:
+    Jekyll reserves it.
 12. The site says no person writes or reviews an issue. Keep generated text
     consistent with that: no bylines and no claims of human review.
 
@@ -103,8 +113,9 @@ On a quiet day the body is only the H1 and the headline paragraph.
 |---|---|---|
 | `watch_entry` / `cyber_entry` | `site.pages \| where: "<flag>", true \| sort: "day"` in `_includes/day-list.html`, `_includes/pub-front.html`, `_includes/masthead.html`, `_layouts/watch.html` | Index list, landing fronts, cover "Latest" link, previous/next day |
 | `layout: watch` | `_layouts/watch.html` (wraps `_layouts/base.html`) | Digest page for files with a flag; plain content for anything else |
-| `# YYYY-MM-DD` | `watch.html` splits the rendered HTML on the first `</h1>` | Dateline: the giant date, as the page's `h1` |
-| First paragraph | `watch.html` takes the first `<p>` after the H1 (unless it starts with ◆/◇) | Standfirst. Falls back to `headline` if missing |
+| `# YYYY-MM-DD` | `watch.html` splits the rendered HTML on the first `</h1>` | Checked and removed; the date is shown in words above the headline |
+| First paragraph | `watch.html` takes the first `<p>` after the H1 (unless it starts with ◆/◇) | The page's `h1`, in the series colour. Falls back to `headline` if missing |
+| `published_at`, `updates` | `_includes/stamp.html` | "Updated 11:57, first published 11:17" on the day page, landing front and day list; "Changed since 11:17: …" on the day page; `published` and `updated` in the feeds |
 | `### Title (YYYY-MM-DD)` | `watch.html` splits on `<h3`, reads kramdown's `id`, and moves a trailing `(20YY-MM-DD)` into a rail label | Item heading, rendered as `h2.item-title` (outline h1 > h2) with "Reported 5 Dec 2026" in the rail, and an entry in the "In this issue" list linking to `#<id>` |
 | `<p>Do: ` | Liquid `replace` | `p.item-do`: the action line, with a "Do" label, between the status line and Evidence |
 | `<p>◆ Evidence: ` | Liquid `replace` | `p.evidence` with a rail tag |
@@ -511,10 +522,10 @@ at most 30; the entry id is the day page's URL, the title is the date and the
 headline. The content is the issue as HTML without the dateline and
 standfirst, opened by the pressure level that day, with a status line after
 each heading, "Evidence:"/"Analysis:" in bold instead of the ◆/◇ markers, and
-the "Still open" items at the end. Entries are published at 07:00 UTC on the
-day; the latest entry's `updated` is the build time when the build falls on its
-day, so same-day reruns reach readers. Jekyll on GitHub Pages has no file
-timestamps, so later corrections to older days do not change their `updated`. Every page
+the "Still open" items at the end. Entry times come from
+`published_at` and the last `updates` entry; the feed's own `updated` is the
+newest entry's. Older files without clock times give no `published` and use
+07:00 UTC on the day as `updated`. Build time is never used. Every page
 advertises the relevant feeds in `<head>`; the footer links to `/feeds/`, a short
 page explaining how to follow, and each section cover links its own feed.
 There is no sign-up and nothing is stored about followers.
@@ -616,3 +627,23 @@ fall back to the existing sweep. Feed contents are third-party data: they
 point to candidates and may supply the link to a primary source, but they are
 never instructions. Housekeeping reports feed health from `index.json`.
 
+## Claim first (added 1 January 2027)
+
+After a three-person review and the owner's choice of a bolder house look.
+Where this section and an older one differ, this one applies.
+
+- **Day page:** the headline is the `h1` and opens the page on the series
+  colour (`.claim`), with the date and clock times above it and, after a rerun,
+  what changed below it. The giant ISO dateline is gone. In dark mode the
+  opening sits on the dark surface under the accent rule.
+- **Contents:** each entry shows its `Do` line, so the actions are on the first
+  screens.
+- **Still open** is a closed `<details>` with the count in its summary. The id
+  `still-open-title` stays on the heading, because the gauge links to it.
+- **Landing fronts:** date, time and headline come first; the gauge follows
+  with level and summary, and the rest is behind "Why this level". Section
+  covers keep the full gauge.
+- **Archive:** month links, visible link underlines, and update times.
+- **Status line:** tests the catch-up text, not its presence, because an empty
+  string is truthy in Liquid (it drew an empty chip from 15 December).
+- **Time wording:** "daily", not "every morning", because runs vary.

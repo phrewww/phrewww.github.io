@@ -1230,3 +1230,49 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
 .pm-tag { display: inline-block; font-size: var(--text-xs); line-height: 1.3; padding: .05rem .4rem; border: 1px solid currentColor; border-radius: .25rem; white-space: nowrap; vertical-align: .1em; }
 .pm-sources { padding-left: 1.1rem; max-width: 68ch; }
 .pm-sources li { margin: .35rem 0; }
+
+/* ==== Claim first (draft, 1 January 2027) ==================================
+   The day's headline opens the page in the series colour; the date and the
+   clock times sit above it. Long reading stays on the plain page. */
+.claim { display: grid; gap: var(--space-4); padding-block: clamp(1.75rem, 1rem + 4vw, 4rem) clamp(1.75rem, 1rem + 3vw, 3.25rem); }
+.claim-when { display: flex; flex-wrap: wrap; gap: 0 var(--space-4); font-size: var(--text-sm); font-weight: 650; line-height: 1.5; }
+.claim-stamp { font-weight: 450; }
+.claim-title {
+  max-width: 24ch; font-size: clamp(1.75rem, 1.05rem + 3.1vw, 3.5rem); font-weight: 800; font-stretch: 112%;
+  line-height: 1.04; letter-spacing: -0.028em; text-wrap: balance; hyphens: manual; overflow-wrap: break-word;
+}
+.claim-note { max-width: 40rem; font-size: var(--text-sm); line-height: 1.5; }
+.digest { padding-top: 0; }
+.digest-head { padding-top: var(--space-6); }
+.digest-note { margin-top: 0; padding-top: 0.55rem; }
+.toc-do { display: block; margin: -0.15rem 0 0.9rem 1.75rem; font-size: var(--text-sm); line-height: 1.45; }
+.toc-do::before { content: "Do"; margin-right: 0.45rem; padding: 0 0.35rem; background: var(--text); color: var(--surface); font-weight: 700; }
+.still-open { display: block; padding-left: calc(var(--rail) + var(--rail-gap)); max-width: calc(var(--rail) + var(--rail-gap) + var(--measure)); }
+.still-open summary { display: flex; align-items: center; min-height: var(--target); cursor: pointer; border-bottom: var(--rule-thin) solid var(--rule); }
+.still-open summary::before, .gauge-why summary::before { content: "+"; width: 1.25rem; font-weight: 700; }
+.still-open[open] summary::before, .gauge-why[open] summary::before { content: "\2212"; }
+.still-open summary::-webkit-details-marker, .gauge-why summary::-webkit-details-marker { display: none; }
+.still-open-title { padding-top: 0; font-size: var(--text-base); }
+.still-open .so-name a { display: inline-flex; align-items: center; min-height: var(--target); }
+.item-back { display: flex; flex-wrap: wrap; gap: 0 var(--space-5); }
+.day-items a { padding-block: 0.5rem; text-decoration-color: var(--accent); }
+.months { display: flex; flex-wrap: wrap; gap: 0 var(--space-5); padding-top: var(--space-5); font-weight: 600; }
+.months a { display: inline-flex; align-items: center; min-height: var(--target); }
+/* Fronts: news first, the gauge in short below it. */
+.front { display: flex !important; }
+.front-name { font-size: var(--text-lg); font-stretch: var(--wdth-normal); font-weight: 700; letter-spacing: -0.01em; }
+.front-latest { padding-top: var(--space-4); }
+.front-date { gap: 0 var(--space-4); margin-bottom: var(--space-3); font-size: var(--text-sm); line-height: 1.5; }
+.front-date time { font-size: inherit; font-weight: 650; font-stretch: normal; line-height: inherit; letter-spacing: 0; }
+.front-stamp time { font-weight: inherit; }
+.front-stamp, .front-count { color: var(--band-muted); }
+.front-headline { max-width: 26ch; font-family: var(--font-sans); font-size: clamp(1.5rem, 1.2rem + 1.1vw, 2rem); font-weight: 800; font-stretch: 112%; line-height: 1.06; letter-spacing: -0.025em; text-wrap: balance; }
+.front .gauge { display: block !important; }
+.gauge-why summary { display: flex; align-items: center; min-height: var(--target); font-size: var(--text-sm); font-weight: 600; cursor: pointer; }
+@media (max-width: 52rem) {
+  .still-open { padding-left: 0; }
+}
+
+@media (prefers-color-scheme: dark) { .cover-wrap.band .claim { width: 100%; padding-block: clamp(1.5rem, 1rem + 2vw, 2.5rem) 0; } .front-date time { color: inherit; } }
+@media (min-width: 52.0625rem) { .front-latest { flex: 1 1 auto; } .front .gauge { flex: none; } }
+@media print { .still-open > *, .gauge-why > * { display: block; } }
