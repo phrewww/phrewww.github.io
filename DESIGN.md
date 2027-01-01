@@ -656,3 +656,17 @@ misread). A better source corrects the item; it does not remove it. The
 eight-item limit applies to the first run of the day only, so a rerun may take
 the page past eight. The `updates` entry names what was added, and what was
 removed and why it was wrong.
+
+## Two cyber runs a day (added 1 January 2027)
+
+Approved by the owner. The Cyber security brief runs at 07:25 and again at
+18:25 Amsterdam time; the AI & ML security watch still runs once, at 07:40.
+The evening cyber run is a planned same-day rerun, not a repair: it follows
+"Published stories stay", and housekeeping should count what it added rather
+than report it as a failed morning. Unranked catch-up candidates in the morning
+audit log are kept in the evening log.
+
+The cyber run now also reads the `feeds` branch (see "Feed collector"); until
+1 January its task text did not allow that. A feed fetched less than six hours
+before the run replaces the sweep of the entry it covers. An older one is still
+read for candidates, but the sweep of that entry is done as well.
