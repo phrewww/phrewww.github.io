@@ -8,10 +8,10 @@
  ],
  "covers": null,
  "source": "https://api.msrc.microsoft.com/update-guide/rss",
- "fetched_at": "2027-01-01T13:53:16Z",
+ "fetched_at": "2027-01-01T16:54:09Z",
  "status": "ok",
  "items_total": 6050,
- "items_14d": 150,
+ "items_14d": 144,
  "newest": "2026-12-30T16:00:00Z",
  "items": [
   {
@@ -1452,66 +1452,6 @@
    "summary": "Information published.",
    "cves": [
     "CVE-2026-147884"
-   ]
-  },
-  {
-   "title": "Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200",
-   "published": "2026-12-18T16:00:00Z",
-   "updated": null,
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "cves": [
-    "CVE-2026-153200"
-   ]
-  },
-  {
-   "title": "Chromium CVE-2026-153201: Incorrect authorization in Core in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201",
-   "published": "2026-12-18T16:00:00Z",
-   "updated": null,
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "cves": [
-    "CVE-2026-153201"
-   ]
-  },
-  {
-   "title": "Chromium CVE-2026-153202: Use after free in DOM in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153202",
-   "published": "2026-12-18T16:00:00Z",
-   "updated": null,
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "cves": [
-    "CVE-2026-153202"
-   ]
-  },
-  {
-   "title": "Chromium CVE-2026-153096: Type confusion in V8 in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153096",
-   "published": "2026-12-18T16:00:00Z",
-   "updated": null,
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "cves": [
-    "CVE-2026-153096"
-   ]
-  },
-  {
-   "title": "Chromium CVE-2026-153097: Use after free in UI in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153097",
-   "published": "2026-12-18T16:00:00Z",
-   "updated": null,
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "cves": [
-    "CVE-2026-153097"
-   ]
-  },
-  {
-   "title": "Chromium CVE-2026-153203: Use after free in Loader in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153203",
-   "published": "2026-12-18T16:00:00Z",
-   "updated": null,
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "cves": [
-    "CVE-2026-153203"
    ]
   }
  ]
