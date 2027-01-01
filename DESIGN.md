@@ -670,3 +670,8 @@ The cyber run now also reads the `feeds` branch (see "Feed collector"); until
 1 January its task text did not allow that. A feed fetched less than six hours
 before the run replaces the sweep of the entry it covers. An older one is still
 read for candidates, but the sweep of that entry is done as well.
+
+The limit on missed stories is per run type, not per day: the first cyber run
+may include two (four on a thin day), and same-day reruns may together add two
+more. Exploited flaws in widely used products without a fix stay exempt. The
+AI & ML security watch keeps its limit per day.
