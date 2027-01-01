@@ -8,10 +8,10 @@
  ],
  "covers": "NCSC-NL nieuws",
  "source": "https://feeds.ncsc.nl/nieuws.rss",
- "fetched_at": "2027-01-01T07:34:48Z",
+ "fetched_at": "2027-01-01T13:53:13Z",
  "status": "ok",
  "items_total": 452,
- "items_14d": 12,
+ "items_14d": 8,
  "newest": "2026-12-30T14:24:21Z",
  "items": [
   {
@@ -88,45 +88,6 @@
     "CVE-2026-155120",
     "CVE-2026-155121"
    ]
-  },
-  {
-   "title": "Kwetsbaarheid in Node.js JSON-parser met risico op misbruik",
-   "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-nodejs-json-parser-met-risico-op-misbruik",
-   "published": "2026-12-18T10:53:14Z",
-   "updated": null,
-   "summary": "Er is een kwetsbaarheid gevonden in Node.js, specifiek in de JSON-parser van de V8 JavaScript-engine. Deze kwetsbaarheid heeft het nummer CVE-2026-143945 en wordt beoordeeld met een 'middelmatige' kans op misbruik en een 'hoge' mogelijke schade. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt dit als een ernstige kwetsbaarheid waarbij een aanvaller het systeem kan laten crashen of in sommig…",
-   "cves": [
-    "CVE-2026-143945"
-   ]
-  },
-  {
-   "title": "Kwetsbaarheid in SonicWall SMA 1000 Series met risico op misbruik",
-   "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-sonicwall-sma-1000-series-met-risico-op-misbruik",
-   "published": "2026-12-18T10:51:58Z",
-   "updated": null,
-   "summary": "Er is een ernstige kwetsbaarheid gevonden in SonicWall Secure Mobile Access (SMA) 1000 Series, met het kenmerk CVE-2026-152654 en een hoge CVSS-score van 9.8. Deze kwetsbaarheid kan worden misbruikt door kwaadwillenden die toegang hebben tot de beheerinterface van het apparaat. De kans op misbruik en de mogelijke schade worden beide als 'hoog' beoordeeld.",
-   "cves": [
-    "CVE-2026-152654"
-   ]
-  },
-  {
-   "title": "Kwetsbaarheden in VMware Workstation, Fusion en vCenter",
-   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-vmware-workstation-fusion-en-vcenter",
-   "published": "2026-12-18T10:34:34Z",
-   "updated": null,
-   "summary": "Er zijn meerdere kwetsbaarheden gevonden in VMware Workstation, Fusion en vCenter met CVE-nummers van CVE-2026-149556 tot en met CVE-2026-149567. Sommige kwetsbaarheden hebben een hoge ernst met een CVSS-score van 9,3. De kans op misbruik wordt als 'middelmatig' beoordeeld, maar de mogelijke schade is 'groot'. Het advies is om de beschikbare updates zo snel mogelijk te installeren om risico's te b…",
-   "cves": [
-    "CVE-2026-149556",
-    "CVE-2026-149567"
-   ]
-  },
-  {
-   "title": "Waarschuwing: Oplichters gebruiken nagemaakte NCSC-website",
-   "link": "https://www.ncsc.nl/nieuws/waarschuwing-oplichters-gebruiken-nagemaakte-ncsc-website",
-   "published": "2026-12-18T09:00:00Z",
-   "updated": null,
-   "summary": "Momenteel zijn er oplichters actief die zich telefonisch voordoen als bankmedewerker en doorverwijzen naar een nagemaakte website van het Nationaal Cyber Security Centrum (NCSC). Het NCSC heeft hier aangifte van gedaan.",
-   "cves": []
   }
  ]
 }

@@ -9,10 +9,10 @@
  ],
  "covers": "NCSC-NL beveiligingsadviezen",
  "source": "https://advisories.ncsc.nl/rss/advisories",
- "fetched_at": "2027-01-01T07:34:47Z",
+ "fetched_at": "2027-01-01T13:53:12Z",
  "status": "ok",
  "items_total": 25,
- "items_14d": 15,
+ "items_14d": 10,
  "newest": "2026-12-30T15:51:42Z",
  "items": [
   {
@@ -99,51 +99,6 @@
    "cves": [
     "CVE-2026-155120",
     "CVE-2026-155121"
-   ]
-  },
-  {
-   "title": "NCSC-2026-0593 [1.00] [M/H] Kwetsbaarheid verholpen in Keycloak",
-   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0593",
-   "published": "2026-12-18T13:11:17Z",
-   "updated": null,
-   "summary": "Red Hat heeft een kwetsbaarheid verholpen in Keycloak. De kwetsbaarheid bevindt zich in de afhandeling van de identity provider broker login flow, waarbij Keycloak niet bijhoudt welke gebruiker de flow heeft afgerond. De kwetsbaarheid treft omgevingen die gebruikmaken van externe identity brokering. Het gaat om upstream Keycloak 26.8.2, Red Hat build of Keycloak 26.4 en 26.6 en Red Hat Single Sign…",
-   "cves": []
-  },
-  {
-   "title": "NCSC-2026-0592 [1.00] [M/H] Kwetsbaarheid verholpen in Node.js",
-   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0592",
-   "published": "2026-12-18T10:36:59Z",
-   "updated": null,
-   "summary": "Node.js Foundation heeft een kwetsbaarheid verholpen in Node.js versies 26.x en 27.x. De kwetsbaarheid betreft een use-after-free in de JSON parser van de V8 JavaScript-engine. Een niet-geauthenticeerde aanvaller kan de kwetsbaarheid op afstand misbruiken door speciaal geprepareerde, ongeldig gevormde JSON-data aan een kwetsbare applicatie aan te bieden. Succesvol misbruik kan leiden tot een crash…",
-   "cves": []
-  },
-  {
-   "title": "NCSC-2026-0591 [1.00] [H/H] Kwetsbaarheid verholpen in SonicWall SMA 1000 Series",
-   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0591",
-   "published": "2026-12-18T10:31:53Z",
-   "updated": null,
-   "summary": "SonicWall heeft een kritieke kwetsbaarheid bekendgemaakt in SonicWall Secure Mobile Access (SMA) 1000 Series. De kwetsbaarheid treft de modellen 6210, 7210 en 8200v met firmwareversie 12.4.3-03670 en oudere 12.4.x-versies. SonicWall meldt vermoedelijke pogingen tot misbruik van de kwetsbaarheid. Voor succesvol misbruik moet de kwaadwillende netwerktoegang hebben tot de beheerinterface. Succesvol m…",
-   "cves": []
-  },
-  {
-   "title": "NCSC-2026-0590 [1.00] [M/H] Kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter",
-   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0590",
-   "published": "2026-12-18T09:03:47Z",
-   "updated": null,
-   "summary": "VMware heeft meerdere kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter. Van de twaalf kwetsbaarheden in de reeks CVE-2026-149556 tot en met CVE-2026-149567 geeft Broadcom er drie de hoogste CVSS 3.1-basisscore van 9.3. Bij elk van deze drie kan een aanvaller met lokale beheerdersrechten in een virtuele machine zonder verdere gebruikersinteractie code uitvoeren op het hostsysteem. …",
-   "cves": [
-    "CVE-2026-149556",
-    "CVE-2026-149567"
-   ]
-  },
-  {
-   "title": "NCSC-2026-0589 [1.00] [M/H] Kwetsbaarheid verholpen in Ping Identity PingAM",
-   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0589",
-   "published": "2026-12-18T08:08:29Z",
-   "updated": null,
-   "summary": "Ping Identity heeft een kwetsbaarheid verholpen in PingAM. De kwetsbaarheid treft standaard, niet-geharde self-hosted omgevingen van PingAM, waaronder standalone PingAM met PingIDM en ForgeOps-omgevingen, als self-service registratie in de top-level realm beschikbaar is gesteld. Het gaat om PingAM 7.0.0 tot en met 8.1.1. De kwetsbaarheid met kenmerk CVE-2026-133146 heeft een CVSS-score van 9.5 en …",
-   "cves": [
-    "CVE-2026-133146"
    ]
   }
  ]

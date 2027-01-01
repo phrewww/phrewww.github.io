@@ -9,12 +9,36 @@
  ],
  "covers": null,
  "source": "https://www.security.nl/rss/headlines.xml",
- "fetched_at": "2027-01-01T07:34:56Z",
+ "fetched_at": "2027-01-01T13:53:21Z",
  "status": "ok",
  "items_total": 50,
  "items_14d": 50,
- "newest": "2026-12-31T23:01:00Z",
+ "newest": "2027-01-01T09:09:00Z",
  "items": [
+  {
+   "title": "Politie getroffen door datalek, stopt tijdelijk met verwerken van sollicitaties",
+   "link": "https://www.security.nl/posting/968302/Politie+getroffen+door+datalek%2C+stopt+tijdelijk+met+verwerken+van+sollicitaties?channel=rss",
+   "published": "2027-01-01T09:09:00Z",
+   "updated": null,
+   "summary": "De politie kan door een datalek bij een externe leverancier tijdelijk geen sollicitaties verwerken. Ook is nog onduidelijk ...",
+   "cves": []
+  },
+  {
+   "title": "AP ziet aantal gemelde datalekken door cyberaanvallen verdubbelen naar 5.000",
+   "link": "https://www.security.nl/posting/968301/AP+ziet+aantal+gemelde+datalekken+door+cyberaanvallen+verdubbelen+naar+5_000?channel=rss",
+   "published": "2027-01-01T08:59:38Z",
+   "updated": null,
+   "summary": "Het aantal datalekken veroorzaakt door cyberaanvallen dat vorig jaar bij de Autoriteit Persoonsgegevens (AP) werd gemeld is ...",
+   "cves": []
+  },
+  {
+   "title": "NIBC haalt website offline wegens 'aanhoudende cyberactiviteiten'",
+   "link": "https://www.security.nl/posting/968299/NIBC+haalt+website+offline+wegens+%27aanhoudende+cyberactiviteiten%27?channel=rss",
+   "published": "2027-01-01T08:49:45Z",
+   "updated": null,
+   "summary": "NIBC heeft haar reguliere website wegens 'aanhoudende cyberactiviteiten' offline gehaald, zo meldt de bank in een boodschap op ...",
+   "cves": []
+  },
   {
    "title": "Security.NL wenst iedereen een gelukkig nieuwjaar!",
    "link": "https://www.security.nl/posting/968036/Security_NL+wenst+iedereen+een+gelukkig+nieuwjaar%21?channel=rss",
@@ -389,30 +413,6 @@
    "published": "2026-12-28T12:31:00Z",
    "updated": null,
    "summary": "In Canada is een run op contant geld ontstaan na een waarschuwing over cyberaanvallen, die het digitale betalingsverkeer kunnen ...",
-   "cves": []
-  },
-  {
-   "title": "Bastion Hotels getroffen door datalek: paspoortnummers gasten gestolen",
-   "link": "https://www.security.nl/posting/967647/Bastion+Hotels+getroffen+door+datalek%3A+paspoortnummers+gasten+gestolen?channel=rss",
-   "published": "2026-12-28T12:13:10Z",
-   "updated": null,
-   "summary": "Hotelketen Bastion Hotels is opnieuw getroffen door een datalek, waarbij onder andere paspoort-, identiteitskaart- en ...",
-   "cves": []
-  },
-  {
-   "title": "Banken Van Breda en Delen schakelden uit voorzorg app en website uit",
-   "link": "https://www.security.nl/posting/967599/Banken+Van+Breda+en+Delen+schakelden+uit+voorzorg+app+en+website+uit?channel=rss",
-   "published": "2026-12-28T09:14:00Z",
-   "updated": null,
-   "summary": "De banken Van Breda en Delen hebben de afgelopen dagen hun app en website 's nachts uit voorzorg uitgeschakeld. \"Met de ...",
-   "cves": []
-  },
-  {
-   "title": "PaperCut waarschuwt voor misbruik van lek in printservers, werkt aan patch",
-   "link": "https://www.security.nl/posting/967596/PaperCut+waarschuwt+voor+misbruik+van+lek+in+printservers%2C+werkt+aan+patch?channel=rss",
-   "published": "2026-12-28T08:12:00Z",
-   "updated": null,
-   "summary": "Softwarebedrijf PaperCut waarschuwt dat aanvallers actief misbruik maken van een beveiligingslek in PaperCut NG/MF-servers en ...",
    "cves": []
   }
  ]

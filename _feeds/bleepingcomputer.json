@@ -9,12 +9,20 @@
  ],
  "covers": null,
  "source": "https://www.bleepingcomputer.com/feed/",
- "fetched_at": "2027-01-01T07:34:56Z",
+ "fetched_at": "2027-01-01T13:53:21Z",
  "status": "ok",
  "items_total": 15,
  "items_14d": 15,
- "newest": "2026-12-31T20:56:54Z",
+ "newest": "2027-01-01T13:31:39Z",
  "items": [
+  {
+   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+   "published": "2027-01-01T13:31:39Z",
+   "updated": null,
+   "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+   "cves": []
+  },
   {
    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
    "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
@@ -126,16 +134,6 @@
    "updated": null,
    "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
    "cves": []
-  },
-  {
-   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-   "published": "2026-12-29T19:17:32Z",
-   "updated": null,
-   "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-   "cves": [
-    "CVE-2026-81735"
-   ]
   }
  ]
 }

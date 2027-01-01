@@ -8,10 +8,10 @@
  ],
  "covers": "OpenAI security news",
  "source": "https://openai.com/news/rss.xml",
- "fetched_at": "2027-01-01T07:35:01Z",
+ "fetched_at": "2027-01-01T13:53:25Z",
  "status": "ok",
  "items_total": 1492,
- "items_14d": 13,
+ "items_14d": 10,
  "newest": "2026-12-23T00:00:00Z",
  "items": [
   {
@@ -92,30 +92,6 @@
    "published": "2026-12-21T00:00:00Z",
    "updated": null,
    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-   "cves": []
-  },
-  {
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "link": "https://openai.com/index/human-oversight-of-ai-research",
-   "published": "2026-12-18T11:30:00Z",
-   "updated": null,
-   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-   "cves": []
-  },
-  {
-   "title": "How we built Intelligent UI in ChatGPT",
-   "link": "https://openai.com/index/how-we-built-intelligent-ui",
-   "published": "2026-12-18T08:00:00Z",
-   "updated": null,
-   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-   "cves": []
-  },
-  {
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "link": "https://openai.com/index/introducing-gpt-live-1-2",
-   "published": "2026-12-18T08:00:00Z",
-   "updated": null,
-   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
    "cves": []
   }
  ]

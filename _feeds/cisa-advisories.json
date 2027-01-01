@@ -8,10 +8,10 @@
  ],
  "covers": null,
  "source": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
- "fetched_at": "2027-01-01T07:34:47Z",
+ "fetched_at": "2027-01-01T13:53:11Z",
  "status": "ok",
  "items_total": 30,
- "items_14d": 7,
+ "items_14d": 6,
  "newest": "2026-12-31T12:00:00Z",
  "items": [
   {
@@ -83,19 +83,6 @@
    "cves": [
     "CVE-2026-138442",
     "CVE-2026-145459"
-   ]
-  },
-  {
-   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-   "published": "2026-12-18T12:00:00Z",
-   "updated": null,
-   "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use …",
-   "cves": [
-    "CVE-2026-146857",
-    "CVE-2026-146859",
-    "CVE-2026-146868",
-    "CVE-2026-146879"
    ]
   }
  ]
