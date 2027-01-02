@@ -8,12 +8,28 @@
  ],
  "covers": "GitHub security advisories of major AI projects",
  "source": "vllm-project/vllm, langchain-ai/langchain, ollama/ollama, BerriAI/litellm, ggml-org/llama.cpp, run-llama/llama_index, modelcontextprotocol/servers",
- "fetched_at": "2027-01-02T07:01:56Z",
+ "fetched_at": "2027-01-02T12:33:47Z",
  "status": "ok",
  "items_total": 112,
- "items_14d": 18,
- "newest": "2027-01-01T21:54:14Z",
+ "items_14d": 20,
+ "newest": "2027-01-02T11:16:14Z",
  "items": [
+  {
+   "title": "GHSA-xg66-4vrq-cx95: Denial of service in vLLM video chat via unbounded fps parameter",
+   "link": "https://github.com/vllm-project/vllm/security/advisories/GHSA-xg66-4vrq-cx95",
+   "published": "2027-01-02T11:16:14Z",
+   "updated": "2027-01-02T11:16:15Z",
+   "summary": "Repository vllm-project/vllm. Severity medium. Packages: vllm. ### Summary A vLLM OpenAI-compatible server serving a video-capable multimodal model accepted request-controlled `media_io_kwargs` on `/v1/chat/completions` and `/v1/responses`. The inner values were passed through to the video decoder without validation. In `DynamicVideoBackend.compute_frames_index_to_sample`, attacker-controlled `fps…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-57v8-j3x2-943f: Out-of-bounds device read in the GPTQ dequant/GEMM CUDA kernel via an unvalidated act-order g_idx",
+   "link": "https://github.com/vllm-project/vllm/security/advisories/GHSA-57v8-j3x2-943f",
+   "published": "2027-01-02T11:15:36Z",
+   "updated": "2027-01-02T11:15:36Z",
+   "summary": "Repository vllm-project/vllm. Severity medium. Packages: vllm. The CUDA GPTQ dequant/GEMM kernel reads the group index for the scales and zero-points straight from the model-supplied act-order permutation g_idx and uses it to index the scales / qzeros matrices with no bounds check. A GPTQ checkpoint whose g_idx contains an out-of-range group index makes the kernel read GPU global memory far outsid…",
+   "cves": []
+  },
   {
    "title": "GHSA-787h-3pcj-2q7j: mcp-server-fetch: robots.txt check misses Windows trailing dot/space and NTFS ::$DATA path spellings",
    "link": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-787h-3pcj-2q7j",

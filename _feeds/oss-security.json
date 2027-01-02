@@ -9,12 +9,20 @@
  ],
  "covers": "oss-security mailing list",
  "source": "https://seclists.org/rss/oss-sec.rss",
- "fetched_at": "2027-01-02T07:01:52Z",
+ "fetched_at": "2027-01-02T12:33:43Z",
  "status": "ok",
  "items_total": 15,
  "items_14d": 15,
- "newest": "2027-01-02T02:23:55Z",
+ "newest": "2027-01-02T07:15:13Z",
  "items": [
+  {
+   "title": "Secureboot bypass using shim >=15.7",
+   "link": "https://seclists.org/oss-sec/2027/q1/10",
+   "published": "2027-01-02T07:15:13Z",
+   "updated": null,
+   "summary": "Posted by Radek Pilar on Jan 01 Happy new year everyone! shim since version 15.7 can be used to bypass UEFI Secure Boot, assuming attacker has root/Administrator access on system not booted using shim. The issue is quite trivial: 0. Attacker with superuser access sets non-volatile MokListRT EFI variable with their certificate. 1. efi_main() calls load_unbundled_trust() before calling import_mok_st…",
+   "cves": []
+  },
   {
    "title": "Re: LLMs reviewing LLM authored code and security gates (was: Northstar web browser)",
    "link": "https://seclists.org/oss-sec/2027/q1/9",
@@ -131,14 +139,6 @@
    "published": "2026-12-31T21:35:14Z",
    "updated": null,
    "summary": "Posted by Stefan Westerfeld on Dec 31 Hi! I'm the upstream maintainer of gst123. I've released gst123 0.5.1 and 1.0.0, which both fix a security vulnerability affecting gst123 versions 0.1.3 through 0.5.0. A stack-based buffer overflow in HTTP response parsing allows a malicious server, or an attacker able to modify network traffic, to crash gst123 and potentially execute arbitrary code when a use…",
-   "cves": []
-  },
-  {
-   "title": "Fwd: Security vulnerabilities fixed in WeeChat 4.10.7",
-   "link": "https://seclists.org/oss-sec/2026/q4/1423",
-   "published": "2026-12-31T21:33:17Z",
-   "updated": null,
-   "summary": "Posted by Sam James on Dec 31 -------------------- Start of forwarded message -------------------- Date: Thu, 31 Dec 2026 14:17:12 +0100 From: Sébastien Helleu <flashcode () flashtux org> To: weechat-security () nongnu org Subject: Security vulnerabilities fixed in WeeChat 4.10.7 Hi all, 32 security vulnerabilities have been fixed in WeeChat 4.10.7, which was released on December 31, 2026: - WSA-2…",
    "cves": []
   }
  ]

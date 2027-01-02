@@ -9,12 +9,44 @@
  ],
  "covers": null,
  "source": "https://www.security.nl/rss/headlines.xml",
- "fetched_at": "2027-01-02T07:01:55Z",
+ "fetched_at": "2027-01-02T12:33:46Z",
  "status": "ok",
  "items_total": 50,
  "items_14d": 50,
- "newest": "2027-01-01T09:09:00Z",
+ "newest": "2027-01-02T08:11:56Z",
  "items": [
+  {
+   "title": "Gemeenten vinden oplossing voor uitkeringen na security-incident BNG",
+   "link": "https://www.security.nl/posting/968384/Gemeenten+vinden+oplossing+voor+uitkeringen+na+security-incident+BNG?channel=rss",
+   "published": "2027-01-02T08:11:56Z",
+   "updated": null,
+   "summary": "Nederlandse gemeenten kunnen nog altijd geen uitkeringen en leefgeld via de Bank Nederlandse Gemeenten (BNG) uitbetalen, maar ...",
+   "cves": []
+  },
+  {
+   "title": "Rabobank laat klanten wegens cyberdreiging geen spaarrekening openen",
+   "link": "https://www.security.nl/posting/968381/Rabobank+laat+klanten+wegens+cyberdreiging+geen+spaarrekening+openen?channel=rss",
+   "published": "2027-01-02T08:01:59Z",
+   "updated": null,
+   "summary": "De Rabobank laat klanten wegens 'de aanhoudende cyberdreiging' tijdelijk geen spaarrekening openen, aanpassen of sluiten. \"De ...",
+   "cves": []
+  },
+  {
+   "title": "Onderzoekers waarschuwen voor nieuwe aanval gericht tegen iPhones",
+   "link": "https://www.security.nl/posting/968379/Onderzoekers+waarschuwen+voor+nieuwe+aanval+gericht+tegen+iPhones?channel=rss",
+   "published": "2027-01-02T07:55:05Z",
+   "updated": null,
+   "summary": "Onderzoekers waarschuwen voor een nieuwe aanval gericht tegen iPhones met iOS 27, waarbij wordt geprobeerd om session cookies ...",
+   "cves": []
+  },
+  {
+   "title": "WoningNet haalt website wegens meerdere cyberaanvallen offline",
+   "link": "https://www.security.nl/posting/968377/WoningNet+haalt+website+wegens+meerdere+cyberaanvallen+offline?channel=rss",
+   "published": "2027-01-02T07:14:29Z",
+   "updated": null,
+   "summary": "WoningNet heeft de website Mijn DAK wegens 'verdachte activiteiten en meerdere cyberaanvallen' offline gehaald. Via de website ...",
+   "cves": []
+  },
   {
    "title": "Politie getroffen door datalek, stopt tijdelijk met verwerken van sollicitaties",
    "link": "https://www.security.nl/posting/968302/Politie+getroffen+door+datalek%2C+stopt+tijdelijk+met+verwerken+van+sollicitaties?channel=rss",
@@ -381,38 +413,6 @@
    "published": "2026-12-29T08:22:47Z",
    "updated": null,
    "summary": "Klanten van de Ayvens Bank kunnen wegens 'verhoogde cyberactiviteit' bij de bank op dit moment niet inloggen. Ayvens heeft het ...",
-   "cves": []
-  },
-  {
-   "title": "Gemeenten kunnen door security-incident bij BNG geen uitkeringen uitbetalen",
-   "link": "https://www.security.nl/posting/967747/Gemeenten+kunnen+door+security-incident+bij+BNG+geen+uitkeringen+uitbetalen?channel=rss",
-   "published": "2026-12-29T08:13:36Z",
-   "updated": null,
-   "summary": "Verschillende Nederlandse gemeenten kunnen door een security-incident bij de Bank Nederlandse Gemeenten (BNG) geen uitkeringen ...",
-   "cves": []
-  },
-  {
-   "title": "Kamer wil opheldering over verkoopverbod Meta-camerabril in Nederland",
-   "link": "https://www.security.nl/posting/967669/Kamer+wil+opheldering+over+verkoopverbod+Meta-camerabril+in+Nederland?channel=rss",
-   "published": "2026-12-28T13:26:10Z",
-   "updated": null,
-   "summary": "Politieke partijen in de Tweede Kamer willen opheldering over het verkoopverbod van Meta-camerabrillen in Nederland. Vorige ...",
-   "cves": []
-  },
-  {
-   "title": "Congresleden VS willen id-plicht voor downloaden open source AI-modellen",
-   "link": "https://www.security.nl/posting/967656/Congresleden+VS+willen+id-plicht+voor+downloaden+open+source+AI-modellen?channel=rss",
-   "published": "2026-12-28T12:53:54Z",
-   "updated": null,
-   "summary": "Twee Amerikaanse congresleden hebben een voorstel gepresenteerd dat een identificatieplicht invoert voor Amerikaanse burgers ...",
-   "cves": []
-  },
-  {
-   "title": "Canada ziet run op contant geld na waarschuwing over cyberaanvallen",
-   "link": "https://www.security.nl/posting/967650/Canada+ziet+run+op+contant+geld+na+waarschuwing+over+cyberaanvallen?channel=rss",
-   "published": "2026-12-28T12:31:00Z",
-   "updated": null,
-   "summary": "In Canada is een run op contant geld ontstaan na een waarschuwing over cyberaanvallen, die het digitale betalingsverkeer kunnen ...",
    "cves": []
   }
  ]
