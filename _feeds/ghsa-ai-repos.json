@@ -8,12 +8,28 @@
  ],
  "covers": "GitHub security advisories of major AI projects",
  "source": "vllm-project/vllm, langchain-ai/langchain, ollama/ollama, BerriAI/litellm, ggml-org/llama.cpp, run-llama/llama_index, modelcontextprotocol/servers",
- "fetched_at": "2027-01-01T16:54:15Z",
+ "fetched_at": "2027-01-02T00:04:41Z",
  "status": "ok",
  "items_total": 112,
- "items_14d": 16,
- "newest": "2026-12-28T16:18:00Z",
+ "items_14d": 18,
+ "newest": "2027-01-01T21:54:14Z",
  "items": [
+  {
+   "title": "GHSA-787h-3pcj-2q7j: mcp-server-fetch: robots.txt check misses Windows trailing dot/space and NTFS ::$DATA path spellings",
+   "link": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-787h-3pcj-2q7j",
+   "published": "2027-01-01T21:54:14Z",
+   "updated": "2027-01-01T21:54:15Z",
+   "summary": "Repository modelcontextprotocol/servers. Severity low. Packages: mcp-server-fetch. ### Summary The robots.txt check in mcp-server-fetch compares the requested URL against Disallow rules under several spellings: the raw URL, a resolved form (%2F/%2E decoding, slash merging, dot-segment removal), a backslash-separator form for IIS/Windows origins, and a form with \";\" path parameters dropped for serv…",
+   "cves": []
+  },
+  {
+   "title": "GHSA-767g-jfjh-q6cm: mcp-server-git leaks credentials in remote-helper URLs built via insteadOf concatenation or legacy remote files on promisor lazy-fetch errors",
+   "link": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-767g-jfjh-q6cm",
+   "published": "2027-01-01T21:53:43Z",
+   "updated": "2027-01-01T21:53:43Z",
+   "summary": "Repository modelcontextprotocol/servers. Severity low. Packages: mcp-server-git. # mcp-server-git leaks credentials in remote-helper URLs built via insteadOf concatenation or legacy remote files on promisor lazy-fetch errors In `mcp-server-git` (follow-up to GHSA-wmqp-mjqx-wrvr), `_withheld_helper_addresses()` collects remote-helper addresses to scrub from failed Git command output only from raw `…",
+   "cves": []
+  },
   {
    "title": "GHSA-42mp-q53c-99w9: Non-admin users can exempt their keys from default-on guardrails with disable_global_guardrails",
    "link": "https://github.com/BerriAI/litellm/security/advisories/GHSA-42mp-q53c-99w9",

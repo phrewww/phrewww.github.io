@@ -9,10 +9,10 @@
  ],
  "covers": null,
  "source": "https://www.microsoft.com/en-us/security/blog/feed/",
- "fetched_at": "2027-01-01T16:54:13Z",
+ "fetched_at": "2027-01-02T00:04:38Z",
  "status": "ok",
  "items_total": 10,
- "items_14d": 9,
+ "items_14d": 7,
  "newest": "2026-12-31T20:00:00Z",
  "items": [
   {
@@ -71,22 +71,6 @@
    "published": "2026-12-21T16:48:41Z",
    "updated": null,
    "summary": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure. The post Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks appeared first on Microsoft Security Blog .",
-   "cves": []
-  },
-  {
-   "title": "Accelerating the transition to stronger cryptography",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
-   "published": "2026-12-18T17:00:00Z",
-   "updated": null,
-   "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog .",
-   "cves": []
-  },
-  {
-   "title": "MDASH helps teams strengthen cryptography in source code",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
-   "published": "2026-12-18T17:00:00Z",
-   "updated": null,
-   "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog .",
    "cves": []
   }
  ]

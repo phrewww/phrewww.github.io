@@ -9,12 +9,90 @@
  ],
  "covers": "oss-security mailing list",
  "source": "https://seclists.org/rss/oss-sec.rss",
- "fetched_at": "2027-01-01T16:54:11Z",
+ "fetched_at": "2027-01-02T00:04:37Z",
  "status": "ok",
  "items_total": 15,
  "items_14d": 15,
- "newest": "2027-01-01T06:09:17Z",
+ "newest": "2027-01-01T22:49:06Z",
  "items": [
+  {
+   "title": "LLMs reviewing LLM authored code and security gates (was: Northstar web browser)",
+   "link": "https://seclists.org/oss-sec/2027/q1/8",
+   "published": "2027-01-01T22:49:06Z",
+   "updated": null,
+   "summary": "Posted by Jeffrey Walton on Jan 01 Apologies for this reply, Alexander. I hope it is not flaming a dumpster fire. I'm going to change the subject since I am less concerned about Northstar. I would be interested in learning how the community feels about LLMs reviewing LLM authored code, and whether that meets criteria to pass through a security gate typically manned by individuals. The point was ra…",
+   "cves": []
+  },
+  {
+   "title": "Re: Qt 5.9 to 6.12.1: TLS certificate check can be bypassed for IPv6 addresses",
+   "link": "https://seclists.org/oss-sec/2027/q1/7",
+   "published": "2027-01-01T22:47:03Z",
+   "updated": null,
+   "summary": "Posted by Sam James on Jan 01 Mohammed al-Ramadany <me () subjective work> writes: I think it's fair to note that Thiago did respond the other day, and said they acknowledge your report, they think it's a real issue (though with low severity), and that the relevant people were not in the office yet to handle it. qt_ipv6_certificate_fix.diff: --- a/src/network/ssl/qsslsocket.cpp +++ b/src/network/s…",
+   "cves": []
+  },
+  {
+   "title": "Re: Northstar web browser",
+   "link": "https://seclists.org/oss-sec/2027/q1/6",
+   "published": "2027-01-01T22:30:26Z",
+   "updated": null,
+   "summary": "Posted by Solar Designer on Jan 01 Hi all, As a moderator, I let all 4 messages on this topic through so far (and attached two of them to the thread by adding In-Reply-To manually). Aaron's initial message mentioned security. The 3 replies don't. I think this was fine for general awareness of the problem, but let's not discuss that in here any further. What could still be relevant are specific vul…",
+   "cves": []
+  },
+  {
+   "title": "Re: Northstar web browser",
+   "link": "https://seclists.org/oss-sec/2027/q1/5",
+   "published": "2027-01-01T22:09:23Z",
+   "updated": null,
+   "summary": "Posted by John Merriam on Jan 01 Fair? It is unfair that I don't have a billion dollars. Your beliefs should never be allowed to dictate the actions of others. Debian owes you nothing. The Debian developers and maintainers owe you nothing. If Debian were to offer your unknown web browser to their consumers it would give legitimacy to your browser across a very large audience. Your browser has not …",
+   "cves": []
+  },
+  {
+   "title": "Northstar web browser",
+   "link": "https://seclists.org/oss-sec/2027/q1/4",
+   "published": "2027-01-01T20:31:36Z",
+   "updated": null,
+   "summary": "Posted by Andreas Røsdal on Jan 01 Hello everyone, With reference to the previous email from Aaron Rainbolt about Northstar web browser: The Northstar web browser is actually a legitimate web browser, and we are trying to get the browser included in various Linux distributions. We believe there is a need for new web browsers on the Internet, and alternatives to the Firefox and Google Chrome browse…",
+   "cves": []
+  },
+  {
+   "title": "Northstar etc.",
+   "link": "https://seclists.org/oss-sec/2027/q1/3",
+   "published": "2027-01-01T20:29:42Z",
+   "updated": null,
+   "summary": "Posted by Andrew M.A. Cater on Jan 01 It's probably instructive to look through the last few days of the debian-devel mailing list to see the attitudes expressed by the main developer, especially today January 1st. It's amounted to a request directly to a main Debian Account Manager who has already effectively said no. Disclaimer: I'm a Debian developer and have been involved with the discussion. …",
+   "cves": []
+  },
+  {
+   "title": "CVE-2026-102617: Apache Kyuubi: Remote code execution in the Hive JDBC driver",
+   "link": "https://seclists.org/oss-sec/2027/q1/2",
+   "published": "2027-01-01T20:27:44Z",
+   "updated": null,
+   "summary": "Posted by Akira Ajisaka on Jan 01 Severity: moderate Affected versions: - Apache Kyuubi 1.6.0 through 1.12.0 Description: When establishing a connection, the Apache Kyuubi Hive JDBC driver reconstructs server-reported exceptions from class names supplied by the remote server, loading and initializing those classes without first verifying their expected type. Successful exploitation could result in…",
+   "cves": [
+    "CVE-2026-102617"
+   ]
+  },
+  {
+   "title": "CVE-2026-86266: Apache Kyuubi: LDAP authentication access-restriction bypass",
+   "link": "https://seclists.org/oss-sec/2027/q1/1",
+   "published": "2027-01-01T20:25:56Z",
+   "updated": null,
+   "summary": "Posted by Akira Ajisaka on Jan 01 Severity: moderate Affected versions: - Apache Kyuubi 1.7.0 through 1.12.0 Description: Kyuubi does not properly escape LDAP special characters in usernames. A user with valid credentials can bypass the configured LDAP access restriction and obtain a session that should have been denied. The issue applies to deployments that use LDAP authentication in bind-user mo…",
+   "cves": [
+    "CVE-2026-86266"
+   ]
+  },
+  {
+   "title": "CPython [CVE-2026-159501] asyncio.StreamWriter.start_tls() reads plaintext buffered before a client-side TLS upgrade as TLS-protected data",
+   "link": "https://seclists.org/oss-sec/2027/q1/0",
+   "published": "2027-01-01T19:48:52Z",
+   "updated": null,
+   "summary": "Posted by Alan Coopersmith on Jan 01 -------- Forwarded Message -------- Subject: [Security-announce][CVE-2026-159501] asyncio.StreamWriter.start_tls() reads plaintext buffered before a client-side TLS upgrade as TLS-protected data Date: Mon, 28 Dec 2026 18:37:22 +0000 From: Stan Ulbrych via Security-announce <security-announce () python org> Reply-To: security-sig () python org To: security-annou…",
+   "cves": [
+    "CVE-2026-159501"
+   ]
+  },
   {
    "title": "Re: US Government advisory on cryptographic algorithms",
    "link": "https://seclists.org/oss-sec/2026/q4/1427",
@@ -65,96 +143,6 @@
     "CVE-2026-130881",
     "CVE-2026-130882",
     "CVE-2026-130883"
-   ]
-  },
-  {
-   "title": "libnet for Perl (6 CVEs)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1421",
-   "published": "2026-12-31T21:29:04Z",
-   "updated": null,
-   "summary": "Posted by Stig Palmquist on Dec 31 CVE-2026-93469 Net::Cmd versions before 3.16 for Perl buffer server responses of any size in memory CVE-2026-140091 Net::FTP versions before 3.18 for Perl accept an active mode data connection from any peer CVE-2026-160808 Net::FTP versions from 1.28 before 3.19 for Perl accept plaintext replies sent before the TLS handshake as TLS replies in starttls CVE-2026-16…",
-   "cves": [
-    "CVE-2026-140091",
-    "CVE-2026-160808",
-    "CVE-2026-93469"
-   ]
-  },
-  {
-   "title": "CVE-2026-162426: Data::Dig versions before 1.001 for Perl allow a step that names a package to call any loaded function or CORE builtin in dig and dig_m",
-   "link": "https://seclists.org/oss-sec/2026/q4/1420",
-   "published": "2026-12-31T21:27:09Z",
-   "updated": null,
-   "summary": "Posted by Robert Rothenberg on Dec 31 ======================================================================== CVE-2026-162426 CPAN Security Group ======================================================================== CVE ID: CVE-2026-162426 Distribution: Data-Dig Versions: before 1.001 MetaCPAN: https://metacpan.org/dist/Data-Dig VCS Repo: ...",
-   "cves": [
-    "CVE-2026-162426"
-   ]
-  },
-  {
-   "title": "Re: CVE-2026-162488: Time::Local versions before 1.37 for Perl return a wrong epoch for a valid date after a call with an out-of-range or fractional year poisons the day count cache",
-   "link": "https://seclists.org/oss-sec/2026/q4/1419",
-   "published": "2026-12-31T21:25:28Z",
-   "updated": null,
-   "summary": "Posted by Robert Rothenberg on Dec 31 Note updated distribution and workarounds below. ======================================================================== CVE-2026-162488 CPAN Security Group ======================================================================== CVE ID: CVE-2026-162488 Distribution: Time-Local Versions: before 1.37 MetaCPAN: ...",
-   "cves": [
-    "CVE-2026-162488"
-   ]
-  },
-  {
-   "title": "CVE-2026-162488: Time::Local versions before 1.37 for Perl return a wrong epoch for a valid date after a call with an out-of-range or fractional year poisons the day count cache",
-   "link": "https://seclists.org/oss-sec/2026/q4/1418",
-   "published": "2026-12-31T21:23:43Z",
-   "updated": null,
-   "summary": "Posted by Robert Rothenberg on Dec 31 ======================================================================== CVE-2026-162488 CPAN Security Group ======================================================================== CVE ID: CVE-2026-162488 Distribution: Time-Local Versions: before 1.37 MetaCPAN: https://metacpan.org/dist/Time-Local VCS Repo: ...",
-   "cves": [
-    "CVE-2026-162488"
-   ]
-  },
-  {
-   "title": "JSON::PP versions before 4.19 for Perl (7 CVEs)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1417",
-   "published": "2026-12-31T21:21:54Z",
-   "updated": null,
-   "summary": "Posted by Stig Palmquist on Dec 31 CVE-2026-118860 JSON::PP versions from 3.99_01 before 4.19 for Perl let input chunking change the decoded value of top-level numbers in incr_parse CVE-2026-118861 JSON::PP versions before 4.19 for Perl allow memory exhaustion by encoding exponent notation as full decimal digits under allow_bignum CVE-2026-118862 JSON::PP versions from 3.99_01 before 4.19 for Perl…",
-   "cves": [
-    "CVE-2026-118860",
-    "CVE-2026-118861",
-    "CVE-2026-118862"
-   ]
-  },
-  {
-   "title": "[NotCVE-2026-0022] oFono 1.22 through 2.19 MBIM command_read_handler Heap-based Buffer Overflow Allows Code Execution via Malicious MBIM Device",
-   "link": "https://seclists.org/oss-sec/2026/q4/1416",
-   "published": "2026-12-31T21:19:55Z",
-   "updated": null,
-   "summary": "Posted by advisories on Dec 31 ---------------------------------------------------------------------------- NotCVE Advisory — NotCVE-2026-0022 ---------------------------------------------------------------------------- [-] Summary: A heap-based buffer overflow exists in command_read_handler() of the MBIM modem driver (drivers/mbimmodem/mbim.c) in oFono. A device that presents itself as an MBIM mo…",
-   "cves": [
-    "CVE-2026-0022"
-   ]
-  },
-  {
-   "title": "Re: US Government advisory on cryptographic algorithms",
-   "link": "https://seclists.org/oss-sec/2026/q4/1415",
-   "published": "2026-12-31T21:18:00Z",
-   "updated": null,
-   "summary": "Posted by Steffen Nurpmeso on Dec 31 Alan Coopersmith wrote in <aa240249-5fd3-4ece-93bc-602b0af5d357 () oracle com>: |[While the below is not about a specific piece of open source software, | since it involves algorithms implemented by a fair number of open source | cryptography providers, and used by an even larger number of open source | cryptography consumers, I believe it's on topic here - but…",
-   "cves": []
-  },
-  {
-   "title": "US Government advisory on cryptographic algorithms",
-   "link": "https://seclists.org/oss-sec/2026/q4/1414",
-   "published": "2026-12-31T18:26:36Z",
-   "updated": null,
-   "summary": "Posted by Alan Coopersmith on Dec 31 [While the below is not about a specific piece of open source software, since it involves algorithms implemented by a fair number of open source cryptography providers, and used by an even larger number of open source cryptography consumers, I believe it's on topic here - but please don't bring tangents on how these issues were disclosed in general or other imp…",
-   "cves": []
-  },
-  {
-   "title": "Re: NoisyTCP — CVE-2026-99288 (Was Re: [oss-security] Backports available - cBPF JIT spray hardening)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1413",
-   "published": "2026-12-31T08:14:25Z",
-   "updated": null,
-   "summary": "Posted by Greg KH on Dec 31 The 5.15.y kernel branch is end-of-life, as can be seen on the front page of kernel.org which always lists the actively supported branches, which is why this, and thousands of other known kernel CVEs, are not fixed in that branch. thanks, greg k-h",
-   "cves": [
-    "CVE-2026-99288"
    ]
   }
  ]

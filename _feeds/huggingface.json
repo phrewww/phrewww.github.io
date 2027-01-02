@@ -8,16 +8,16 @@
  ],
  "covers": "Hugging Face blog",
  "source": "https://huggingface.co/blog/feed.xml",
- "fetched_at": "2027-01-01T16:54:19Z",
+ "fetched_at": "2027-01-02T00:04:45Z",
  "status": "ok",
  "items_total": 100,
  "items_14d": 3,
- "newest": "2026-12-30T00:00:00Z",
+ "newest": "2026-12-31T00:00:00Z",
  "items": [
   {
    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
    "link": "https://huggingface.co/blog/agentic-resource-discovery",
-   "published": "2026-12-30T00:00:00Z",
+   "published": "2026-12-31T00:00:00Z",
    "updated": null,
    "summary": "",
    "cves": []
