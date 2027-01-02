@@ -9,12 +9,20 @@
  ],
  "covers": "oss-security mailing list",
  "source": "https://seclists.org/rss/oss-sec.rss",
- "fetched_at": "2027-01-02T00:04:37Z",
+ "fetched_at": "2027-01-02T07:01:52Z",
  "status": "ok",
  "items_total": 15,
  "items_14d": 15,
- "newest": "2027-01-01T22:49:06Z",
+ "newest": "2027-01-02T02:23:55Z",
  "items": [
+  {
+   "title": "Re: LLMs reviewing LLM authored code and security gates (was: Northstar web browser)",
+   "link": "https://seclists.org/oss-sec/2027/q1/9",
+   "published": "2027-01-02T02:23:55Z",
+   "updated": null,
+   "summary": "Posted by Zach van Rijn on Jan 01 (Speaking only for myself) I've spent the past 1.5 years trying, in good faith, to gauge whether (and when, and how much) to trust the output of LLMs, because I similarly need to be able to advise on the matter. This is a long message because this is an involved topic. Above all, I try to compartmentalize/firewall information that is known from information that is…",
+   "cves": []
+  },
   {
    "title": "LLMs reviewing LLM authored code and security gates (was: Northstar web browser)",
    "link": "https://seclists.org/oss-sec/2027/q1/8",
@@ -132,18 +140,6 @@
    "updated": null,
    "summary": "Posted by Sam James on Dec 31 -------------------- Start of forwarded message -------------------- Date: Thu, 31 Dec 2026 14:17:12 +0100 From: Sébastien Helleu <flashcode () flashtux org> To: weechat-security () nongnu org Subject: Security vulnerabilities fixed in WeeChat 4.10.7 Hi all, 32 security vulnerabilities have been fixed in WeeChat 4.10.7, which was released on December 31, 2026: - WSA-2…",
    "cves": []
-  },
-  {
-   "title": "Cpanel-JSON-XS for Perl (23 CVEs)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1422",
-   "published": "2026-12-31T21:31:16Z",
-   "updated": null,
-   "summary": "Posted by Stig Palmquist on Dec 31 CVE-2026-130881 Cpanel::JSON::XS versions from 3.0103 before 4.82 for Perl read outside the incremental buffer when the saved parse position underflows in incr_parse CVE-2026-130882 Cpanel::JSON::XS versions from 4.13 before 4.82 for Perl write past the output buffer when encoding an integer as JSON_TYPE_FLOAT with allow_bignum in encode_sv CVE-2026-130883 Cpanel…",
-   "cves": [
-    "CVE-2026-130881",
-    "CVE-2026-130882",
-    "CVE-2026-130883"
-   ]
   }
  ]
 }
